@@ -75,31 +75,44 @@ if (heroVideo && heroSection) {
 }
 
 // ----------------------------------------------------------
-// INTRO: scroll-driven ABOUT background text (left → right)
+// INTRO: scroll-driven architectural backdrop subtle parallax
 // ----------------------------------------------------------
 const introBgText  = qs('.intro__bg-text');
 const introSection = qs('.intro');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 function updateIntroBgText() {
-  if (!introBgText || !introSection) return;
+  if (!introSection) return;
 
   if (reduceMotion.matches) {
-    introBgText.style.transform = '';
+    if (introBgText) introBgText.style.transform = '';
+    const backdropImg = qs('.intro__backdrop-img');
+    if (backdropImg) backdropImg.style.transform = '';
     return;
   }
 
   const rect = introSection.getBoundingClientRect();
   const wh   = window.innerHeight;
 
-  // progress: 0 when section enters viewport bottom → 1 when section top is at 25 % of viewport
-  const raw     = (wh - rect.top) / (wh * 0.75);
-  const t       = Math.max(0, Math.min(1, raw));
-  const eased   = 1 - Math.pow(1 - t, 3);          // ease-out cubic
+  const totalTravel = wh + rect.height;
+  const currentTravel = wh - rect.top;
+  const raw = currentTravel / totalTravel;
+  const progress = Math.max(0, Math.min(1, raw));
 
-  // translate from –80 vw (off-screen left) to 0 (natural right-anchored position)
-  const x = (eased - 1) * 80 * (window.innerWidth / 100);
-  introBgText.style.transform = `translateX(${x}px)`;
+  const isMobile = window.innerWidth <= 900;
+
+  if (introBgText) {
+    const maxShift = isMobile ? window.innerWidth * 0.35 : window.innerWidth * 0.25;
+    const x = (progress - 0.5) * maxShift;
+    introBgText.style.transform = 'translate3d(' + x.toFixed(1) + 'px, 0, 0)';
+  }
+
+  // Subtle golden-hour backdrop parallax
+  const backdropImg = qs('.intro__backdrop-img');
+  if (backdropImg && !isMobile) {
+    const yShift = (progress - 0.5) * 16;
+    backdropImg.style.transform = 'translate3d(0, ' + yShift.toFixed(1) + 'px, 0) scale(1.012)';
+  }
 }
 
 window.addEventListener('scroll', updateIntroBgText, { passive: true });

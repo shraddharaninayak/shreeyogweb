@@ -303,6 +303,20 @@ body.js-reveal .reveal.active {
 }
 
 .about-story__visual {
+  grid-column: 1;
+  grid-row: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.about-story__content {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  z-index: 2;
+}
+
+.about-story__visual {
   position: relative;
   display: flex;
   justify-content: center;
@@ -884,14 +898,18 @@ body.js-reveal .reveal.active {
 
   .about-story__container {
     grid-template-columns: 1fr;
-    gap: 3.5rem;
-  }
-
-  .about-story__visual {
-    order: 1;
+    gap: 3rem;
   }
 
   .about-story__content {
+    grid-column: 1;
+    grid-row: 1;
+    order: 1;
+  }
+
+  .about-story__visual {
+    grid-column: 1;
+    grid-row: 2;
     order: 2;
   }
 
@@ -1113,7 +1131,7 @@ body.js-reveal .reveal.active {
      ---------------------------------------------------------- */
   .about-hero {
     min-height: auto !important;
-    padding: 4.2rem 0 1rem !important;
+    padding: 6.2rem 0 0.8rem !important;
     position: relative !important;
     overflow: hidden !important;
     background-color: var(--about-bg) !important;
@@ -1231,7 +1249,7 @@ body.js-reveal .reveal.active {
      3. ABOUT SHREEYOG / OUR STORY SECTION (VERTICAL FLOW)
      ---------------------------------------------------------- */
   .about-story {
-    padding: 3rem 0 3.5rem !important;
+    padding: 2.2rem 0 2.5rem !important;
     background-color: var(--about-bg) !important;
     position: relative !important;
     overflow: hidden !important;
@@ -1246,70 +1264,17 @@ body.js-reveal .reveal.active {
     padding: 0 1.25rem !important;
     display: flex !important;
     flex-direction: column !important;
-    align-items: center !important;
-    gap: 2.2rem !important;
+    align-items: stretch !important;
+    gap: 1.5rem !important;
     position: relative !important;
     box-sizing: border-box !important;
   }
 
-  .about-story__visual {
-    order: 1 !important;
-    width: 100% !important;
-    display: flex !important;
-    justify-content: center !important;
-    position: relative !important;
-  }
-
-  .about-story__arch-wrapper {
-    width: 100% !important;
-    max-width: 270px !important;
-    height: 350px !important;
-    position: relative !important;
-    margin: 0 auto !important;
-  }
-
-  .about-story__arch-frame {
-    width: 100% !important;
-    height: 100% !important;
-    border-radius: 135px 135px 0 0 !important;
-    overflow: hidden !important;
-    box-shadow: 0 14px 32px rgba(62, 49, 39, 0.12) !important;
-    position: relative !important;
-    z-index: 2 !important;
-  }
-
-  .about-story__arch-img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-    object-position: center !important;
-    display: block !important;
-  }
-
-  .about-story__arch-echo {
-    position: absolute !important;
-    top: -9px !important;
-    left: -9px !important;
-    right: -9px !important;
-    bottom: -9px !important;
-    border: 1px solid rgba(168, 126, 76, 0.42) !important;
-    border-radius: 144px 144px 0 0 !important;
-    pointer-events: none !important;
-    z-index: 1 !important;
-  }
-
-  .about-story__leaves {
-    position: absolute !important;
-    top: -14px !important;
-    left: -12px !important;
-    width: 85px !important;
-    height: auto !important;
-    z-index: 3 !important;
-    pointer-events: none !important;
-  }
-
+  /* 1. Our Story Editorial Content (FIRST on mobile) */
   .about-story__content {
-    order: 2 !important;
+    order: 1 !important;
+    grid-column: auto !important;
+    grid-row: auto !important;
     width: 100% !important;
     max-width: 100% !important;
     display: flex !important;
@@ -1321,7 +1286,7 @@ body.js-reveal .reveal.active {
   .about-story .editorial-eyebrow {
     font-size: 0.7rem !important;
     letter-spacing: 0.22em !important;
-    margin-bottom: 0.65rem !important;
+    margin-bottom: 0.55rem !important;
     gap: 0.65rem !important;
     display: inline-flex !important;
     align-items: center !important;
@@ -1335,7 +1300,7 @@ body.js-reveal .reveal.active {
   .about-story__heading {
     font-size: clamp(1.85rem, 6.5vw, 2.3rem) !important;
     line-height: 1.2 !important;
-    margin: 0 0 1rem !important;
+    margin: 0 0 0.85rem !important;
     color: var(--about-mahogany) !important;
     font-weight: 300 !important;
   }
@@ -1347,9 +1312,10 @@ body.js-reveal .reveal.active {
 
   .about-story__paragraph {
     font-size: 0.92rem !important;
-    line-height: 1.75 !important;
+    line-height: 1.65 !important;
     color: var(--about-text-muted) !important;
-    margin: 0 0 1.5rem !important;
+    margin: 0 0 1.15rem !important;
+    max-width: 100% !important;
   }
 
   .about-story .editorial-arrow-btn {
@@ -1357,7 +1323,7 @@ body.js-reveal .reveal.active {
     align-items: center !important;
     gap: 0.85rem !important;
     text-decoration: none !important;
-    margin-top: 0.25rem !important;
+    margin-top: 0.15rem !important;
   }
 
   .about-story .editorial-arrow-btn__circle {
@@ -1385,6 +1351,70 @@ body.js-reveal .reveal.active {
     font-weight: 600 !important;
     color: var(--about-mahogany) !important;
     text-transform: uppercase !important;
+  }
+
+  /* 2. Our Story Arch Image (SECOND on mobile, directly below content) */
+  .about-story__visual {
+    order: 2 !important;
+    grid-column: auto !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    position: relative !important;
+    margin-top: 0.35rem !important;
+  }
+
+  .about-story__arch-wrapper {
+    width: 100% !important;
+    max-width: 280px !important;
+    height: 360px !important;
+    position: relative !important;
+    margin: 0 auto !important;
+  }
+
+  .about-story__arch-frame {
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: 140px 140px 0 0 !important;
+    overflow: hidden !important;
+    box-shadow: 0 14px 32px rgba(62, 49, 39, 0.12) !important;
+    position: relative !important;
+    z-index: 2 !important;
+  }
+
+  .about-story__arch-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+  }
+
+  .about-story__arch-echo {
+    position: absolute !important;
+    top: -9px !important;
+    left: -9px !important;
+    right: -9px !important;
+    bottom: -9px !important;
+    border: 1px solid rgba(168, 126, 76, 0.42) !important;
+    border-radius: 149px 149px 0 0 !important;
+    pointer-events: none !important;
+    z-index: 1 !important;
+  }
+
+  .about-story__leaves {
+    position: absolute !important;
+    top: -14px !important;
+    left: -12px !important;
+    width: 85px !important;
+    height: auto !important;
+    z-index: 3 !important;
+    pointer-events: none !important;
+  }
+
+  .about-story__sketch {
+    display: none !important;
   }
 
   /* ----------------------------------------------------------

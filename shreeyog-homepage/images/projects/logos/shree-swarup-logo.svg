@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" width="420" height="130">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Jost:wght@500&amp;display=swap');
+      .gold-text { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 40px; font-weight: 600; fill: #A87E44; letter-spacing: 0.5px; }
+      .sub-text { font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 500; fill: #5A4738; letter-spacing: 3.5px; text-transform: uppercase; }
+      .crest { stroke: #A87E44; stroke-width: 2.2; fill: none; }
+    </style>
+  </defs>
+  <g transform="translate(10, 15)">
+    <!-- Architectural Diamond Pinnacle Motif -->
+    <polygon class="crest" points="40,8 64,36 40,64 16,36" />
+    <polygon class="crest" points="40,18 56,36 40,54 24,36" stroke-width="1.2" />
+    <circle cx="40" cy="36" r="3.5" fill="#A87E44" />
+    <line class="crest" x1="16" y1="36" x2="64" y2="36" stroke-width="1.2" stroke-dasharray="2 2" />
+    <line class="crest" x1="6" y1="64" x2="74" y2="64" stroke-width="2" />
+    <!-- Typography -->
+    <text x="86" y="44" class="gold-text">Shree</text>
+    <text x="175" y="44" class="gold-text" fill="#2C221E" style="fill:#3D332A;">Swarup</text>
+    <text x="88" y="70" class="sub-text">RESIDENCY</text>
+  </g>
+</svg>

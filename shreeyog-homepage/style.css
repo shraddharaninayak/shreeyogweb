@@ -1033,7 +1033,7 @@ button {
 }
 
 .menu-overlay__actions {
-  margin-top: 2.2rem;
+  margin-top: clamp(2rem, 3.6vh, 2.6rem);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1755,21 +1755,26 @@ button {
   overflow: hidden;
 }
 
-/* Top-left single realistic hanging leaf branch along section boundary */
+/* Top-left botanical foliage gently entering from upper-left section boundary */
 .services__leaves-tl {
   position: absolute;
   top: 0;
   left: 0;
-  width: clamp(140px, 17vw, 210px);
+  width: clamp(260px, 25vw, 420px);
+  max-width: 480px;
   pointer-events: none;
-  z-index: 1;
+  z-index: 2;
   user-select: none;
+  -webkit-mask-image: radial-gradient(ellipse 95% 90% at 0% 0%, #000 65%, rgba(0, 0, 0, 0.75) 80%, transparent 100%);
+  mask-image: radial-gradient(ellipse 95% 90% at 0% 0%, #000 65%, rgba(0, 0, 0, 0.75) 80%, transparent 100%);
+  opacity: 0.94;
 }
 
 .services__leaves-tl img {
   width: 100%;
   height: auto;
   display: block;
+  filter: drop-shadow(0 4px 14px rgba(45, 35, 25, 0.07));
 }
 
 /* Bottom-right single natural leafy branch along section boundary */
@@ -2290,7 +2295,7 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.4rem;
+  gap: clamp(1.4rem, 2.6vh, 1.85rem);
 }
 .menu-overlay__link {
   font-family: var(--serif);

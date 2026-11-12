@@ -16,7 +16,7 @@
 <!-- ======================================================
        NAVIGATION (PRESERVED BRAND NAVIGATION)
   ====================================================== -->
-<nav class="nav scrolled" id="mainNav">
+<nav class="nav" id="mainNav">
 <div class="nav__left">
 <button aria-label="Open menu" class="nav__menu-btn" id="menuOpen">
 <span class="nav__menu-icon">
@@ -42,13 +42,29 @@
 </button>
 </div>
 </nav>
+
 <!-- ======================================================
        1. HERO SECTION
   ====================================================== -->
 <section class="about-hero" id="hero">
+<!-- Top-Left Botanical Floral Branch -->
+<div aria-hidden="true" class="about-hero__floral about-hero__floral--tl">
+<img alt="" class="about-hero__floral-img" loading="lazy" src="images/services-flower-tl.png"/>
+</div>
+
+<!-- Floating Petals -->
+<div aria-hidden="true" class="about-hero__petals">
+<span class="about-petal about-petal--1"></span>
+<span class="about-petal about-petal--2"></span>
+<span class="about-petal about-petal--3"></span>
+<span class="about-petal about-petal--4"></span>
+<span class="about-petal about-petal--5"></span>
+</div>
+
 <div class="about-hero__container">
 <div class="about-hero__content reveal">
 <div class="editorial-eyebrow">
+<span class="editorial-eyebrow__line"></span>
 <span>ABOUT SHREEYOG</span>
 <span class="editorial-eyebrow__line"></span>
 </div>
@@ -61,23 +77,48 @@
 </div>
 <div class="about-hero__visual reveal reveal-delay-1">
 <div class="about-hero__img-wrap">
-<img alt="Shreeyog Builders modern architectural development" class="about-hero__img" src="images/about-hero-clean.jpg"/>
-<div class="about-hero__gradient-left"></div>
-<div class="about-hero__gradient-bottom"></div>
+<img alt="Shreeyog Builders modern architectural development" class="about-hero__img" src="images/about-hero-building-wide.png"/>
 </div>
 </div>
+</div>
+
+<!-- Bottom Smooth Flowing Waves into Story Section -->
+<div aria-hidden="true" class="about-section-wave about-hero__wave">
+<svg fill="none" preserveaspectratio="none" viewbox="0 0 1440 110">
+<path d="M0,65 C280,25 560,95 860,65 C1120,40 1320,85 1440,65 L1440,110 L0,110 Z" fill="rgba(245, 182, 158, 0.45)"></path>
+<path d="M0,45 C380,95 720,20 1060,75 C1240,100 1370,60 1440,50 L1440,110 L0,110 Z" fill="rgba(233, 232, 248, 0.85)"></path>
+<path d="M0,80 C320,50 680,105 1040,65 C1260,40 1380,78 1440,75 L1440,110 L0,110 Z" fill="#E9E8F8"></path>
+</svg>
 </div>
 </section>
+
 <!-- ======================================================
        2. OUR STORY
   ====================================================== -->
 <section class="about-story" id="story">
+<!-- Top Right Subtle Floral Branch -->
+<div aria-hidden="true" class="about-story__floral about-story__floral--tr">
+<img alt="" class="about-story__floral-img" loading="lazy" src="images/about-branch-tr-clean.png"/>
+</div>
+
+<!-- Floating Petal Accents -->
+<div aria-hidden="true" class="about-story__petals">
+<span class="about-petal about-petal--3"></span>
+<span class="about-petal about-petal--5"></span>
+</div>
+
 <div class="about-story__container">
-<!-- Architectural Arch Frame with Soft Green Foliage -->
+<!-- Story Visual: Architectural Arch Frame -->
+<div class="about-story__visual reveal">
+<div class="about-story__arch-frame">
+<img alt="Shreeyog residential architectural craft" class="about-story__arch-img" loading="lazy" src="images/services-luxury-balcony@2x.jpg"/>
+</div>
+</div>
 
 <!-- Story Editorial Content -->
 <div class="about-story__content reveal reveal-delay-1">
 <div class="editorial-eyebrow">
+<span class="editorial-eyebrow__line"></span>
 <span>OUR STORY</span>
 <span class="editorial-eyebrow__line"></span>
 </div>
@@ -92,7 +133,7 @@
 <div class="about-story__action">
 <a class="editorial-arrow-btn" href="#journey">
 <span class="editorial-arrow-btn__circle">
-<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="18">
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="18">
 <line x1="5" x2="19" y1="12" y2="12"></line>
 <polyline points="12 5 19 12 12 19"></polyline>
 </svg>
@@ -102,7 +143,7 @@
 </div>
 <!-- Architectural villa blueprint sketch watermark -->
 <div aria-hidden="true" class="about-story__sketch">
-<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.85" viewbox="0 0 380 200">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.95" viewbox="0 0 380 200">
 <line opacity="0.45" x1="10" x2="370" y1="180" y2="180"></line>
 <polygon points="120,70 190,40 260,70 260,180 120,180"></polygon>
 <line x1="120" x2="260" y1="70" y2="70"></line>
@@ -134,103 +175,108 @@
 </svg>
 </div>
 </div>
-<div class="about-story__visual reveal">
-<div class="about-story__arch-wrapper">
-<div class="about-story__arch-echo"></div>
-<div class="about-story__arch-frame">
-<img alt="Shreeyog residential architectural craft" class="about-story__arch-img" loading="lazy" src="images/services-luxury-balcony@2x.jpg"/>
 </div>
-<img alt="" aria-hidden="true" class="about-story__leaves" src="images/about-hanging-leaves.png"/>
+
+<!-- Bottom Smooth Wave into Journey Section -->
+<div aria-hidden="true" class="about-section-wave about-story__wave">
+<svg fill="none" preserveaspectratio="none" viewbox="0 0 1440 90">
+<path d="M0,40 C340,90 700,20 1060,65 C1240,85 1360,50 1440,35 L1440,90 L0,90 Z" fill="rgba(233, 232, 248, 0.65)"></path>
+<path d="M0,60 C280,25 640,85 960,45 C1180,20 1320,70 1440,55 L1440,90 L0,90 Z" fill="rgba(164, 203, 247, 0.4)"></path>
+</svg>
 </div>
-</div></div>
 </section>
+
 <!-- ======================================================
        3. OUR JOURNEY (SINCE 1992)
   ====================================================== -->
 <section class="about-journey" id="journey">
-<!-- Soft Background Wave Ribbons -->
+<!-- Soft Background Wave Ribbons in Lavender, Peach & Powder Blue -->
 <div aria-hidden="true" class="about-journey__waves">
 <svg fill="none" preserveaspectratio="none" viewbox="0 0 1440 520">
-<path d="M-60,340 C280,240 620,380 980,290 C1180,240 1340,250 1500,270 L1500,520 L-60,520 Z" fill="rgba(238, 228, 215, 0.45)"></path>
-<path d="M-60,400 C240,330 520,430 880,350 C1140,290 1320,330 1500,360 L1500,520 L-60,520 Z" fill="rgba(230, 218, 202, 0.38)"></path>
-<path d="M-60,460 C320,410 680,470 1020,410 C1220,370 1360,410 1500,430 L1500,520 L-60,520 Z" fill="rgba(222, 208, 190, 0.3)"></path>
+<path d="M-60,340 C280,240 620,380 980,290 C1180,240 1340,250 1500,270 L1500,520 L-60,520 Z" fill="rgba(233, 232, 248, 0.42)"></path>
+<path d="M-60,400 C240,330 520,430 880,350 C1140,290 1320,330 1500,360 L1500,520 L-60,520 Z" fill="rgba(245, 182, 158, 0.28)"></path>
+<path d="M-60,460 C320,410 680,470 1020,410 C1220,370 1360,410 1500,430 L1500,520 L-60,520 Z" fill="rgba(164, 203, 247, 0.35)"></path>
 </svg>
 </div>
-<!-- Bottom Left Blurred Leaves -->
-<div aria-hidden="true" class="about-journey__leaf-bl"></div>
-<!-- Bottom Right Architectural Building Sketch -->
-<div aria-hidden="true" class="about-journey__sketch-br">
-<img alt="" src="images/about-journey-building-sketch.png"/>
+
+<!-- Seamless Natural Floral Decoration on Left Edge -->
+<div aria-hidden="true" class="about-journey__floral about-journey__floral--tl">
+<img alt="" loading="lazy" src="images/about-journey-sprig.png"/>
 </div>
+
+<!-- Floating Petals -->
+<div aria-hidden="true" class="about-journey__petals">
+<span class="about-petal about-petal--1"></span>
+<span class="about-petal about-petal--4"></span>
+</div>
+
 <div class="about-journey__container reveal">
-<!-- Left: Arch-shaped Architectural Photo Frame with Echo Border -->
-<div class="about-journey__visual">
-<div class="about-journey__arch-wrapper">
+<!-- Preserved Visual Anchor (Hidden in Clean Full-Width Reference Mode) -->
+<div class="about-journey__visual" aria-hidden="true" style="display:none;">
 <div class="about-journey__arch-frame">
 <img alt="Serene luxury terrace overlooking sunny green landscapes" class="about-journey__arch-img" loading="lazy" src="images/about-journey-clean.jpg"/>
 </div>
-<div aria-hidden="true" class="about-journey__arch-echo"></div>
 </div>
-</div>
-<!-- Right: Heading and S-Curved Timeline -->
+
+<!-- Centered Heading & Horizontal S-Curved Timeline -->
 <div class="about-journey__content">
-<div class="editorial-eyebrow">
+<div class="editorial-eyebrow editorial-eyebrow--center">
+<span class="editorial-eyebrow__line"></span>
 <span>OUR JOURNEY SINCE 1992</span>
 <span class="editorial-eyebrow__line"></span>
 </div>
-<h2 class="about-journey__heading">Three Decades of Building Trust</h2>
-<!-- Curved Timeline Flow -->
-<div class="about-journey__timeline">
-<!-- SVG S-curve line with integrated anchored nodes -->
-<div aria-hidden="true" class="about-journey__curve-wrap">
-<svg class="about-journey__curve-svg" fill="none" preserveaspectratio="none" viewbox="0 0 1000 110">
-<!-- S-Curve Line -->
-<path d="M 120,63 C 140,64 150,65 160,65 C 280,74 380,78 500,72 C 640,66 740,40 840,26 C 865,22 885,20 900,19" stroke="#C49A6C" stroke-linecap="round" stroke-width="1.6"></path>
-<!-- Node 1 (1992-2005) -->
-<circle cx="160" cy="65" fill="#FAF7F2" r="8.5" stroke="#A87E4C" stroke-width="2.2"></circle>
-<!-- Node 2 (2005-2018) -->
-<circle cx="500" cy="72" fill="#FAF7F2" r="8.5" stroke="#A87E4C" stroke-width="2.2"></circle>
-<!-- Node 3 (2018-Present Active) -->
-<circle cx="840" cy="26" fill="rgba(229, 169, 98, 0.24)" r="16"></circle>
-<circle cx="840" cy="26" fill="#684832" r="8.5"></circle>
+<h2 class="about-journey__heading">Three Decades of Building Trust.</h2>
+
+<!-- Horizontal Wavy Timeline Flow -->
+<div class="about-journey__timeline-wrap">
+<!-- Connecting Peach Track -->
+<div aria-hidden="true" class="about-journey__track-wrap">
+<svg class="about-journey__track-svg" fill="none" preserveaspectratio="none" viewbox="0 0 1000 60">
+<path d="M60,32 C220,42 360,20 500,28 C640,36 780,18 940,22" stroke="#F5B69E" stroke-linecap="round" stroke-width="2.4"></path>
 </svg>
 </div>
-<!-- The 3 Milestones Grid -->
+
+<!-- 3 Milestones Grid -->
 <div class="about-journey__milestones">
 <!-- Milestone 1 -->
 <div class="about-journey__milestone about-journey__milestone--1">
-<div class="about-journey__marker">
-<span class="about-journey__node about-journey__node--hollow"></span>
-</div>
-<div class="about-journey__meta">
+<div class="about-journey__year-wrap">
 <span class="about-journey__year">1992 – 2005</span>
-<div class="about-journey__divider"></div>
+</div>
+<div class="about-journey__node-marker">
+<span class="about-journey__circle-node"></span>
+</div>
+<div class="about-journey__desc-wrap">
 <h3 class="about-journey__title">
                   Foundation &amp;<br/>Residential Excellence
                 </h3>
 </div>
 </div>
+
 <!-- Milestone 2 -->
 <div class="about-journey__milestone about-journey__milestone--2">
-<div class="about-journey__marker">
-<span class="about-journey__node about-journey__node--hollow"></span>
-</div>
-<div class="about-journey__meta">
+<div class="about-journey__year-wrap">
 <span class="about-journey__year">2005 – 2018</span>
-<div class="about-journey__divider"></div>
+</div>
+<div class="about-journey__node-marker">
+<span class="about-journey__circle-node"></span>
+</div>
+<div class="about-journey__desc-wrap">
 <h3 class="about-journey__title">
                   Commercial<br/>Expansion &amp;<br/>Modern Apartments
                 </h3>
 </div>
 </div>
-<!-- Milestone 3 -->
+
+<!-- Milestone 3 (Active Present) -->
 <div class="about-journey__milestone about-journey__milestone--3 about-journey__milestone--active">
-<div class="about-journey__marker">
-<span class="about-journey__node about-journey__node--solid"></span>
+<div class="about-journey__year-wrap">
+<span class="about-journey__badge">2018 – PRESENT</span>
 </div>
-<div class="about-journey__meta">
-<span class="about-journey__year about-journey__year--active">2018 – Present</span>
-<div class="about-journey__divider"></div>
+<div class="about-journey__node-marker">
+<span class="about-journey__circle-node about-journey__circle-node--active"></span>
+</div>
+<div class="about-journey__desc-wrap">
 <h3 class="about-journey__title">
                   Contemporary<br/>Architecture &amp;<br/>Modern Living
                 </h3>
@@ -240,24 +286,39 @@
 </div>
 </div>
 </div>
+
+<!-- Bottom Smooth Wave into Portfolio Section -->
+<div aria-hidden="true" class="about-section-wave about-journey__wave">
+<svg fill="none" preserveaspectratio="none" viewbox="0 0 1440 90">
+<path d="M0,35 C380,85 760,15 1100,60 C1280,80 1380,45 1440,30 L1440,90 L0,90 Z" fill="rgba(233, 232, 248, 0.7)"></path>
+<path d="M0,55 C300,20 680,80 1020,40 C1220,15 1340,65 1440,50 L1440,90 L0,90 Z" fill="rgba(164, 203, 247, 0.35)"></path>
+</svg>
+</div>
 </section>
+
 <!-- ======================================================
        4. PORTFOLIO TRANSITION
   ====================================================== -->
 <section class="about-portfolio" id="portfolio">
+<!-- Bottom Right Blooming Flower -->
+<div aria-hidden="true" class="about-portfolio__floral about-portfolio__floral--br">
+<img alt="" loading="lazy" src="images/services-flower-br-clean.png"/>
+</div>
+
 <div class="about-portfolio__container reveal">
-<!-- Left: Curvilinear Top-Right Frame Image -->
+<!-- Left: Clean Luxury Villa Presentation -->
 <div class="about-portfolio__visual">
-<div class="about-portfolio__frame-wrapper">
-<div class="about-portfolio__frame-echo"></div>
 <div class="about-portfolio__frame">
 <img alt="Shreeyog luxury residential projects" class="about-portfolio__img" loading="lazy" src="images/hero imag 1.jpg"/>
 </div>
 </div>
-</div>
+
 <!-- Right: Content & Action -->
 <div class="about-portfolio__content reveal reveal-delay-1">
-<p class="about-portfolio__eyebrow">PORTFOLIO TRANSITION</p>
+<div class="editorial-eyebrow">
+<span>PORTFOLIO TRANSITION</span>
+<span class="editorial-eyebrow__line"></span>
+</div>
 <h2 class="about-portfolio__heading">Spaces That Reflect Our Vision</h2>
 <p class="about-portfolio__desc">
           Explore Shreeyog's residential developments and discover spaces shaped by thoughtful planning and quality.
@@ -265,8 +326,8 @@
 <div class="about-portfolio__action">
 <a class="editorial-arrow-btn" href="projects.html">
 <span class="editorial-arrow-btn__circle">
-<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="18">
-<line x1="5" x2="19" y1="12" y2="12"></line>
+<svg fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="18">
+<line x1="5" y1="12" x2="19" y2="12"></line>
 <polyline points="12 5 19 12 12 19"></polyline>
 </svg>
 </span>
@@ -275,21 +336,24 @@
 </div>
 </div>
 </div>
-<!-- Soft Blurred Leaf Shadow Accent for Mobile -->
-<div aria-hidden="true" class="about-portfolio__leaf-shadow"></div>
 </section>
+
 <!-- ======================================================
        6. FINAL CTA
   ====================================================== -->
 <section class="about-final-cta" id="cta">
-<!-- Top Organic Dune Wave Transition -->
+<!-- Top Organic Wave Transition -->
 <div aria-hidden="true" class="about-final-cta__top-wave">
 <svg fill="none" preserveaspectratio="none" viewbox="0 0 1440 64">
-<path d="M0,0 L1440,0 L1440,22 C1260,10 1080,44 860,50 C600,56 420,16 240,14 C130,13 50,28 0,38 Z" fill="#FAF7F2"></path>
+<path d="M0,0 L1440,0 L1440,22 C1260,10 1080,44 860,50 C600,56 420,16 240,14 C130,13 50,28 0,38 Z" fill="rgba(141, 185, 240, 0.4)"></path>
 </svg>
 </div>
-<!-- Mountain Background Overlay on the right -->
-<div aria-hidden="true" class="about-final-cta__mountain-layer"></div>
+
+<!-- Subtle Corner Floral Spray -->
+<div aria-hidden="true" class="about-final-cta__floral about-final-cta__floral--br">
+<img alt="" src="images/services-flower-br-clean.png" loading="lazy"/>
+</div>
+
 <div class="about-final-cta__container reveal">
 <div class="about-final-cta__content">
 <h2 class="about-final-cta__heading">Build Your Future with Shreeyog</h2>
@@ -300,81 +364,181 @@
 <div class="about-final-cta__action">
 <a class="about-final-cta__btn" href="index.html#contact">
 <span>CONTACT US</span>
-<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14">
+<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24" width="14">
 <line x1="7" x2="17" y1="17" y2="7"></line>
 <polyline points="7 7 17 7 17 17"></polyline>
 </svg>
 </a>
 </div>
 </div>
+
+<!-- Bottom Wave Transition directly into White Footer -->
+<div aria-hidden="true" class="about-final-cta__bottom-wave">
+<svg fill="none" preserveaspectratio="none" viewbox="0 0 1440 70">
+<path d="M0,35 C320,68 640,12 960,48 C1180,68 1340,32 1440,20 L1440,70 L0,70 Z" fill="#FFFFFF"></path>
+</svg>
+</div>
 </section>
+
 <!-- ======================================================
-       FOOTER (PRESERVED)
+       FOOTER
+       Clean, minimal white footer: 3 columns (Brand, Quick Navigation, Contact & Office)
   ====================================================== -->
-<footer class="footer">
-<div class="footer__inner">
-<div class="footer__brand">
-<a aria-label="Shreeyog Builders — Home" href="index.html">
-<img alt="Shreeyog Builders" class="footer__logo" loading="lazy" src="images/shreeyog-logo.png" width="140"/>
+<footer class="footer" id="contact">
+<div class="container footer__container">
+<div class="footer__grid">
+
+<!-- Column 1: Brand -->
+<div class="footer__col footer__col--brand">
+<a href="index.html#home" class="footer__logo-wrap" aria-label="Shreeyog Builders — Home">
+<img
+  src="images/shreeyog-logo.png"
+  alt="Shreeyog Builders"
+  class="footer__logo"
+  width="150"
+  loading="lazy"
+/>
 </a>
 <p class="footer__tagline">Thoughtfully Designed. Beautifully Built.</p>
-<div aria-label="Social media profiles" class="footer__social">
-<a aria-label="Visit Shreeyog Builders on Facebook" class="footer__social-link" href="https://www.facebook.com/profile.php?id=100064135355593" rel="noopener noreferrer" target="_blank">
-<svg fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17">
-<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-</svg>
+<div class="footer__social" aria-label="Social media profiles">
+<a
+  href="https://www.facebook.com/profile.php?id=100064135355593"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="footer__social-link"
+  aria-label="Visit Shreeyog Builders on Facebook"
+>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+  </svg>
 </a>
-<a aria-label="Visit Shreeyog Builders on Instagram" class="footer__social-link" href="https://www.instagram.com/shreeyogbuilderslanddevelopers" rel="noopener noreferrer" target="_blank">
-<svg fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17">
-<rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
-<path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-<line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-</svg>
+<a
+  href="https://www.instagram.com/shreeyogbuilderslanddevelopers"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="footer__social-link"
+  aria-label="Visit Shreeyog Builders on Instagram"
+>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+  </svg>
 </a>
-<a aria-label="Visit Shreeyog Builders on YouTube" class="footer__social-link" href="https://www.youtube.com/@Shreeyogbuilders" rel="noopener noreferrer" target="_blank">
-<svg fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17">
-<path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
-<polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
-</svg>
+<a
+  href="https://www.youtube.com/@Shreeyogbuilders"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="footer__social-link"
+  aria-label="Visit Shreeyog Builders on YouTube"
+>
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+  </svg>
 </a>
 </div>
 </div>
-<nav aria-label="Footer navigation" class="footer__nav">
-<a href="index.html#home">Home</a>
-<a href="about.html">About</a>
-<a class="menu-overlay__link" href="projects.html">Projects</a>
-<a href="index.html#services">Services</a>
-<a href="index.html#contact">Contact</a>
-</nav>
-<p class="footer__copy">© 2026 Shreeyog Builders Pvt. Ltd. All rights reserved.</p>
+
+<!-- Column 2: Quick Navigation -->
+<div class="footer__col footer__col--nav">
+<h4 class="footer__heading">Quick Navigation</h4>
+<span class="footer__heading-line" aria-hidden="true"></span>
+<ul class="footer__links">
+<li><a href="index.html#home">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</div>
+
+<!-- Column 3: Contact & Office -->
+<div class="footer__col footer__col--contact">
+<h4 class="footer__heading">Contact &amp; Office</h4>
+<span class="footer__heading-line" aria-hidden="true"></span>
+<ul class="footer__contact-list">
+<li>
+  <div class="footer__contact-icon" aria-hidden="true">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </svg>
+  </div>
+  <span class="footer__contact-text">Nashik, Maharashtra, India</span>
+</li>
+<li>
+  <div class="footer__contact-icon" aria-hidden="true">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+    </svg>
+  </div>
+  <a href="tel:+919823534751" class="footer__contact-link">+91 98235 34751</a>
+</li>
+<li>
+  <div class="footer__contact-icon" aria-hidden="true">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+      <polyline points="22,6 12,13 2,6"/>
+    </svg>
+  </div>
+  <a href="mailto:hello@shreeyogbuilders.com" class="footer__contact-link">hello@shreeyogbuilders.com</a>
+</li>
+</ul>
+</div>
+
+</div>
+
+<!-- Bottom Section -->
+<div class="footer__bottom">
+<p class="footer__copy">&copy; 2026 Shreeyog Builders Pvt. Ltd. All rights reserved.</p>
+<a href="#top" class="footer__back-to-top" aria-label="Back to top of page">
+<span>BACK TO TOP</span>
+<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="18 15 12 9 6 15"/>
+</svg>
+</a>
+</div>
 </div>
 </footer>
+
 <!-- ======================================================
        MOBILE MENU OVERLAY (PRESERVED)
   ====================================================== -->
 <div aria-hidden="true" class="menu-overlay" id="menuOverlay">
-<div class="menu-overlay__header">
-<a aria-label="Shreeyog Builders — Home" class="menu-overlay__logo" href="index.html#home">
-<img alt="Shreeyog Builders" src="images/shreeyog-logo.png" width="125"/>
-</a>
-<button aria-label="Close menu" class="menu-overlay__close" id="menuClose">
-<span></span>
-<span></span>
-</button>
-</div>
-<nav aria-label="Website navigation" class="menu-overlay__nav">
-<a class="menu-overlay__link" href="index.html#home">Home</a>
-<a class="menu-overlay__link" href="about.html">About</a>
-<a class="menu-overlay__link" href="projects.html">Projects</a>
-<a class="menu-overlay__link" href="index.html#services">Services</a>
-<a class="menu-overlay__link" href="index.html#contact">Contact</a>
-</nav>
-<div class="menu-overlay__actions">
-<a class="menu-overlay__footer-contact" href="tel:+919823534751">
-<svg fill="none" height="14" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="14"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
-        +91 98235 34751
+  <!-- Top Center Logo -->
+  <a aria-label="Shreeyog Builders — Home" class="menu-overlay__logo" href="index.html#home">
+    <img alt="Shreeyog Builders" src="images/shreeyog-logo.png" width="130"/>
+  </a>
+
+  <!-- Top Right Close Button -->
+  <button aria-label="Close menu" class="menu-overlay__close" id="menuClose">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+    <span></span>
+    <span></span>
+  </button>
+
+  <!-- Center Content: Vertically Stacked -->
+  <div class="menu-overlay__body">
+    <nav aria-label="Website navigation" class="menu-overlay__nav">
+      <a class="menu-overlay__link" href="index.html#home">Home</a>
+      <a class="menu-overlay__link" href="about.html">About</a>
+      <a class="menu-overlay__link" href="projects.html">Projects</a>
+      <a class="menu-overlay__link" href="index.html#contact">Contact</a>
+    </nav>
+
+    <div class="menu-overlay__actions">
+      <a class="menu-overlay__enquire-btn" href="index.html#contact" id="mobileEnquireBtn">
+        Enquire Now
       </a>
-</div>
+      <a class="menu-overlay__footer-contact" href="tel:+919823534751">
+        <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="14"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"></path></svg>
+        <span>+91 98235 34751</span>
+      </a>
+    </div>
+  </div>
 </div>
 <script src="about.js"></script>
 </body>

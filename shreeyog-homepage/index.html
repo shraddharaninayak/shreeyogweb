@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shreeyog Builders — Spaces Designed to Inspire</title>
+  <title>Shreeyog Builders — Spaces Designed to Inspire | Nashik</title>
+  <meta name="description" content="Discover thoughtfully designed homes, premium construction quality, and iconic residential landmarks in Nashik by Shreeyog Builders. Building trust since 1992." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <!-- ======================================================
-       NAVIGATION
+       NAVIGATION (Previous Shreeyog Header Restored)
   ====================================================== -->
   <nav class="nav" id="mainNav">
     <div class="nav__left">
@@ -27,7 +28,7 @@
     </div>
 
     <div class="nav__center">
-      <a href="index.html#home" class="nav__logo" aria-label="Shreeyog Builders — Home">
+      <a href="#home" class="nav__logo" aria-label="Shreeyog Builders — Home">
         <img
           src="images/shreeyog-logo.png"
           alt="Shreeyog Builders"
@@ -39,17 +40,19 @@
 
     <div class="nav__right">
       <a href="tel:+919823534751" class="nav__contact" aria-label="Call +91 98235 34751">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
         <span>+91 98235 34751</span>
       </a>
       <button type="button" class="nav__search" id="navSearchBtn" aria-label="Enquire & Search">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       </button>
     </div>
   </nav>
 
   <!-- ======================================================
-       HERO
+       1. HERO SECTION
+       Full-width background video, premium navigation, headline,
+       short description and Explore Projects CTA.
   ====================================================== -->
   <section class="hero" id="home">
     <div class="hero__bg">
@@ -76,6 +79,11 @@
     </div>
 
     <div class="hero__content">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        <span>ESTABLISHED 1992 &bull; NASHIK, MAHARASHTRA</span>
+      </div>
+
       <h1 class="hero__heading">
         Building Dreams.<br />
         <em>Creating Landmarks.</em>
@@ -86,16 +94,16 @@
       </p>
 
       <div class="hero__cta-group">
-        <a href="projects.html" class="hero__btn hero__btn--primary">
+        <a href="#projects" class="btn btn--peach">
           <span>Explore Projects</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="5" y1="12" x2="19" y2="12"></line>
             <polyline points="12 5 19 12 12 19"></polyline>
           </svg>
         </a>
-        <button type="button" class="hero__btn hero__btn--secondary" id="bookVisitBtn">
+        <button type="button" class="btn btn--lavender" id="heroBookVisitBtn">
           <span>Book a Site Visit</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
             <line x1="16" y1="2" x2="16" y2="6"></line>
             <line x1="8" y1="2" x2="8" y2="6"></line>
@@ -107,16 +115,19 @@
 
     <div class="hero__bottom">
       <div class="hero__location">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
         <span>NASHIK, MAHARASHTRA</span>
       </div>
 
-      <a href="#about" class="hero__scroll-indicator" aria-label="Scroll to explore">
+      <a href="#about" class="hero__scroll-indicator" aria-label="Scroll to explore About Us">
         <span class="hero__scroll-label">SCROLL TO EXPLORE</span>
         <div class="hero__scroll-line"></div>
       </a>
 
-      <div class="hero__social">
+      <div class="hero__social" aria-label="Social media profiles">
         <a href="https://www.facebook.com/profile.php?id=100064135355593" target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
         <a href="https://www.instagram.com/shreeyogbuilderslanddevelopers" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
         <a href="https://www.youtube.com/@Shreeyogbuilders" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YT</a>
@@ -125,492 +136,645 @@
   </section>
 
   <!-- ======================================================
-       ABOUT SHREEYOG (WARM SUNSET ARCHITECTURAL SHOWCASE)
+       2. ABOUT US SECTION (Recreated per Reference Visual)
+       Panoramic sculpted composition: editorial typography on left,
+       realistic residential tower on right, decorative floral branches,
+       floating petals, and bottom-left layered waves.
   ====================================================== -->
-  <section class="intro" id="about">
-    <!-- Warm Sunset Architectural Backdrop (Desktop View: Exact uploaded image with subtle cream overlay on left) -->
-    <div class="intro__backdrop" aria-hidden="true">
+  <section class="about" id="about">
+    <!-- Desktop Panoramic Backdrop: Seamless Scene with Building, Palm Trees, Reflective Road, Branches, Petals -->
+    <div class="about__backdrop" aria-hidden="true">
       <picture>
-        <source srcset="images/about-golden-hour.webp" type="image/webp" />
+        <source srcset="images/about-scene-clean@2x.jpg" media="(min-width: 1200px)" />
         <img
-          src="images/about-golden-hour.jpg"
-          alt="Shreeyog Builders Architectural Residential Tower Nashik"
-          class="intro__backdrop-img"
+          src="images/about-scene-clean.jpg"
+          alt="Shreeyog Builders residential landmark with warm sunset atmosphere"
+          class="about__backdrop-img"
           loading="lazy"
           width="1024"
-          height="512"
-        />
-      </picture>
-      <div class="intro__backdrop-vignette" aria-hidden="true"></div>
-    </div>
-
-    <!-- Hanging leaves for mobile top-left corner -->
-    <div class="intro__leaves" aria-hidden="true">
-      <picture>
-        <source srcset="images/about-hanging-leaves.webp" type="image/webp" />
-        <img
-          src="images/about-hanging-leaves.png"
-          alt=""
-          class="intro__leaves-img"
-          loading="lazy"
-          width="320"
-          height="115"
+          height="500"
         />
       </picture>
     </div>
 
-    <!-- Content Container -->
-    <div class="intro__container">
-      <div class="intro__content">
-        <p class="intro__label reveal">
-          <span class="intro__label-text">ABOUT SHREEYOG</span>
-          <span class="intro__label-line" aria-hidden="true"></span>
-        </p>
-        <h2 class="intro__heading reveal reveal-delay-1" aria-label="Shreeyog Builders' approach is simple: Create thoughtful spaces, build with quality, and shape places that stand the test of time.">
-          <span class="intro__drop-cap" aria-hidden="true">S</span>hreeyog Builders'<br class="desktop-br" />
-          approach is simple:<br class="desktop-br" />
-          Create thoughtful spaces, build with quality,<br class="desktop-br" />
-          and shape places that stand the test of time.
-        </h2>
-        <p class="intro__body reveal reveal-delay-2">
-          Shreeyog Builders is a Nashik-based real estate developer creating residential and commercial spaces with a focus on quality, thoughtful planning and lasting value. Since 1992, we have been creating vibrant living spaces designed around the evolving needs of modern communities.
-        </p>
-        <a href="about.html" class="intro__cta reveal reveal-delay-3" aria-label="Learn more about Shreeyog Builders">
-          <span class="intro__cta-circle" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </span>
-          <span class="intro__cta-text">LEARN MORE</span>
-        </a>
-      </div>
-
-      <!-- Mobile Architectural Visual (Full-width with Curved Arch & Thin Golden Border) -->
-      <div class="intro__mobile-visual reveal reveal-delay-2" aria-hidden="true">
-        <picture>
-          <source srcset="images/about-mobile-arch@2x.webp" type="image/webp" />
-          <img
-            src="images/about-mobile-arch.jpg"
-            alt="Shreeyog Architectural Residential Tower Nashik"
-            class="intro__mobile-img"
-            loading="lazy"
-            width="565"
-            height="509"
-          />
-        </picture>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================
-       FULL-WIDTH STATEMENT
-  ====================================================== -->
-  <section class="statement">
-    <div class="statement__bg">
-      <img
-        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80"
-        alt="Architectural interior detail"
-        class="statement__img"
-        loading="lazy"
-      />
-      <div class="statement__overlay"></div>
+    <!-- Top-Left Sculpted Botanical Branch (Mobile & Scalable Overlay) -->
+    <div class="about__branch about__branch--tl" aria-hidden="true">
+      <img src="images/about-mobile-branch-tl.png" alt="" class="about__branch-img" loading="lazy" width="230" height="135" />
     </div>
 
-    <div class="statement__decor" aria-hidden="true">
-      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="8"  y="8"  width="48" height="48" stroke="rgba(255,255,255,0.25)" stroke-width="0.8"/>
-        <rect x="64" y="8"  width="48" height="48" stroke="rgba(255,255,255,0.25)" stroke-width="0.8"/>
-        <rect x="8"  y="64" width="48" height="48" stroke="rgba(255,255,255,0.25)" stroke-width="0.8"/>
-        <rect x="64" y="64" width="48" height="48" stroke="rgba(255,255,255,0.25)" stroke-width="0.8"/>
+    <!-- Top-Right Sculpted Botanical Branch (Mobile & Scalable Overlay) -->
+    <div class="about__branch about__branch--tr" aria-hidden="true">
+      <img src="images/about-branch-tr.png" alt="" class="about__branch-img" loading="lazy" width="204" height="280" />
+    </div>
+
+    <!-- Mobile Bottom Flowing Waves and Botanical Decor -->
+    <div class="about__bottom-decor" aria-hidden="true">
+      <img src="images/about-mobile-bottom-clean.jpg" alt="" class="about__bottom-decor-img" loading="lazy" width="575" height="128" />
+    </div>
+
+    <!-- Floating Petal Accents across the sky -->
+    <div class="about__petals" aria-hidden="true">
+      <span class="about__petal about__petal--1"></span>
+      <span class="about__petal about__petal--2"></span>
+      <span class="about__petal about__petal--3"></span>
+      <span class="about__petal about__petal--4"></span>
+      <span class="about__petal about__petal--5"></span>
+    </div>
+
+    <!-- Bottom-Left Sculptural Layered Waves -->
+    <div class="about__wave about__wave--bl" aria-hidden="true">
+      <svg viewBox="0 0 580 380" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M-50 400 C 70 360, 200 310, 255 210 C 300 130, 230 50, 140 90 C 55 130, -10 240, -50 280 Z" fill="url(#wave-bl-1)" opacity="0.9" />
+        <path d="M-50 400 C 110 380, 255 335, 330 245 C 385 170, 330 100, 240 125 C 155 155, 35 300, -50 350 Z" fill="url(#wave-bl-2)" opacity="0.75" />
+        <path d="M-50 400 C 50 380, 175 345, 220 270 C 265 205, 220 150, 145 190 C 80 215, 10 335, -50 375 Z" fill="url(#wave-bl-3)" opacity="0.55" />
+        <path d="M-50 400 C 125 385, 265 330, 335 240 C 390 165, 345 95, 255 120" stroke="url(#wave-bl-edge)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.9" />
+        <defs>
+          <linearGradient id="wave-bl-1" x1="-50" y1="400" x2="320" y2="80" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#E9E8F8" stop-opacity="0.95" />
+            <stop offset="0.6" stop-color="#E9E8F8" stop-opacity="0.75" />
+            <stop offset="1" stop-color="#8DB9F0" stop-opacity="0.15" />
+          </linearGradient>
+          <linearGradient id="wave-bl-2" x1="-50" y1="400" x2="360" y2="110" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FFFFFF" stop-opacity="0.92" />
+            <stop offset="0.6" stop-color="#E9E8F8" stop-opacity="0.6" />
+            <stop offset="1" stop-color="#F5B69E" stop-opacity="0.25" />
+          </linearGradient>
+          <linearGradient id="wave-bl-3" x1="-50" y1="400" x2="250" y2="160" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#F5B69E" stop-opacity="0.65" />
+            <stop offset="0.7" stop-color="#E9E8F8" stop-opacity="0.7" />
+            <stop offset="1" stop-color="#8DB9F0" stop-opacity="0.1" />
+          </linearGradient>
+          <linearGradient id="wave-bl-edge" x1="-50" y1="400" x2="350" y2="110" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FFFFFF" stop-opacity="0.4" />
+            <stop offset="0.5" stop-color="#F5B69E" stop-opacity="1" />
+            <stop offset="1" stop-color="#E9E8F8" stop-opacity="0.2" />
+          </linearGradient>
+        </defs>
       </svg>
     </div>
 
-    <div class="statement__content">
-      <h2 class="statement__heading">
-        <span class="statement__heading-line statement__heading-line--1">The complete living experience,</span>
-        <em class="statement__heading-line statement__heading-line--2">designed around you.</em>
-      </h2>
-    </div>
+    <div class="container about__container">
+      <div class="about__layout">
+        <!-- Content Column (Left on Desktop; Full width on Mobile) -->
+        <div class="about__content">
+          <div class="about__label-row reveal">
+            <span class="about__label-text">ABOUT SHREEYOG</span>
+            <span class="about__label-line" aria-hidden="true"></span>
+          </div>
 
-    <div class="statement__inset">
-      <img
-        src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=500&q=80"
-        alt="Interior detail"
-        loading="lazy"
-      />
+          <h2 class="about__heading reveal reveal-delay-1" aria-label="Shreeyog Builders' approach is simple: Create thoughtful spaces, build with quality, and shape places that stand the test of time.">
+            <span class="about__drop-cap" aria-hidden="true">S</span>hreeyog Builders'<br class="desktop-br" />
+            approach is simple:<br class="desktop-br" />
+            Create thoughtful spaces, build with quality,<br class="desktop-br" />
+            and shape places that stand the test of time.
+          </h2>
+
+          <div class="about__body-wrap reveal reveal-delay-2">
+            <div class="about__body-accent" aria-hidden="true"></div>
+            <p class="about__body">
+              Shreeyog Builders is a Nashik-based real estate developer creating residential and commercial spaces with a focus on quality, thoughtful planning, and lasting value. Since 1992, we have been creating vibrant living spaces designed around the evolving needs of modern communities.
+            </p>
+          </div>
+
+          <!-- Mobile Only: Realistic Residential Tower (Ordered after Content, before CTA per Requirement 6) -->
+          <div class="about__mobile-building reveal reveal-delay-2" aria-hidden="true">
+            <img
+              src="images/about-building-mobile-clean.jpg"
+              alt="Shreeyog Builders residential landmark tower with warm sunset illumination"
+              class="about__mobile-building-img"
+              loading="lazy"
+              width="498"
+              height="376"
+            />
+          </div>
+
+          <!-- CTA Button (Follows Content on Desktop; Follows Building on Mobile) -->
+          <div class="about__actions reveal reveal-delay-3">
+            <a href="about.html" class="about__cta-btn" aria-label="Learn more about Shreeyog Builders">
+              <span class="about__cta-circle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#18264B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+              <span class="about__cta-label">LEARN MORE</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Desktop Right Spacer: Reserves right half for the building in the panoramic scene -->
+        <div class="about__desktop-spacer" aria-hidden="true"></div>
+      </div>
     </div>
   </section>
 
   <!-- ======================================================
-       EDITORIAL SERVICES ("HOW WE CAN HELP")
+       3. OUR PROJECTS SECTION
+       Display ONLY 3 featured projects matching the approved reference design.
   ====================================================== -->
-  <section class="services" id="services">
-    <!-- Top-left hanging leaves along section boundary -->
-    <div class="services__leaves-tl" aria-hidden="true">
-      <picture>
-        <source srcset="images/services-leaves-tl.webp" type="image/webp" />
-        <img
-          src="images/services-leaves-tl.png"
-          alt=""
-          loading="lazy"
-          width="540"
-          height="240"
-        />
-      </picture>
+  <section class="projects-section" id="projects" aria-labelledby="projectsHeading">
+    <!-- Cohesive Continuous Floral Decoration along Upper Edge -->
+    <div class="projects__decor-wrap" aria-hidden="true">
+      <img
+        src="images/projects-top-clean.jpg"
+        alt=""
+        class="projects__decor-banner"
+      />
     </div>
 
-    <!-- Bottom-right natural leafy branch along section boundary -->
-    <div class="services__leaves-br" aria-hidden="true">
-      <picture>
-        <source srcset="images/services-leaves-br.webp" type="image/webp" />
-        <img
-          src="images/services-leaves-br.png"
-          alt=""
-          loading="lazy"
-          width="139"
-          height="136"
-        />
-      </picture>
-    </div>
-
-    <!-- Oversized subtle decorative background text -->
-    <div class="services__bg-text" aria-hidden="true">SERVICE</div>
-
-    <div class="services__inner">
-      <div class="services__left reveal">
-        <div class="services__img-frame">
-          <picture>
-            <source srcset="images/services-luxury-balcony@2x.webp" type="image/webp" />
-            <img
-              src="images/services-luxury-balcony.jpg"
-              alt="Modern luxury residential architecture with warm sunset lighting, glass balconies and greenery"
-              class="services__img"
-              loading="lazy"
-              width="760"
-              height="748"
-            />
-          </picture>
+    <div class="container projects__container">
+      <!-- Section Header -->
+      <div class="projects__header text-center reveal">
+        <div class="projects__eyebrow">
+          <span class="projects__eyebrow-line"></span>
+          <span class="projects__eyebrow-text">OUR PROJECTS</span>
+          <span class="projects__eyebrow-line"></span>
         </div>
-      </div>
-      <div class="services__right">
-        <p class="services__label reveal">
-          <span class="services__label-text">HOW WE CAN HELP</span>
-          <span class="services__label-line" aria-hidden="true"></span>
-        </p>
-        <h2 class="services__heading reveal reveal-delay-1" aria-label="Designed with purpose. Built for the future.">
-          <span class="services__heading-line services__heading-line--1">
-            <span class="services__drop-cap" aria-hidden="true">D</span>esigned with purpose.
-          </span>
-          <span class="services__heading-line services__heading-line--2">Built for the future.</span>
+        <h2 class="projects__title" id="projectsHeading">
+          Thoughtfully Crafted <em>Landmarks</em>
         </h2>
-        <p class="services__body reveal reveal-delay-2">
-          From site selection to handover, Shreeyog manages every dimension of the residential development journey. Our integrated approach ensures precision at every stage, architectural integrity, material quality, and living comfort are never compromised.
+        <p class="projects__subtitle">
+          Explore our ongoing developments and completed residential communities across prime, fast-growing locations in Nashik.
         </p>
-        <a href="#contact" class="services__cta reveal reveal-delay-3" aria-label="Learn more about our services">
-          <span class="services__cta-circle" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </span>
-          <span class="services__cta-text">LEARN MORE</span>
+      </div>
+
+      <!-- Featured 3 Projects Row (Desktop 3 in one row) -->
+      <div class="projects__grid">
+
+        <!-- Card 1: ShreeVenkatesh Park -->
+        <article class="projects__card projects__card--venkatesh reveal">
+          <a href="venkatesh-brochure/shree-venkatesh.html" class="projects__card-link-wrapper" aria-label="Explore ShreeVenkatesh Park in Khode Nagar, Nashik">
+            <div class="projects__card-media">
+              <img
+                src="images/projects/shree-venkatesh.jpg"
+                alt="ShreeVenkatesh Park residential building in Khode Nagar, Nashik by Shreeyog Builders"
+                class="projects__card-img"
+                loading="lazy"
+              />
+              <span class="projects__card-badge projects__card-badge--status">ONGOING DEVELOPMENT</span>
+              <span class="projects__card-badge projects__card-badge--tag">2 &amp; 3 BHK LUXURY</span>
+            </div>
+          </a>
+          <div class="projects__card-info">
+            <div class="projects__card-location">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Khode Nagar, Nashik</span>
+            </div>
+            <div class="projects__card-footer">
+              <h3 class="projects__card-title">
+                <a href="venkatesh-brochure/shree-venkatesh.html">ShreeVenkatesh Park</a>
+              </h3>
+              <a href="venkatesh-brochure/shree-venkatesh.html" class="projects__card-arrow" aria-label="View ShreeVenkatesh Park details">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#18264B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: ShreeBramhand -->
+        <article class="projects__card projects__card--bramhand reveal reveal-delay-1">
+          <a href="bramhand-brochure/shree-bramhand.html" class="projects__card-link-wrapper" aria-label="Explore ShreeBramhand in Bodhale Nagar, Nashik">
+            <div class="projects__card-media">
+              <img
+                src="images/projects/shree-bramhand.jpg"
+                alt="ShreeBramhand luxury residential tower in Bodhale Nagar, Nashik by Shreeyog Builders"
+                class="projects__card-img"
+                loading="lazy"
+              />
+              <span class="projects__card-badge projects__card-badge--status">ONGOING DEVELOPMENT</span>
+              <span class="projects__card-badge projects__card-badge--tag">MODERN LIVING</span>
+            </div>
+          </a>
+          <div class="projects__card-info">
+            <div class="projects__card-location">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Bodhale Nagar, Nashik</span>
+            </div>
+            <div class="projects__card-footer">
+              <h3 class="projects__card-title">
+                <a href="bramhand-brochure/shree-bramhand.html">ShreeBramhand</a>
+              </h3>
+              <a href="bramhand-brochure/shree-bramhand.html" class="projects__card-arrow" aria-label="View ShreeBramhand details">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#18264B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: ShreeViswa -->
+        <article class="projects__card projects__card--viswa reveal reveal-delay-2">
+          <a href="vishwa-brochure/shree-vishwa.html" class="projects__card-link-wrapper" aria-label="Explore ShreeViswa in Karmayogi Nagar, Nashik">
+            <div class="projects__card-media">
+              <img
+                src="images/projects/shree-safalya.jpg"
+                alt="ShreeViswa contemporary residences in Karmayogi Nagar, Nashik by Shreeyog Builders"
+                class="projects__card-img"
+                loading="lazy"
+              />
+              <span class="projects__card-badge projects__card-badge--status">ONGOING DEVELOPMENT</span>
+              <span class="projects__card-badge projects__card-badge--tag">CONTEMPORARY</span>
+            </div>
+          </a>
+          <div class="projects__card-info">
+            <div class="projects__card-location">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Karmayogi Nagar, Nashik</span>
+            </div>
+            <div class="projects__card-footer">
+              <h3 class="projects__card-title">
+                <a href="vishwa-brochure/shree-vishwa.html">ShreeViswa</a>
+              </h3>
+              <a href="vishwa-brochure/shree-vishwa.html" class="projects__card-arrow" aria-label="View ShreeViswa details">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#18264B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Centered Peach EXPLORE PROJECTS Button -->
+      <div class="projects__action text-center reveal">
+        <a href="projects.html" class="projects__cta-btn">
+          <span>EXPLORE PROJECTS</span>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
         </a>
       </div>
     </div>
   </section>
 
   <!-- ======================================================
-       TESTIMONIALS
+       4. TESTIMONIALS SECTION
+       Matching reference design: Full-width modern living room
+       with soft Powder Blue / Lavender overlay, elegant serif quote,
+       client avatar & credentials, and minimal carousel controls.
   ====================================================== -->
-  <section class="testimonials">
-    <div class="testimonials__bg">
-      <img
-        src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1920&q=80"
-        alt="Premium residence bedroom"
-        class="testimonials__img"
-        loading="lazy"
-      />
-      <div class="testimonials__overlay"></div>
+  <section class="testimonials-section" id="testimonials" aria-label="Client Testimonials">
+    <!-- Full-width living room panoramic background with floral corners & waves -->
+    <div class="testimonials__bg-wrap" aria-hidden="true">
+      <img src="images/testimonials-panoramic-bg.jpg" alt="" class="testimonials__bg-img" />
+      <div class="testimonials__bg-overlay"></div>
     </div>
 
-    <div class="testimonials__content">
-      <p class="section-label section-label--light">HAPPY CLIENTS</p>
-      <div class="testimonials__slider">
-        <div class="testimonials__track" id="testimonialsTrack"></div>
+    <div class="container testimonials-container">
+      
+      <!-- Small Centered Heading: HAPPY CLIENTS -->
+      <div class="testimonials-eyebrow-wrap reveal">
+        <p class="testimonials-eyebrow">
+          <span class="testimonials-eyebrow__line"></span>
+          <span>HAPPY CLIENTS</span>
+          <span class="testimonials-eyebrow__line"></span>
+        </p>
       </div>
-      <div class="testimonials__dots" id="testimonialDots"></div>
+
+      <!-- Functional Slider Container (No white cards, no boxed containers) -->
+      <div class="testimonials-slider-wrap reveal">
+        <div class="testimonials-slider" id="testimonialsSlider">
+          <div class="testimonials-track" id="testimonialsTrack">
+
+            <!-- Testimonial 1 (Mockup Reference Design) -->
+            <div class="testimonial-slide active">
+              <blockquote class="testimonial-quote">
+                “From the first consultation to the handover, the entire experience was seamless. We could not be happier with our new home.”
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-label="Dr. Amit Deshmukh initials">
+                  <span>AD</span>
+                </div>
+                <div class="testimonial-author__divider" aria-hidden="true"></div>
+                <div class="testimonial-author__info">
+                  <h4 class="testimonial-name">Dr. Amit Deshmukh</h4>
+                  <p class="testimonial-role">Resident at ShreeBramhand, Nashik</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-slide">
+              <blockquote class="testimonial-quote">
+                “Buying our 3 BHK home at Shreeyog was the best decision we have ever made. The construction finish, ample balcony light, and attention to detail are simply unmatched in Nashik.”
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-label="Rajesh & Sunita Kulkarni initials">
+                  <span>RK</span>
+                </div>
+                <div class="testimonial-author__divider" aria-hidden="true"></div>
+                <div class="testimonial-author__info">
+                  <h4 class="testimonial-name">Rajesh &amp; Sunita Kulkarni</h4>
+                  <p class="testimonial-role">Homeowners at ShreeVenkatesh Park, Nashik</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-slide">
+              <blockquote class="testimonial-quote">
+                “As an architect myself, I scrutinized the structural blueprints and layout proportions. Shreeyog's commitment to space planning, ventilation, and concrete grade exceeded my highest benchmarks.”
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-label="Vikas Patil initials">
+                  <span>VP</span>
+                </div>
+                <div class="testimonial-author__divider" aria-hidden="true"></div>
+                <div class="testimonial-author__info">
+                  <h4 class="testimonial-name">Vikas Patil</h4>
+                  <p class="testimonial-role">Architect &amp; Homeowner at ShreeSafalya, Nashik</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 4 -->
+            <div class="testimonial-slide">
+              <blockquote class="testimonial-quote">
+                “Our family has lived in a Shreeyog apartment for over eight years. Even today, the plumbing, plastering, and common spaces remain pristine. That is true quality that stands the test of time.”
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-label="Pooja & Sachin Shinde initials">
+                  <span>PS</span>
+                </div>
+                <div class="testimonial-author__divider" aria-hidden="true"></div>
+                <div class="testimonial-author__info">
+                  <h4 class="testimonial-name">Pooja &amp; Sachin Shinde</h4>
+                  <p class="testimonial-role">Homeowners at ShreeVishwa, Nashik</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slider Controls: Minimal Circular Arrows & Pagination Dots -->
+        <div class="testimonials-controls">
+          <button type="button" class="testimonials-nav-btn testimonials-nav-btn--prev" id="testimonialPrev" aria-label="Previous testimonial">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+
+          <div class="testimonials-dots" id="testimonialDots" role="tablist" aria-label="Testimonial slides"></div>
+
+          <button type="button" class="testimonials-nav-btn testimonials-nav-btn--next" id="testimonialNext" aria-label="Next testimonial">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+
+      </div>
     </div>
   </section>
 
   <!-- ======================================================
-       AWARDS & CERTIFICATIONS
+       5. OUR ACHIEVEMENTS SECTION
+       Redesigned per reference design: 
+       Centered heading, main title, existing description,
+       two equally sized achievement cards with category & year,
+       paper flowers, floating petals and flowing waves.
   ====================================================== -->
-  <section class="awards" id="awards">
-    <!-- Subtle, realistic natural leaf shadows integrated directly inside section background -->
-    <svg class="awards__shadow-canvas" viewBox="0 0 1200 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <defs>
-        <filter id="awards-shadow-blur-tl" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="9" />
-        </filter>
-        <filter id="awards-shadow-blur-tr" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="9" />
-        </filter>
-      </defs>
-      <!-- Top-Left Foliage Shadow -->
-      <g filter="url(#awards-shadow-blur-tl)" fill="#594638" opacity="0.13">
-        <path d="M-20 -10 Q 60 40 190 95" stroke="#594638" stroke-width="4" fill="none"/>
-        <path d="M40 30 Q 110 70 160 125" stroke="#594638" stroke-width="3" fill="none"/>
-        <ellipse cx="45" cy="18" rx="30" ry="13" transform="rotate(32 45 18)"/>
-        <ellipse cx="82" cy="40" rx="34" ry="15" transform="rotate(28 82 40)"/>
-        <ellipse cx="120" cy="58" rx="32" ry="14" transform="rotate(22 120 58)"/>
-        <ellipse cx="158" cy="80" rx="28" ry="12" transform="rotate(35 158 80)"/>
-        <ellipse cx="192" cy="102" rx="24" ry="10" transform="rotate(30 192 102)"/>
-        <ellipse cx="32" cy="45" rx="25" ry="11" transform="rotate(55 32 45)"/>
-        <ellipse cx="68" cy="70" rx="28" ry="12" transform="rotate(48 68 70)"/>
-        <ellipse cx="102" cy="92" rx="30" ry="13" transform="rotate(42 102 92)"/>
-        <ellipse cx="140" cy="120" rx="26" ry="11" transform="rotate(38 140 120)"/>
-        <ellipse cx="170" cy="136" rx="22" ry="9" transform="rotate(45 170 136)"/>
-        <circle cx="10" cy="10" r="50" opacity="0.6"/>
-        <circle cx="75" cy="28" r="38" opacity="0.5"/>
-      </g>
-      <!-- Top-Right Foliage Shadow -->
-      <g filter="url(#awards-shadow-blur-tr)" fill="#594638" opacity="0.13">
-        <path d="M1220 -10 Q 1140 40 1010 95" stroke="#594638" stroke-width="4" fill="none"/>
-        <path d="M1160 30 Q 1090 70 1040 125" stroke="#594638" stroke-width="3" fill="none"/>
-        <ellipse cx="1155" cy="18" rx="30" ry="13" transform="rotate(-32 1155 18)"/>
-        <ellipse cx="1118" cy="40" rx="34" ry="15" transform="rotate(-28 1118 40)"/>
-        <ellipse cx="1080" cy="58" rx="32" ry="14" transform="rotate(-22 1080 58)"/>
-        <ellipse cx="1042" cy="80" rx="28" ry="12" transform="rotate(-35 1042 80)"/>
-        <ellipse cx="1008" cy="102" rx="24" ry="10" transform="rotate(-30 1008 102)"/>
-        <ellipse cx="1168" cy="45" rx="25" ry="11" transform="rotate(-55 1168 45)"/>
-        <ellipse cx="1132" cy="70" rx="28" ry="12" transform="rotate(-48 1132 70)"/>
-        <ellipse cx="1098" cy="92" rx="30" ry="13" transform="rotate(-42 1098 92)"/>
-        <ellipse cx="1060" cy="120" rx="26" ry="11" transform="rotate(-38 1060 120)"/>
-        <ellipse cx="1030" cy="136" rx="22" ry="9" transform="rotate(-45 1030 136)"/>
-        <circle cx="1190" cy="10" r="50" opacity="0.6"/>
-        <circle cx="1125" cy="28" r="38" opacity="0.5"/>
-      </g>
-    </svg>
+  <section class="achievements-section" id="achievements" aria-label="Our Achievements">
+    <!-- Full-width floral & wave panoramic background -->
+    <div class="achievements__bg-wrap" aria-hidden="true">
+      <img src="images/achievements-panoramic-bg.jpg" alt="" class="achievements__bg-img" />
+      <div class="achievements__bg-overlay"></div>
+    </div>
 
-    <div class="awards__inner">
-      <div class="awards__header reveal">
-        <p class="awards__label">
-          <span class="awards__label-line" aria-hidden="true"></span>
-          <span class="awards__label-text">OUR ACHIEVEMENTS</span>
-          <span class="awards__label-line" aria-hidden="true"></span>
+    <div class="container achievements__container">
+      <div class="section-header text-center reveal">
+        <p class="section-label">
+          <span class="section-label__line"></span>
+          <span>OUR ACHIEVEMENTS</span>
+          <span class="section-label__line"></span>
         </p>
-        <h2 class="awards__heading">
-          Awards &amp; <em>Certifications</em>
+        <h2 class="section-title">
+          Industry Awards &amp; <em>Certifications</em>
         </h2>
-        <p class="awards__subtext">
-          Recognizing our commitment to quality, thoughtful development, and excellence in construction.
+        <p class="section-subtitle">
+          Honored by the Builders Association of India and celebrated industry platforms for construction excellence and landmark residential developments.
         </p>
       </div>
 
-      <div class="awards__gallery">
-        <!-- Award 1: Builders Day Award Photograph -->
-        <article class="award-card reveal">
-          <div class="award-card__frame">
-            <div class="award-card__media">
-              <img
-                src="images/builders-day-award-2015.jpg"
-                alt="Shreeyog Builders receiving recognition at the Builders Day celebration in 2015."
-                class="award-card__img award-card__img--photo"
-                loading="lazy"
-                width="720"
-                height="405"
-              />
-            </div>
+      <!-- Two Equally Sized Achievement Cards -->
+      <div class="achievements-grid reveal">
+        <!-- Card 1: Builders Day 2015 Recognition -->
+        <article class="achievement-card">
+          <div class="achievement-card__media">
+            <img
+              src="images/builders-day-award-2015.jpg"
+              alt="Shreeyog Builders receiving recognition at Builders Day celebration in 2015"
+              class="achievement-card__img achievement-card__img--cover"
+              loading="lazy"
+              width="700"
+              height="525"
+            />
           </div>
-          <div class="award-card__info">
-            <div class="award-card__icon-col" aria-hidden="true">
-              <svg class="award-card__icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <!-- Laurel Left -->
-                <path d="M16 48C11 40 10 28 14 18" stroke="#B99568" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="M12 43C9 41 8 37 10 35C12 37 13 41 12 43Z" fill="#B99568"/>
-                <path d="M10 34C7 32 6 28 8 26C10 28 11 32 10 34Z" fill="#B99568"/>
-                <path d="M10 25C8 23 8 19 10 17C12 19 12 23 10 25Z" fill="#B99568"/>
-                <path d="M13 18C12 15 13 11 15 10C16 12 16 16 13 18Z" fill="#B99568"/>
-                <path d="M16 48C18 46 22 47 23 49C21 50 17 50 16 48Z" fill="#B99568"/>
-                <path d="M13 39C15 37 19 38 20 40C18 41 14 41 13 39Z" fill="#B99568"/>
-                <path d="M12 30C14 28 18 29 19 31C17 32 13 32 12 30Z" fill="#B99568"/>
-                <path d="M13 21C15 19 19 20 20 22C18 23 14 23 13 21Z" fill="#B99568"/>
-                <!-- Laurel Right -->
-                <path d="M48 48C53 40 54 28 50 18" stroke="#B99568" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="M52 43C55 41 56 37 54 35C52 37 51 41 52 43Z" fill="#B99568"/>
-                <path d="M54 34C57 32 58 28 56 26C54 28 53 32 54 34Z" fill="#B99568"/>
-                <path d="M54 25C56 23 56 19 54 17C52 19 52 23 54 25Z" fill="#B99568"/>
-                <path d="M51 18C52 15 51 11 49 10C48 12 48 16 51 18Z" fill="#B99568"/>
-                <path d="M48 48C46 46 42 47 41 49C43 50 47 50 48 48Z" fill="#B99568"/>
-                <path d="M51 39C49 37 45 38 44 40C46 41 50 41 51 39Z" fill="#B99568"/>
-                <path d="M52 30C50 28 46 29 45 31C47 32 51 32 52 30Z" fill="#B99568"/>
-                <path d="M51 21C49 19 45 20 44 22C46 23 50 23 51 21Z" fill="#B99568"/>
-                <!-- Trophy Center -->
-                <path d="M25 18H39V29C39 33 36 36 32 36C28 36 25 33 25 29V18Z" stroke="#B99568" stroke-width="1.8" fill="#B99568" fill-opacity="0.15"/>
-                <path d="M25 21H21C19.5 21 18.5 22.5 19 24C19.8 26.5 22 28 25 28.5" stroke="#B99568" stroke-width="1.6" stroke-linecap="round"/>
-                <path d="M39 21H43C44.5 21 45.5 22.5 45 24C44.2 26.5 42 28 39 28.5" stroke="#B99568" stroke-width="1.6" stroke-linecap="round"/>
-                <path d="M32 36V43" stroke="#B99568" stroke-width="2" stroke-linecap="round"/>
-                <path d="M26 43H38" stroke="#B99568" stroke-width="2" stroke-linecap="round"/>
-                <path d="M24 47H40" stroke="#B99568" stroke-width="2.2" stroke-linecap="round"/>
-              </svg>
+          <div class="achievement-card__footer">
+            <div class="achievement-card__meta">
+              <span class="achievement-card__badge">INDUSTRY RECOGNITION</span>
+              <span class="achievement-card__divider" aria-hidden="true"></span>
             </div>
-            <div class="award-card__divider" aria-hidden="true"></div>
-            <div class="award-card__text-col">
-              <span class="award-card__badge">INDUSTRY RECOGNITION</span>
-              <h3 class="award-card__title">Builders Day Recognition | 2015</h3>
-              <p class="award-card__desc">
-                Awarded at the Builders Association of India, Nashik Centre's Builders Day celebration in 2015, recognizing architectural contribution and quality construction.
-              </p>
-            </div>
+            <span class="achievement-card__year">2015</span>
           </div>
-          <div class="award-card__corner" aria-hidden="true"></div>
         </article>
 
-        <!-- Award 2: Best Building of the Year Certificate -->
-        <article class="award-card reveal reveal-delay-1">
-          <div class="award-card__frame">
-            <div class="award-card__media">
-              <img
-                src="images/shreesankalp-best-building-certificate.jpg"
-                alt="Certificate recognizing Shreesankalp Apartment as Best Building of the Year 2013–15."
-                class="award-card__img award-card__img--cert"
-                loading="lazy"
-                width="720"
-                height="405"
-              />
-            </div>
+        <!-- Card 2: Builders Association of India Certificate, 2013-15 -->
+        <article class="achievement-card">
+          <div class="achievement-card__media achievement-card__media--white">
+            <img
+              src="images/shreesankalp-best-building-certificate.jpg"
+              alt="Builders Association of India Certificate recognizing Shreesankalp Apartment as Best Building of the Year 2013-15"
+              class="achievement-card__img achievement-card__img--contain"
+              loading="lazy"
+              width="1000"
+              height="662"
+            />
           </div>
-          <div class="award-card__info">
-            <div class="award-card__icon-col" aria-hidden="true">
-              <svg class="award-card__icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <!-- Laurel Left -->
-                <path d="M16 48C11 40 10 28 14 18" stroke="#B99568" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="M12 43C9 41 8 37 10 35C12 37 13 41 12 43Z" fill="#B99568"/>
-                <path d="M10 34C7 32 6 28 8 26C10 28 11 32 10 34Z" fill="#B99568"/>
-                <path d="M10 25C8 23 8 19 10 17C12 19 12 23 10 25Z" fill="#B99568"/>
-                <path d="M13 18C12 15 13 11 15 10C16 12 16 16 13 18Z" fill="#B99568"/>
-                <path d="M16 48C18 46 22 47 23 49C21 50 17 50 16 48Z" fill="#B99568"/>
-                <path d="M13 39C15 37 19 38 20 40C18 41 14 41 13 39Z" fill="#B99568"/>
-                <path d="M12 30C14 28 18 29 19 31C17 32 13 32 12 30Z" fill="#B99568"/>
-                <path d="M13 21C15 19 19 20 20 22C18 23 14 23 13 21Z" fill="#B99568"/>
-                <!-- Laurel Right -->
-                <path d="M48 48C53 40 54 28 50 18" stroke="#B99568" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="M52 43C55 41 56 37 54 35C52 37 51 41 52 43Z" fill="#B99568"/>
-                <path d="M54 34C57 32 58 28 56 26C54 28 53 32 54 34Z" fill="#B99568"/>
-                <path d="M54 25C56 23 56 19 54 17C52 19 52 23 54 25Z" fill="#B99568"/>
-                <path d="M51 18C52 15 51 11 49 10C48 12 48 16 51 18Z" fill="#B99568"/>
-                <path d="M48 48C46 46 42 47 41 49C43 50 47 50 48 48Z" fill="#B99568"/>
-                <path d="M51 39C49 37 45 38 44 40C46 41 50 41 51 39Z" fill="#B99568"/>
-                <path d="M52 30C50 28 46 29 45 31C47 32 51 32 52 30Z" fill="#B99568"/>
-                <path d="M51 21C49 19 45 20 44 22C46 23 50 23 51 21Z" fill="#B99568"/>
-                <!-- Ribbon Medal Center -->
-                <circle cx="32" cy="27" r="10" stroke="#B99568" stroke-width="1.8" fill="#B99568" fill-opacity="0.15"/>
-                <path d="M32 20.5L33.9 24.3L38 24.9L35.1 27.7L35.8 31.8L32 29.8L28.2 31.8L28.9 27.7L26 24.9L30.1 24.3L32 20.5Z" fill="#B99568"/>
-                <!-- Ribbon Tails -->
-                <path d="M28 35L25 46L29 44L32 46L30 36" fill="#B99568" fill-opacity="0.7"/>
-                <path d="M34 36L32 46L35 44L39 46L36 35" fill="#B99568" fill-opacity="0.85"/>
-              </svg>
+          <div class="achievement-card__footer">
+            <div class="achievement-card__meta">
+              <span class="achievement-card__badge">EXCELLENCE CITATION</span>
+              <span class="achievement-card__divider" aria-hidden="true"></span>
             </div>
-            <div class="award-card__divider" aria-hidden="true"></div>
-            <div class="award-card__text-col">
-              <span class="award-card__badge">EXCELLENCE CITATION</span>
-              <h3 class="award-card__title">Best Building of the Year | 2013–15</h3>
-              <p class="award-card__desc">
-                Certificate recognizing Shreesankalp Apartment, built by Shreeyog Builders, as "Best Building of the Year 2013-15" in the "Residential Stand Alone" category.
-              </p>
-            </div>
+            <span class="achievement-card__year">2013–15</span>
           </div>
-          <div class="award-card__corner" aria-hidden="true"></div>
         </article>
       </div>
     </div>
   </section>
 
   <!-- ======================================================
-       CTA
+       6. FULL-WIDTH CTA SECTION
+       Premium architectural imagery, headline, and action buttons.
   ====================================================== -->
-  <section class="cta" id="contact">
-    <div class="cta__bg">
+  <section class="cta-section" id="cta">
+    <div class="cta-section__bg">
       <img
-        src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1920&q=80"
-        alt="Contemporary residential exterior"
-        class="cta__img"
+        src="images/about-golden-hour-clean.jpg"
+        alt="Shreeyog Builders architectural residence exterior"
+        class="cta-section__img"
         loading="lazy"
       />
-      <div class="cta__overlay"></div>
+      <div class="cta-section__overlay"></div>
     </div>
-    <div class="cta__content reveal">
-      <p class="section-label section-label--light">GET STARTED</p>
-      <h2 class="cta__heading">
-        Let's create spaces<br />
-        <em>that inspire.</em>
-      </h2>
-      <a href="mailto:hello@shreeyogbuilders.com" class="cta__btn">GET IN TOUCH</a>
-    </div>
-  </section>
 
-  <!-- ======================================================
-       FOOTER
-  ====================================================== -->
-  <footer class="footer">
-    <div class="footer__inner">
-      <div class="footer__brand">
-        <img
-          src="images/shreeyog-logo.png"
-          alt="Shreeyog Builders"
-          class="footer__logo"
-          width="140"
-          loading="lazy"
-        />
-        <p class="footer__tagline">Thoughtfully Designed. Beautifully Built.</p>
-        <div class="footer__social" aria-label="Social media profiles">
-          <a
-            href="https://www.facebook.com/profile.php?id=100064135355593"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="footer__social-link"
-            aria-label="Visit Shreeyog Builders on Facebook"
-          >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
-            </svg>
-          </a>
-          <a
-            href="https://www.instagram.com/shreeyogbuilderslanddevelopers"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="footer__social-link"
-            aria-label="Visit Shreeyog Builders on Instagram"
-          >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-            </svg>
-          </a>
-          <a
-            href="https://www.youtube.com/@Shreeyogbuilders"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="footer__social-link"
-            aria-label="Visit Shreeyog Builders on YouTube"
-          >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
-              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
-            </svg>
-          </a>
+    <div class="container">
+      <div class="cta-section__content reveal text-center">
+        <span class="cta-section__badge">START YOUR JOURNEY</span>
+        <h2 class="cta-section__heading">
+          Let's Create Spaces<br />
+          <em>That Inspire Your Life.</em>
+        </h2>
+        <p class="cta-section__subtext">
+          Whether you are looking for your family's next luxury residence or exploring prime real estate investment opportunities in Nashik, our property advisors are ready to welcome you.
+        </p>
+        <div class="cta-section__actions">
+          <button type="button" class="btn btn--peach btn--lg" id="ctaBookVisitBtn">
+            <span>Book a Private Site Visit</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+          </button>
+          <button type="button" class="btn btn--lavender-outline btn--lg" id="ctaEnquireBtn">
+            <span>Enquire with Sales Team</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </button>
         </div>
       </div>
-      <nav class="footer__nav" aria-label="Footer navigation">
-          <a href="index.html#home">Home</a>
-          <a href="about.html">About</a>
-      <a href="projects.html" class="menu-overlay__link">Projects</a>
-          <a href="index.html#services">Services</a>
-          <a href="index.html#contact">Contact</a>
-        </nav>
-      <p class="footer__copy">&copy; 2026 Shreeyog Builders Pvt. Ltd. All rights reserved.</p>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       7. FOOTER & CONTACT
+       Clean, minimal white footer: 3 columns (Brand, Quick Navigation, Contact & Office)
+       per approved reference design.
+  ====================================================== -->
+  <footer class="footer" id="contact">
+    <div class="container footer__container">
+      <div class="footer__grid">
+
+        <!-- Column 1: Brand -->
+        <div class="footer__col footer__col--brand">
+          <a href="#home" class="footer__logo-wrap" aria-label="Shreeyog Builders — Home">
+            <img
+              src="images/shreeyog-logo.png"
+              alt="Shreeyog Builders"
+              class="footer__logo"
+              width="150"
+              loading="lazy"
+            />
+          </a>
+          <p class="footer__tagline">Thoughtfully Designed. Beautifully Built.</p>
+          <div class="footer__social" aria-label="Social media profiles">
+            <a
+              href="https://www.facebook.com/profile.php?id=100064135355593"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="Visit Shreeyog Builders on Facebook"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/shreeyogbuilderslanddevelopers"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="Visit Shreeyog Builders on Instagram"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com/@Shreeyogbuilders"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer__social-link"
+              aria-label="Visit Shreeyog Builders on YouTube"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Navigation -->
+        <div class="footer__col footer__col--nav">
+          <h4 class="footer__heading">Quick Navigation</h4>
+          <span class="footer__heading-line" aria-hidden="true"></span>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact & Office -->
+        <div class="footer__col footer__col--contact">
+          <h4 class="footer__heading">Contact &amp; Office</h4>
+          <span class="footer__heading-line" aria-hidden="true"></span>
+          <ul class="footer__contact-list">
+            <li>
+              <div class="footer__contact-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <span class="footer__contact-text">Nashik, Maharashtra, India</span>
+            </li>
+            <li>
+              <div class="footer__contact-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                </svg>
+              </div>
+              <a href="tel:+919823534751" class="footer__contact-link">+91 98235 34751</a>
+            </li>
+            <li>
+              <div class="footer__contact-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <a href="mailto:hello@shreeyogbuilders.com" class="footer__contact-link">hello@shreeyogbuilders.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Section -->
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 Shreeyog Builders Pvt. Ltd. All rights reserved.</p>
+        <a href="#home" class="footer__back-to-top" aria-label="Back to top of page">
+          <span>BACK TO TOP</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"/>
+          </svg>
+        </a>
+      </div>
     </div>
   </footer>
 
@@ -618,32 +782,41 @@
        MOBILE MENU OVERLAY
   ====================================================== -->
   <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
-    <div class="menu-overlay__header">
-      <a href="index.html#home" class="menu-overlay__logo" aria-label="Shreeyog Builders — Home">
-        <img src="images/shreeyog-logo.png" alt="Shreeyog Builders" width="125" />
-      </a>
-      <button class="menu-overlay__close" id="menuClose" aria-label="Close menu">
-        <span></span>
-        <span></span>
-      </button>
-    </div>
+    <!-- Top Center Logo -->
+    <a href="#home" class="menu-overlay__logo" aria-label="Shreeyog Builders — Home">
+      <img src="images/shreeyog-logo.png" alt="Shreeyog Builders" width="130" />
+    </a>
 
-    <nav class="menu-overlay__nav" aria-label="Website navigation">
-      <a href="index.html#home" class="menu-overlay__link">Home</a>
-      <a href="about.html" class="menu-overlay__link">About</a>
-      <a href="projects.html" class="menu-overlay__link">Projects</a>
-      <a href="index.html#services" class="menu-overlay__link">Services</a>
-      <a href="index.html#contact" class="menu-overlay__link">Contact</a>
-    </nav>
+    <!-- Top Right Close Button -->
+    <button class="menu-overlay__close" id="menuClose" aria-label="Close menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+      <span></span>
+      <span></span>
+    </button>
 
-    <div class="menu-overlay__actions">
-      <button type="button" class="menu-overlay__enquire-btn" id="mobileEnquireBtn">
-        Enquire Now
-      </button>
-      <a href="tel:+919823534751" class="menu-overlay__footer-contact">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-        +91 98235 34751
-      </a>
+    <!-- Center Content: Vertically Stacked -->
+    <div class="menu-overlay__body">
+      <nav class="menu-overlay__nav" aria-label="Website navigation">
+        <a href="#home" class="menu-overlay__link">Home</a>
+        <a href="about.html" class="menu-overlay__link">About</a>
+        <a href="projects.html" class="menu-overlay__link">Projects</a>
+        <a href="#contact" class="menu-overlay__link">Contact</a>
+      </nav>
+
+      <div class="menu-overlay__actions">
+        <button type="button" class="menu-overlay__enquire-btn" id="mobileEnquireBtn">
+          Enquire Now
+        </button>
+        <a href="tel:+919823534751" class="menu-overlay__footer-contact">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+          </svg>
+          <span>+91 98235 34751</span>
+        </a>
+      </div>
     </div>
   </div>
 
@@ -654,7 +827,7 @@
     <div class="enquiry-modal__backdrop" id="modalBackdrop"></div>
     <div class="enquiry-modal__dialog">
       <button type="button" class="enquiry-modal__close" id="modalClose" aria-label="Close dialog">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
 
       <div class="enquiry-modal__header">
@@ -696,14 +869,13 @@
           <div class="form-group">
             <label for="leadProject">Project of Interest</label>
             <select id="leadProject" name="project">
-              <option value="Shri Venkatesh">Shri Venkatesh (2 &amp; 3 BHK)</option>
-              <option value="Shri Brahmand">Shri Brahmand</option>
-              <option value="Shri Neelkanth">Shri Neelkanth</option>
-              <option value="Shri Nandan">Shri Nandan</option>
-              <option value="Shri Malhar">Shri Malhar</option>
-              <option value="Shri Murlidhar Park">Shri Murlidhar Park</option>
-              <option value="Shri Pandurang">Shri Pandurang</option>
-              <option value="All Projects">All Ongoing Projects</option>
+              <option value="Shri Venkatesh">ShreeVenkatesh Park (Khode Nagar)</option>
+              <option value="Shri Bramhand">ShreeBramhand (Bodhale Nagar)</option>
+              <option value="Shri Safalya">ShreeSafalya (Karmyogi Nagar)</option>
+              <option value="Shri Pandurang">ShreePandurang (Tapovan Road)</option>
+              <option value="Shri Malhar">ShreeMalhar (Gangapur Road)</option>
+              <option value="Shri Nandan">ShreeNandan (Kathe Galli)</option>
+              <option value="All Ongoing Projects">All Ongoing Projects</option>
             </select>
           </div>
         </div>
@@ -720,7 +892,7 @@
         </div>
 
         <div class="enquiry-modal__actions">
-          <button type="submit" class="enquiry-modal__submit-btn" id="submitEnquiryBtn">
+          <button type="submit" class="btn btn--peach btn--full" id="submitEnquiryBtn">
             <span>Submit Request</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
           </button>

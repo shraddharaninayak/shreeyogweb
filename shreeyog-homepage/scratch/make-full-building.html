@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<body>
+<canvas id="c" width="744" height="512"></canvas>
+<img id="src" src="file:///d:/Shreeyog/shreeyogweb/shreeyog-homepage/images/about-hero-ref-latest.jpg">
+<script>
+window.addEventListener('load', () => {
+  const c = document.getElementById('c');
+  const ctx = c.getContext('2d');
+  const img = document.getElementById('src');
+
+  // Draw crop from x=280 to 1024 (width 744, height 512)
+  // Source x=280 has plenty of sky before the roof apex (which is around x=690 in full image or x=410 in crop)
+  ctx.drawImage(img, 280, 0, 744, 512, 0, 0, 744, 512);
+
+  // Clean navbar text / phone number in the top sky:
+  // In source, phone is near y=20..50, x=700..900 (in crop: x=420..620).
+  // Roof slope in crop starts around x=410, y=48 and slopes down to left (x=0, y=280).
+  // Everything above the roof line in the sky is clean sky!
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.lineTo(744, 0);
+  ctx.lineTo(744, 42); // right edge above roof
+  ctx.lineTo(415, 42); // right above roof apex
+  ctx.lineTo(60, 240); // along roof slope
+  ctx.lineTo(0, 270);
+  ctx.closePath();
+  ctx.clip();
+
+  // Draw smooth sky gradient
+  const skyGrad = ctx.createLinearGradient(0, 0, 0, 270);
+  skyGrad.addColorStop(0, '#97BFFC');
+  skyGrad.addColorStop(0.4, '#ABCEFD');
+  skyGrad.addColorStop(0.8, '#BDDBFD');
+  skyGrad.addColorStop(1, '#CEE5FE');
+  ctx.fillStyle = skyGrad;
+  ctx.fill();
+  ctx.restore();
+
+  // Feather the left edge (from x=0 to x=120) with smooth cosine alpha fade
+  const featherWidth = 110;
+  const imgData = ctx.getImageData(0, 0, 744, 512);
+  const d = imgData.data;
+
+  for (let y = 0; y < 512; y++) {
+    for (let x = 0; x < featherWidth; x++) {
+      const idx = (y * 744 + x) * 4;
+      const t = x / featherWidth;
+      // Cosine smooth fade: 0 at x=0, 1 at x=featherWidth
+      const alpha = 0.5 - 0.5 * Math.cos(Math.PI * t);
+      d[idx + 3] = Math.round(d[idx + 3] * alpha);
+    }
+  }
+  ctx.putImageData(imgData, 0, 0);
+
+  // Send result to console
+  console.log('DATA_URL_START:' + c.toDataURL('image/png') + ':DATA_URL_END');
+});
+</script>
+</body>
+</html>

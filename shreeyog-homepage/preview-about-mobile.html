@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Mobile Redesign Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #8DB9F0;
+      font-family: 'Jost', sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+    .mobile-wrapper {
+      width: 390px;
+      position: relative;
+      background: #8DB9F0;
+      overflow: hidden;
+      box-shadow: 0 0 40px rgba(0,0,0,0.3);
+    }
+    .reveal {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    /* Refined mobile overrides matching media_1794386273005_a0ce7bec.jpg */
+    .mobile-wrapper .about {
+      padding: 4.4rem 0 2rem;
+      background-color: #8DB9F0;
+      background-image: linear-gradient(180deg, #8DB9F0 0%, #BFE0FB 14%, #EAE9F8 32%, #ECEBF8 60%, #C4DCFA 85%, #8DB9F0 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mobile-wrapper .about__backdrop {
+      display: none !important;
+    }
+
+    .mobile-wrapper .about__branch--tl {
+      display: block !important;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 185px;
+      height: auto;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .mobile-wrapper .about__branch-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .mobile-wrapper .about__branch--tr {
+      display: none !important;
+    }
+
+    .mobile-wrapper .about__wave--bl {
+      display: none !important;
+    }
+
+    .mobile-wrapper .about__bottom-decor {
+      display: block;
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      height: auto;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .mobile-wrapper .about__bottom-decor-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .mobile-wrapper .about__petals {
+      display: block;
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 2;
+      opacity: 1;
+    }
+
+    .mobile-wrapper .about__petal--1 {
+      top: 5.5%;
+      right: 12%;
+      left: auto;
+      width: 16px;
+      height: 10px;
+      background: #F5B69E;
+      transform: rotate(25deg);
+      border-radius: 60% 0 60% 0 / 60% 0 60% 0;
+      filter: drop-shadow(0 2px 5px rgba(24, 38, 75, 0.14));
+    }
+
+    .mobile-wrapper .about__petal--2 {
+      display: none !important;
+    }
+
+    .mobile-wrapper .about__container {
+      padding: 0 20px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .mobile-wrapper .about__layout {
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+      gap: 0;
+      min-height: auto;
+    }
+
+    .mobile-wrapper .about__content {
+      max-width: 100%;
+      width: 100%;
+      padding: 0;
+    }
+
+    .mobile-wrapper .about__label-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.95rem;
+      margin-bottom: 1.3rem;
+      padding-top: 0;
+    }
+
+    .mobile-wrapper .about__label-text {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: var(--color-navy);
+    }
+
+    .mobile-wrapper .about__label-line {
+      width: 50px;
+      height: 2px;
+      background-color: var(--color-sunset-peach);
+      border-radius: 2px;
+    }
+
+    .mobile-wrapper .about__heading {
+      font-family: var(--serif);
+      font-size: 1.76rem;
+      line-height: 1.25;
+      color: var(--color-navy);
+      margin-bottom: 1.45rem;
+      letter-spacing: -0.01em;
+    }
+
+    .mobile-wrapper .about__heading br.desktop-br {
+      display: none;
+    }
+
+    .mobile-wrapper .about__heading br.mobile-br {
+      display: block;
+    }
+
+    .mobile-wrapper .about__drop-cap {
+      font-family: var(--serif);
+      font-size: 3.4rem;
+      line-height: 0.82;
+      float: left;
+      margin-right: 0.3rem;
+      margin-top: 0.04rem;
+      color: var(--color-sunset-peach);
+      font-weight: 500;
+    }
+
+    .mobile-wrapper .about__body-wrap {
+      display: flex;
+      align-items: stretch;
+      gap: 1.05rem;
+      margin-bottom: 1.55rem;
+      max-width: 100%;
+    }
+
+    .mobile-wrapper .about__body-accent {
+      width: 3px;
+      flex-shrink: 0;
+      background: var(--color-sunset-peach);
+      border-radius: 2px;
+    }
+
+    .mobile-wrapper .about__body {
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      line-height: 1.68;
+      color: var(--color-navy);
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .mobile-wrapper .about__mobile-building {
+      display: block;
+      width: 100%;
+      margin: 0 0 1.2rem;
+      padding: 0;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+    }
+
+    .mobile-wrapper .about__mobile-building-img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 498 / 376;
+      object-fit: cover;
+      border-radius: 18px;
+      display: block;
+      border: none;
+      box-shadow: 0 12px 32px rgba(24, 38, 75, 0.12);
+    }
+
+    .mobile-wrapper .about__actions {
+      display: none !important;
+    }
+
+    .mobile-wrapper .about__desktop-spacer {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="mobile-wrapper">
+    <section class="about" id="about">
+      <!-- Top-Left Sculpted Botanical Branch -->
+      <div class="about__branch about__branch--tl" aria-hidden="true">
+        <img src="images/about-mobile-branch-tl.png" alt="" class="about__branch-img" loading="lazy" width="230" height="135" />
+      </div>
+
+      <!-- Floating Petals -->
+      <div class="about__petals" aria-hidden="true">
+        <span class="about__petal about__petal--1"></span>
+      </div>
+
+      <!-- Bottom Decorative Waves and Botanical Leaves -->
+      <div class="about__bottom-decor" aria-hidden="true">
+        <img src="images/about-mobile-bottom-clean.jpg" alt="" class="about__bottom-decor-img" loading="lazy" width="575" height="128" />
+      </div>
+
+      <div class="container about__container">
+        <div class="about__layout">
+          <div class="about__content">
+            <div class="about__label-row reveal">
+              <span class="about__label-text">ABOUT SHREEYOG</span>
+              <span class="about__label-line" aria-hidden="true"></span>
+            </div>
+
+            <h2 class="about__heading reveal reveal-delay-1" aria-label="Shreeyog Builders' approach is simple: Create thoughtful spaces, build with quality, and shape places that stand the test of time.">
+              <span class="about__drop-cap" aria-hidden="true">S</span>hreeyog Builders' approach is<br class="mobile-br" />
+              simple: Create thoughtful<br class="mobile-br" />
+              spaces, build with quality, and<br class="mobile-br" />
+              shape places that stand the test<br class="mobile-br" />
+              of time.
+            </h2>
+
+            <div class="about__body-wrap reveal reveal-delay-2">
+              <div class="about__body-accent" aria-hidden="true"></div>
+              <p class="about__body">
+                Shreeyog Builders is a Nashik-based real estate developer creating residential and commercial spaces with a focus on quality, thoughtful planning, and lasting value. Since 1992, we have been creating vibrant living spaces designed around the evolving needs of modern communities.
+              </p>
+            </div>
+
+            <!-- Mobile Only: Realistic Residential Tower -->
+            <div class="about__mobile-building reveal reveal-delay-2" aria-hidden="true">
+              <img
+                src="images/about-building-mobile-clean.jpg"
+                alt="Shreeyog Builders residential landmark tower with warm sunset illumination"
+                class="about__mobile-building-img"
+                loading="lazy"
+                width="498"
+                height="376"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>

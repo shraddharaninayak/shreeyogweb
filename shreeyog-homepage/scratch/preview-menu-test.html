@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu Overlay Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+    --menu-bg: #F8F0E3;
+    --menu-text: #8E7E6D;
+    --menu-text-hover: #4A3B2C;
+    --menu-btn-bg: #5C4734;
+    --menu-btn-hover: #483728;
+    --menu-btn-text: #FFFFFF;
+    --menu-phone: #5C4734;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: #222;
+    font-family: var(--sans);
+    overflow: hidden;
+  }
+
+  .menu-overlay {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background: var(--menu-bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1200;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 3.5rem 1.5rem 2rem;
+  }
+
+  /* Top Center Logo */
+  .menu-overlay__logo {
+    position: absolute;
+    top: clamp(1rem, 2.5vh, 2rem);
+    left: 50%;
+    transform: translateX(-50%);
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10;
+  }
+
+  .menu-overlay__logo img {
+    width: clamp(115px, 11vw, 140px);
+    height: auto;
+    display: block;
+  }
+
+  /* Top Right Close Button */
+  .menu-overlay__close {
+    position: absolute;
+    top: clamp(1rem, 2.5vh, 2rem);
+    right: clamp(1.2rem, 3.5vw, 3rem);
+    width: 36px;
+    height: 36px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    z-index: 10;
+    transition: transform 0.28s ease, opacity 0.25s ease;
+  }
+
+  .menu-overlay__close:hover {
+    transform: rotate(90deg);
+  }
+
+  .menu-overlay__close span {
+    position: absolute;
+    top: 50%;
+    left: 6px;
+    right: 6px;
+    height: 1.2px;
+    background: var(--menu-btn-bg);
+    transition: background 0.25s ease;
+  }
+
+  .menu-overlay__close span:first-child {
+    transform: rotate(45deg);
+  }
+
+  .menu-overlay__close span:last-child {
+    transform: rotate(-45deg);
+  }
+
+  /* Center Container: Menu Items + Button + Phone */
+  .menu-overlay__body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: auto 0;
+    width: 100%;
+    max-width: 480px;
+  }
+
+  /* Menu Items Vertical Stack */
+  .menu-overlay__nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(0.7rem, 1.8vh, 1.35rem);
+    margin-bottom: clamp(1.5rem, 3vh, 2.2rem);
+  }
+
+  .menu-overlay__link {
+    font-family: var(--serif);
+    font-size: clamp(1.85rem, 2.8vw, 2.5rem);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--menu-text);
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: color 0.25s ease, transform 0.25s ease;
+    display: inline-block;
+  }
+
+  .menu-overlay__link:hover {
+    color: var(--menu-text-hover);
+    transform: translateY(-1px);
+  }
+
+  /* Action Area: Button + Phone */
+  .menu-overlay__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(0.75rem, 1.5vh, 1rem);
+  }
+
+  .menu-overlay__enquire-btn {
+    background: var(--menu-btn-bg);
+    color: var(--menu-btn-text);
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 0.72rem 2.4rem;
+    min-width: 175px;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+    box-shadow: 0 3px 10px rgba(92, 71, 52, 0.12);
+    transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+  }
+
+  .menu-overlay__enquire-btn:hover {
+    background: var(--menu-btn-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 5px 14px rgba(92, 71, 52, 0.18);
+  }
+
+  .menu-overlay__footer-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+    color: var(--menu-phone);
+    text-decoration: none;
+    transition: opacity 0.25s ease;
+  }
+
+  .menu-overlay__footer-contact:hover {
+    opacity: 0.75;
+  }
+
+  .menu-overlay__footer-contact svg {
+    stroke: currentColor;
+    flex-shrink: 0;
+  }
+
+  /* Compact screens */
+  @media (max-height: 520px) {
+    .menu-overlay {
+      padding: 3rem 1rem 1.2rem;
+    }
+    .menu-overlay__logo {
+      top: 0.6rem;
+    }
+    .menu-overlay__logo img {
+      width: 105px;
+    }
+    .menu-overlay__close {
+      top: 0.6rem;
+    }
+    .menu-overlay__nav {
+      gap: 0.55rem;
+      margin-bottom: 1rem;
+    }
+    .menu-overlay__link {
+      font-size: 1.6rem;
+    }
+    .menu-overlay__actions {
+      gap: 0.5rem;
+    }
+    .menu-overlay__enquire-btn {
+      padding: 0.55rem 1.8rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="menu-overlay" id="menuOverlay">
+  <!-- Top Center Logo -->
+  <a href="index.html#home" class="menu-overlay__logo" aria-label="Shreeyog Builders — Home">
+    <img src="../images/shreeyog-logo.png" alt="Shreeyog Builders" />
+  </a>
+
+  <!-- Top Right Close Button -->
+  <button class="menu-overlay__close" id="menuClose" aria-label="Close menu">
+    <span></span>
+    <span></span>
+  </button>
+
+  <!-- Center Content: Vertically Stacked -->
+  <div class="menu-overlay__body">
+    <nav class="menu-overlay__nav" aria-label="Website navigation">
+      <a href="index.html#home" class="menu-overlay__link">Home</a>
+      <a href="about.html" class="menu-overlay__link">About</a>
+      <a href="projects.html" class="menu-overlay__link">Projects</a>
+      <a href="index.html#services" class="menu-overlay__link">Services</a>
+      <a href="index.html#contact" class="menu-overlay__link">Contact</a>
+    </nav>
+
+    <div class="menu-overlay__actions">
+      <button type="button" class="menu-overlay__enquire-btn" id="mobileEnquireBtn">
+        Enquire Now
+      </button>
+      <a href="tel:+919823534751" class="menu-overlay__footer-contact">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+        </svg>
+        <span>+91 98235 34751</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

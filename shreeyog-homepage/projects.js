@@ -41,7 +41,9 @@
       const isMenuOpen = menuOverlay && menuOverlay.classList.contains('open');
 
       if (!isMenuOpen) {
-        if (diff > 0 && currentScrollY > TOP_THRESHOLD) {
+        const maxScroll = (document.documentElement.scrollHeight || document.body.scrollHeight) - window.innerHeight;
+        const isNearBottom = maxScroll > 0 && currentScrollY >= maxScroll - 10;
+        if (diff > 0 && currentScrollY > TOP_THRESHOLD && !isNearBottom) {
           nav.classList.add('nav--hidden');
         } else if (diff < 0) {
           nav.classList.remove('nav--hidden');
@@ -83,6 +85,7 @@
     menuOverlay.classList.remove('open');
     menuOverlay.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (nav) nav.classList.remove('nav--hidden');
   }
 
   if (menuOpenBtn)  menuOpenBtn.addEventListener('click', openMenu);

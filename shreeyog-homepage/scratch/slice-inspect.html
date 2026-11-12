@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><body>
+<canvas id="c" width="600" height="512"></canvas>
+<img id="src" src="file:///d:/Shreeyog/shreeyogweb/shreeyog-homepage/images/about-hero-ref-latest.jpg">
+<script>
+window.addEventListener('load', () => {
+  const c = document.getElementById('c');
+  const ctx = c.getContext('2d');
+  const img = document.getElementById('src');
+  // Draw x=350 to 950 (width 600)
+  ctx.drawImage(img, 350, 0, 600, 512, 0, 0, 600, 512);
+  const div = document.createElement('div');
+  div.id = 'done';
+  div.innerText = 'RENDERED';
+  document.body.appendChild(div);
+});
+</script></body></html>

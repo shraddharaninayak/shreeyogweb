@@ -29,57 +29,16 @@ function qs(sel, ctx) { return (ctx || document).querySelector(sel); }
 function qsa(sel, ctx) { return Array.from((ctx || document).querySelectorAll(sel)); }
 
 // ----------------------------------------------------------
-// SMART HIDE & SHOW NAVBAR ON SCROLL
+// NAV: add .scrolled class on scroll
 // ----------------------------------------------------------
-  const nav = qs('#mainNav') || qs('.nav');
-  const menuOverlay = qs('#menuOverlay');
+const nav = qs('.nav');
 
-  let lastScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
-  let ticking = false;
-  const SCROLL_DELTA = 6;
-  const TOP_THRESHOLD = 50;
-
-  function updateNav() {
+function handleNavScroll() {
   if (!nav) return;
-
-  const currentScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
-
-  if (currentScrollY <= TOP_THRESHOLD) {
-    nav.classList.remove('nav--hidden');
-    nav.classList.toggle('scrolled', currentScrollY > 30);
-    lastScrollY = currentScrollY;
-    ticking = false;
-    return;
-  }
-
-  nav.classList.add('scrolled');
-
-  const diff = currentScrollY - lastScrollY;
-  if (Math.abs(diff) >= SCROLL_DELTA) {
-    const isMenuOpen = menuOverlay && menuOverlay.classList.contains('open');
-
-    if (!isMenuOpen) {
-    if (diff > 0 && currentScrollY > TOP_THRESHOLD) {
-      nav.classList.add('nav--hidden');
-    } else if (diff < 0) {
-      nav.classList.remove('nav--hidden');
-    }
-    }
-    lastScrollY = currentScrollY;
-  }
-
-  ticking = false;
-  }
-
-  function handleNavScroll() {
-  if (!ticking) {
-    window.requestAnimationFrame(updateNav);
-    ticking = true;
-  }
-  }
-
-  window.addEventListener('scroll', handleNavScroll, { passive: true });
-  updateNav();
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+}
+window.addEventListener('scroll', handleNavScroll, { passive: true });
+handleNavScroll();
 
 // ----------------------------------------------------------
 // HERO: video background & entrance initialization
@@ -116,44 +75,31 @@ if (heroVideo && heroSection) {
 }
 
 // ----------------------------------------------------------
-// INTRO: scroll-driven architectural backdrop subtle parallax
+// INTRO: scroll-driven ABOUT background text (left → right)
 // ----------------------------------------------------------
 const introBgText  = qs('.intro__bg-text');
 const introSection = qs('.intro');
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 function updateIntroBgText() {
-  if (!introSection) return;
+  if (!introBgText || !introSection) return;
 
   if (reduceMotion.matches) {
-    if (introBgText) introBgText.style.transform = '';
-    const backdropImg = qs('.intro__backdrop-img');
-    if (backdropImg) backdropImg.style.transform = '';
+    introBgText.style.transform = '';
     return;
   }
 
   const rect = introSection.getBoundingClientRect();
   const wh   = window.innerHeight;
 
-  const totalTravel = wh + rect.height;
-  const currentTravel = wh - rect.top;
-  const raw = currentTravel / totalTravel;
-  const progress = Math.max(0, Math.min(1, raw));
+  // progress: 0 when section enters viewport bottom → 1 when section top is at 25 % of viewport
+  const raw     = (wh - rect.top) / (wh * 0.75);
+  const t       = Math.max(0, Math.min(1, raw));
+  const eased   = 1 - Math.pow(1 - t, 3);          // ease-out cubic
 
-  const isMobile = window.innerWidth <= 900;
-
-  if (introBgText) {
-    const maxShift = isMobile ? window.innerWidth * 0.35 : window.innerWidth * 0.25;
-    const x = (progress - 0.5) * maxShift;
-    introBgText.style.transform = 'translate3d(' + x.toFixed(1) + 'px, 0, 0)';
-  }
-
-  // Subtle golden-hour backdrop parallax
-  const backdropImg = qs('.intro__backdrop-img');
-  if (backdropImg && !isMobile) {
-    const yShift = (progress - 0.5) * 16;
-    backdropImg.style.transform = 'translate3d(0, ' + yShift.toFixed(1) + 'px, 0) scale(1.012)';
-  }
+  // translate from –80 vw (off-screen left) to 0 (natural right-anchored position)
+  const x = (eased - 1) * 80 * (window.innerWidth / 100);
+  introBgText.style.transform = `translateX(${x}px)`;
 }
 
 window.addEventListener('scroll', updateIntroBgText, { passive: true });
@@ -259,7 +205,7 @@ updateAwardsBgText();
 // MOBILE MENU OVERLAY
 // ----------------------------------------------------------
 const menuOpenBtn  = qs('#menuOpen');
-
+const menuOverlay  = qs('#menuOverlay');
 const menuCloseBtn = qs('#menuClose');
 const menuLinks    = qsa('.menu-overlay__link');
 

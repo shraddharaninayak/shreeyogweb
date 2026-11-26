@@ -11,67 +11,21 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // ----------------------------------------------------------
-  // SMART HIDE & SHOW NAVBAR ON SCROLL
+  // NAVBAR SCROLL EFFECT
   // ----------------------------------------------------------
-  const nav = qs('#mainNav') || qs('.nav');
-  const menuOverlay = qs('#menuOverlay');
-
-  let lastScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
-  let ticking = false;
-  const SCROLL_DELTA = 6;
-  const TOP_THRESHOLD = 50;
-
-  function updateNav() {
-    if (!nav) return;
-
-    const currentScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
-
-    if (currentScrollY <= TOP_THRESHOLD) {
-      nav.classList.remove('nav--hidden');
-      nav.classList.toggle('scrolled', currentScrollY > 30);
-      lastScrollY = currentScrollY;
-      ticking = false;
-      return;
-    }
-
-    nav.classList.add('scrolled');
-
-    const diff = currentScrollY - lastScrollY;
-    if (Math.abs(diff) >= SCROLL_DELTA) {
-      const lightbox = qs('#galleryLightbox');
-      const isLightboxOpen = lightbox && lightbox.classList.contains('open');
-      const isMenuOpen = (menuOverlay && menuOverlay.classList.contains('open')) || isLightboxOpen;
-
-      if (!isMenuOpen) {
-        const maxScroll = (document.documentElement.scrollHeight || document.body.scrollHeight) - window.innerHeight;
-        const isNearBottom = maxScroll > 0 && currentScrollY >= maxScroll - 10;
-        if (diff > 0 && currentScrollY > TOP_THRESHOLD && !isNearBottom) {
-          nav.classList.add('nav--hidden');
-        } else if (diff < 0) {
-          nav.classList.remove('nav--hidden');
-        }
-      }
-      lastScrollY = currentScrollY;
-    }
-
-    ticking = false;
-  }
-
+  const nav = qs('#mainNav');
   function handleNavScroll() {
-    if (!ticking) {
-      window.requestAnimationFrame(updateNav);
-      ticking = true;
-    }
+    if (!nav) return;
+    nav.classList.toggle('scrolled', window.scrollY > 30);
   }
-
   window.addEventListener('scroll', handleNavScroll, { passive: true });
-  updateNav();
+  handleNavScroll();
 
   // ----------------------------------------------------------
   // MOBILE MENU OVERLAY
   // ----------------------------------------------------------
   const menuOpenBtn  = qs('#menuOpen');
-  
+  const menuOverlay  = qs('#menuOverlay');
   const menuCloseBtn = qs('#menuClose');
   const menuLinks    = qsa('.menu-overlay__link');
 
@@ -87,7 +41,6 @@
     menuOverlay.classList.remove('open');
     menuOverlay.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
-    if (nav) nav.classList.remove('nav--hidden');
   }
 
   if (menuOpenBtn)  menuOpenBtn.addEventListener('click', openMenu);
@@ -379,7 +332,6 @@
     lightbox.classList.remove('open');
     lightbox.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
-    if (nav) nav.classList.remove('nav--hidden');
   }
 
   if (lightboxCloseBtn) lightboxCloseBtn.addEventListener('click', closeLightbox);

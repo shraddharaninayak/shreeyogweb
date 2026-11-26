@@ -11,66 +11,22 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // ----------------------------------------------------------
-  // SMART HIDE & SHOW NAVBAR ON SCROLL
+  // NAVBAR SCROLL EFFECT
   // ----------------------------------------------------------
   const nav = qs('#mainNav');
-  const menuOverlay = qs('#menuOverlay');
-
-  let lastScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
-  let ticking = false;
-  const SCROLL_DELTA = 6;      // Ignore micro-jitter
-  const TOP_THRESHOLD = 50;    // Always visible near top
-
-  function updateNav() {
-    if (!nav) return;
-
-    const currentScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
-
-    if (currentScrollY <= TOP_THRESHOLD) {
-      nav.classList.remove('nav--hidden');
-      nav.classList.toggle('scrolled', currentScrollY > 25);
-      lastScrollY = currentScrollY;
-      ticking = false;
-      return;
-    }
-
-    nav.classList.add('scrolled');
-
-    const diff = currentScrollY - lastScrollY;
-    if (Math.abs(diff) >= SCROLL_DELTA) {
-      const isMenuOpen = menuOverlay && menuOverlay.classList.contains('open');
-
-      if (!isMenuOpen) {
-        if (diff > 0 && currentScrollY > TOP_THRESHOLD) {
-          // Scrolling down: slide up out of view
-          nav.classList.add('nav--hidden');
-        } else if (diff < 0) {
-          // Scrolling up: slide down into view
-          nav.classList.remove('nav--hidden');
-        }
-      }
-      lastScrollY = currentScrollY;
-    }
-
-    ticking = false;
-  }
-
   function handleNavScroll() {
-    if (!ticking) {
-      window.requestAnimationFrame(updateNav);
-      ticking = true;
-    }
+    if (!nav) return;
+    nav.classList.toggle('scrolled', window.scrollY > 30);
   }
-
   window.addEventListener('scroll', handleNavScroll, { passive: true });
-  updateNav();
+  handleNavScroll();
 
   // ----------------------------------------------------------
   // MOBILE MENU OVERLAY
   // ----------------------------------------------------------
   const menuOpenBtn  = qs('#menuOpen');
+  const menuOverlay  = qs('#menuOverlay');
   const menuCloseBtn = qs('#menuClose');
-  const menuCloseX   = qs('#menuCloseBtn');
   const menuLinks    = qsa('.menu-overlay__link');
 
   function openMenu() {
@@ -89,7 +45,6 @@
 
   if (menuOpenBtn)  menuOpenBtn.addEventListener('click', openMenu);
   if (menuCloseBtn) menuCloseBtn.addEventListener('click', closeMenu);
-  if (menuCloseX)   menuCloseX.addEventListener('click', closeMenu);
   menuLinks.forEach(link => {
     link.addEventListener('click', closeMenu);
   });
@@ -124,7 +79,7 @@
   const enquiryForm      = qs('#enquiryForm');
   const enquirySuccess   = qs('#enquirySuccess');
   const submitEnquiryBtn = qs('#submitEnquiryBtn');
-  const navSearchBtn     = qs('#navSearchBtn');
+  const navEnquireBtn    = qs('#navEnquireBtn');
   const leadProjectSelect= qs('#leadProject');
 
   function openEnquiryModal(type, projectName) {
@@ -135,12 +90,9 @@
     setEnquiryTab(type || 'enquiry');
 
     if (projectName && leadProjectSelect) {
-      const cleanTarget = projectName.toLowerCase().replace(/[^a-z0-9]/g, '');
       let found = false;
       for (let i = 0; i < leadProjectSelect.options.length; i++) {
-        const optText = leadProjectSelect.options[i].text.toLowerCase().replace(/[^a-z0-9]/g, '');
-        const optVal  = leadProjectSelect.options[i].value.toLowerCase().replace(/[^a-z0-9]/g, '');
-        if (optText.includes(cleanTarget) || optVal.includes(cleanTarget) || (cleanTarget.length > 5 && (optText.includes(cleanTarget.slice(0, 8)) || optVal.includes(cleanTarget.slice(0, 8))))) {
+        if (leadProjectSelect.options[i].text.toLowerCase().includes(projectName.toLowerCase())) {
           leadProjectSelect.selectedIndex = i;
           found = true;
           break;
@@ -149,7 +101,7 @@
       if (!found) {
         const opt = document.createElement('option');
         opt.value = projectName;
-        opt.text = projectName;
+        opt.text = projectName + ' (Delivered)';
         leadProjectSelect.add(opt);
         leadProjectSelect.value = projectName;
       }
@@ -169,7 +121,7 @@
       submitEnquiryBtn.style.display = 'inline-flex';
       submitEnquiryBtn.disabled = false;
       const span = submitEnquiryBtn.querySelector('span');
-      if (span) span.textContent = 'SUBMIT REQUEST';
+      if (span) span.textContent = 'Submit Request';
     }
   }
 
@@ -188,48 +140,48 @@
       const visitInput = qs('#leadVisitDate');
       if (visitInput) visitInput.required = isVisit;
     }
+    if (modalHeading) {
+      modalHeading.textContent = isVisit ? 'Book a Private Site Visit' : 'Schedule Your Enquiry';
+    }
     if (enquiryTypeInput) {
-      enquiryTypeInput.value = isVisit ? 'Book a Site Visit' : 'General Enquiry';
+      enquiryTypeInput.value = isVisit ? 'Site Visit' : 'General Enquiry';
     }
   }
 
-  if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeEnquiryModal);
-  if (modalBackdrop) modalBackdrop.addEventListener('click', closeEnquiryModal);
-  if (tabEnquiry)    tabEnquiry.addEventListener('click', () => setEnquiryTab('enquiry'));
-  if (tabSiteVisit)  tabSiteVisit.addEventListener('click', () => setEnquiryTab('visit'));
-
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape' && enquiryModal && enquiryModal.classList.contains('open')) {
-      closeEnquiryModal();
-    }
-  });
+  if (navEnquireBtn) {
+    navEnquireBtn.addEventListener('click', () => openEnquiryModal('enquiry'));
+  }
+  if (modalCloseBtn) {
+    modalCloseBtn.addEventListener('click', closeEnquiryModal);
+  }
+  if (modalBackdrop) {
+    modalBackdrop.addEventListener('click', closeEnquiryModal);
+  }
+  if (tabEnquiry) {
+    tabEnquiry.addEventListener('click', () => setEnquiryTab('enquiry'));
+  }
+  if (tabSiteVisit) {
+    tabSiteVisit.addEventListener('click', () => setEnquiryTab('visit'));
+  }
 
   if (enquiryForm) {
     enquiryForm.addEventListener('submit', function (e) {
       e.preventDefault();
       const nameInput  = qs('#leadName');
       const phoneInput = qs('#leadPhone');
-      const dateInput  = qs('#leadVisitDate');
       const nameErr    = qs('#nameError');
       const phoneErr   = qs('#phoneError');
-      const dateErr    = qs('#dateError');
 
       if (nameErr) nameErr.textContent = '';
       if (phoneErr) phoneErr.textContent = '';
-      if (dateErr) dateErr.textContent = '';
 
       let hasError = false;
       if (!nameInput || !nameInput.value.trim()) {
-        if (nameErr) nameErr.textContent = 'Please enter your full name';
+        if (nameErr) nameErr.textContent = 'Please enter your name';
         hasError = true;
       }
       if (!phoneInput || !phoneInput.value.trim() || phoneInput.value.trim().length < 8) {
         if (phoneErr) phoneErr.textContent = 'Please enter a valid phone number';
-        hasError = true;
-      }
-      const isVisit = enquiryTypeInput && enquiryTypeInput.value === 'Book a Site Visit';
-      if (isVisit && (!dateInput || !dateInput.value)) {
-        if (dateErr) dateErr.textContent = 'Please select your preferred visit date and time';
         hasError = true;
       }
 
@@ -251,7 +203,7 @@
             submitEnquiryBtn.disabled = false;
             submitEnquiryBtn.style.display = 'inline-flex';
             const span = submitEnquiryBtn.querySelector('span');
-            if (span) span.textContent = 'SUBMIT REQUEST';
+            if (span) span.textContent = 'Submit Request';
           }
         }, 3200);
       }, 600);
@@ -259,22 +211,47 @@
   }
 
   // ----------------------------------------------------------
-  // CATEGORY SWITCHER (Highlighted, Completed, Ongoing)
+  // BACKGROUND WATERMARK ANIMATION (PORTFOLIO)
+  // ----------------------------------------------------------
+  const projectsBgText    = qs('.projects__bg-text');
+  const projectsSectionEl = qs('.projects');
+
+  function updateProjectsBgText() {
+    if (!projectsBgText || !projectsSectionEl) return;
+    if (reduceMotion.matches) {
+      projectsBgText.style.transform = '';
+      return;
+    }
+    const rect = projectsSectionEl.getBoundingClientRect();
+    const wh   = window.innerHeight;
+    const raw  = (wh - rect.top) / (wh * 0.75);
+    const t    = Math.max(0, Math.min(1, raw));
+    const eased= 1 - Math.pow(1 - t, 3);
+    const x    = (eased - 1) * 80 * (window.innerWidth / 100);
+    projectsBgText.style.transform = `translateX(${x}px)`;
+  }
+
+  window.addEventListener('scroll', updateProjectsBgText, { passive: true });
+  window.addEventListener('resize', updateProjectsBgText, { passive: true });
+  updateProjectsBgText();
+
+  // ----------------------------------------------------------
+  // CATEGORY SWITCHER (Completed Projects vs Ongoing Projects)
   // ----------------------------------------------------------
   const highlightedProjectsCatalog = qs('#highlightedProjectsCatalog');
   const projectsCatalog            = qs('#projectsCatalog');
   const ongoingProjectsCatalog     = qs('#ongoingProjectsCatalog');
-  const categoryTabs               = qsa('.projects-filter-tab, .projects__tab');
+  const projectsPlaceholder        = qs('#projectsPlaceholder');
+  const ongoingEnquireBtn          = qs('#ongoingEnquireBtn');
+  const categoryTabs               = qsa('.projects__tab');
 
   let currentCategory = 'highlighted'; // Default: highlighted
 
-    function switchCategory(category) {
-    if (!category) return;
+  function switchCategory(category) {
     currentCategory = category;
 
     categoryTabs.forEach(t => {
       const isActive = t.getAttribute('data-category') === category;
-      t.classList.toggle('projects-filter-tab--active', isActive);
       t.classList.toggle('projects__tab--active', isActive);
       t.setAttribute('aria-selected', String(isActive));
     });
@@ -285,19 +262,24 @@
       'ongoing': ongoingProjectsCatalog
     };
 
+    if (projectsPlaceholder) projectsPlaceholder.style.display = 'none';
+
     Object.entries(catalogMap).forEach(([catKey, el]) => {
       if (!el) return;
       if (catKey === category) {
         el.style.display = 'block';
-        el.style.opacity = '1';
+        el.style.opacity = '0';
+        requestAnimationFrame(() => {
+          el.style.transition = 'opacity 0.35s ease';
+          el.style.opacity = '1';
+        });
       } else {
         el.style.display = 'none';
-        el.style.opacity = '0';
       }
     });
   }
 
-  if (categoryTabs.length > 0) {
+    if (categoryTabs.length > 0) {
     categoryTabs.forEach(tab => {
       tab.addEventListener('click', () => {
         const selectedCat = tab.getAttribute('data-category');
@@ -319,16 +301,26 @@
     switchCategory('highlighted');
   }
 
+  const navSearchBtn = qs('#navSearchBtn');
   if (navSearchBtn) {
     navSearchBtn.addEventListener('click', () => {
       openEnquiryModal('enquiry');
     });
   }
 
+
+
+  // Ongoing Placeholder Enquire Button
+  if (ongoingEnquireBtn) {
+    ongoingEnquireBtn.addEventListener('click', () => {
+      openEnquiryModal('enquiry', 'Upcoming Launches');
+    });
+  }
+
   // Card Enquire Buttons in Grid
-  qsa('.project-card__btn-enquire, .project-card__enquire-btn').forEach(btn => {
+  qsa('.project-card__enquire-btn').forEach(btn => {
     btn.addEventListener('click', function (e) {
-      e.preventDefault();
+      e.stopPropagation();
       const projName = this.getAttribute('data-project-name');
       openEnquiryModal('enquiry', projName);
     });
@@ -336,13 +328,22 @@
 
   // Card Media and Title Clickable to Project Brochure
   qsa('.project-card').forEach(card => {
-    const exploreBtn = card.querySelector('.project-card__btn-explore');
+    const exploreBtn = card.querySelector('.project-card__explore-btn');
     if (exploreBtn) {
       const href = exploreBtn.getAttribute('href');
-      const visual = card.querySelector('.project-card__visual');
-      if (visual && href && href !== 'javascript:void(0)') {
-        visual.style.cursor = 'pointer';
-        visual.addEventListener('click', (e) => {
+      const media = card.querySelector('.project-card__media');
+      const name = card.querySelector('.project-card__name');
+      if (media && href) {
+        media.style.cursor = 'pointer';
+        media.addEventListener('click', (e) => {
+          if (!e.target.closest('button') && !e.target.closest('a')) {
+            window.location.href = href;
+          }
+        });
+      }
+      if (name && href) {
+        name.style.cursor = 'pointer';
+        name.addEventListener('click', (e) => {
           if (!e.target.closest('button') && !e.target.closest('a')) {
             window.location.href = href;
           }

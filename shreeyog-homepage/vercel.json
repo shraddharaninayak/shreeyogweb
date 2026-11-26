@@ -56,27 +56,27 @@
     },
     {
       "source": "/neelkanth",
-      "destination": "/neelkanth-brochure/shree-neelkanth.html"
+      "destination": "/projects/neelkanth-brochure/shree-neelkanth.html"
     },
     {
       "source": "/neelkanth/",
-      "destination": "/neelkanth-brochure/shree-neelkanth.html"
+      "destination": "/projects/neelkanth-brochure/shree-neelkanth.html"
     },
     {
       "source": "/samruddhi-park",
-      "destination": "/samruddhi-park/samruddhi-park.html"
+      "destination": "/projects/samruddhi-park/samruddhi-park.html"
     },
     {
-      "source": "/samruddhi-park/",
-      "destination": "/samruddhi-park/samruddhi-park.html"
+      "source": "/projects/samruddhi-park/",
+      "destination": "/projects/samruddhi-park/samruddhi-park.html"
     },
     {
       "source": "/vishwa",
-      "destination": "/vishwa-brochure/shree-vishwa.html"
+      "destination": "/projects/vishwa-brochure/shree-vishwa.html"
     },
     {
       "source": "/vishwa/",
-      "destination": "/vishwa-brochure/shree-vishwa.html"
+      "destination": "/projects/vishwa-brochure/shree-vishwa.html"
     }
   ]
 }

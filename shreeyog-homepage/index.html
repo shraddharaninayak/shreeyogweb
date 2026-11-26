@@ -125,38 +125,80 @@
   </section>
 
   <!-- ======================================================
-       INTRODUCTION
+       ABOUT SHREEYOG (WARM SUNSET ARCHITECTURAL SHOWCASE)
   ====================================================== -->
   <section class="intro" id="about">
-    <div class="intro__bg-text" aria-hidden="true">ABOUT</div>
-    <div class="intro__inner">
-      <div class="intro__left">
-        <p class="section-label reveal">ABOUT SHREEYOG</p>
-        <h2 class="intro__heading reveal reveal-delay-1">
-          <span class="drop-cap">S</span>hreeyog Builders'<br class="desktop-br" />
+    <!-- Warm Sunset Architectural Backdrop (Desktop View: Exact uploaded image with subtle cream overlay on left) -->
+    <div class="intro__backdrop" aria-hidden="true">
+      <picture>
+        <source srcset="images/about-golden-hour.webp" type="image/webp" />
+        <img
+          src="images/about-golden-hour.jpg"
+          alt="Shreeyog Builders Architectural Residential Tower Nashik"
+          class="intro__backdrop-img"
+          loading="lazy"
+          width="1024"
+          height="512"
+        />
+      </picture>
+      <div class="intro__backdrop-vignette" aria-hidden="true"></div>
+    </div>
+
+    <!-- Hanging leaves for mobile top-left corner -->
+    <div class="intro__leaves" aria-hidden="true">
+      <picture>
+        <source srcset="images/about-hanging-leaves.webp" type="image/webp" />
+        <img
+          src="images/about-hanging-leaves.png"
+          alt=""
+          class="intro__leaves-img"
+          loading="lazy"
+          width="320"
+          height="115"
+        />
+      </picture>
+    </div>
+
+    <!-- Content Container -->
+    <div class="intro__container">
+      <div class="intro__content">
+        <p class="intro__label reveal">
+          <span class="intro__label-text">ABOUT SHREEYOG</span>
+          <span class="intro__label-line" aria-hidden="true"></span>
+        </p>
+        <h2 class="intro__heading reveal reveal-delay-1" aria-label="Shreeyog Builders' approach is simple: Create thoughtful spaces, build with quality, and shape places that stand the test of time.">
+          <span class="intro__drop-cap" aria-hidden="true">S</span>hreeyog Builders'<br class="desktop-br" />
           approach is simple:<br class="desktop-br" />
-          Create thoughtful<br class="desktop-br" />
-          spaces, build with quality,<br class="desktop-br" />
-          and shape places that stand<br class="desktop-br" />
-          the test of time.
+          Create thoughtful spaces, build with quality,<br class="desktop-br" />
+          and shape places that stand the test of time.
         </h2>
         <p class="intro__body reveal reveal-delay-2">
           Shreeyog Builders is a Nashik-based real estate developer creating residential and commercial spaces with a focus on quality, thoughtful planning and lasting value. Since 1992, we have been creating vibrant living spaces designed around the evolving needs of modern communities.
         </p>
-        <a href="about.html" class="btn-circle reveal reveal-delay-3" aria-label="Learn more about Shreeyog Builders">
-          <span class="btn-circle__arrow" aria-hidden="true">&#8212;</span>
-          <span class="btn-circle__label">LEARN MORE</span>
+        <a href="about.html" class="intro__cta reveal reveal-delay-3" aria-label="Learn more about Shreeyog Builders">
+          <span class="intro__cta-circle" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </span>
+          <span class="intro__cta-text">LEARN MORE</span>
         </a>
       </div>
-      <div class="intro__right reveal reveal-delay-1">
-        <div class="intro__img-frame">
+
+      <!-- Mobile Architectural Visual (Full-width with Curved Arch & Thin Golden Border) -->
+      <div class="intro__mobile-visual reveal reveal-delay-2" aria-hidden="true">
+        <picture>
+          <source srcset="images/about-mobile-arch@2x.webp" type="image/webp" />
           <img
-            src="images/about imag.jpg"
-            alt="Shreeyog Builders — premium residential architectural development"
-            class="intro__img"
+            src="images/about-mobile-arch.jpg"
+            alt="Shreeyog Architectural Residential Tower Nashik"
+            class="intro__mobile-img"
             loading="lazy"
+            width="565"
+            height="509"
           />
-        </div>
+        </picture>
       </div>
     </div>
   </section>
@@ -201,33 +243,78 @@
   </section>
 
   <!-- ======================================================
-       EDITORIAL SERVICES
+       EDITORIAL SERVICES ("HOW WE CAN HELP")
   ====================================================== -->
   <section class="services" id="services">
+    <!-- Top-left hanging leaves along section boundary -->
+    <div class="services__leaves-tl" aria-hidden="true">
+      <picture>
+        <source srcset="images/services-leaves-tl.webp" type="image/webp" />
+        <img
+          src="images/services-leaves-tl.png"
+          alt=""
+          loading="lazy"
+          width="540"
+          height="240"
+        />
+      </picture>
+    </div>
+
+    <!-- Bottom-right natural leafy branch along section boundary -->
+    <div class="services__leaves-br" aria-hidden="true">
+      <picture>
+        <source srcset="images/services-leaves-br.webp" type="image/webp" />
+        <img
+          src="images/services-leaves-br.png"
+          alt=""
+          loading="lazy"
+          width="139"
+          height="136"
+        />
+      </picture>
+    </div>
+
+    <!-- Oversized subtle decorative background text -->
     <div class="services__bg-text" aria-hidden="true">SERVICE</div>
+
     <div class="services__inner">
       <div class="services__left reveal">
         <div class="services__img-frame">
-          <img
-            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
-            alt="Premium bedroom interior"
-            class="services__img"
-            loading="lazy"
-          />
+          <picture>
+            <source srcset="images/services-luxury-balcony@2x.webp" type="image/webp" />
+            <img
+              src="images/services-luxury-balcony.jpg"
+              alt="Modern luxury residential architecture with warm sunset lighting, glass balconies and greenery"
+              class="services__img"
+              loading="lazy"
+              width="760"
+              height="748"
+            />
+          </picture>
         </div>
       </div>
       <div class="services__right">
-        <p class="section-label reveal">HOW WE CAN HELP</p>
-        <h2 class="services__heading reveal reveal-delay-1">
-          <span class="drop-cap">D</span>esigned with purpose.<br />
-          Built for the future.
+        <p class="services__label reveal">
+          <span class="services__label-text">HOW WE CAN HELP</span>
+          <span class="services__label-line" aria-hidden="true"></span>
+        </p>
+        <h2 class="services__heading reveal reveal-delay-1" aria-label="Designed with purpose. Built for the future.">
+          <span class="services__heading-line services__heading-line--1">
+            <span class="services__drop-cap" aria-hidden="true">D</span>esigned with purpose.
+          </span>
+          <span class="services__heading-line services__heading-line--2">Built for the future.</span>
         </h2>
         <p class="services__body reveal reveal-delay-2">
-          From site selection to handover, Shreeyog manages every dimension of the residential development journey. Our integrated approach ensures precision at every stage — architectural integrity, material quality, and living comfort are never compromised.
+          From site selection to handover, Shreeyog manages every dimension of the residential development journey. Our integrated approach ensures precision at every stage, architectural integrity, material quality, and living comfort are never compromised.
         </p>
-        <a href="#contact" class="btn-circle reveal reveal-delay-3">
-          <span class="btn-circle__arrow">&#8212;</span>
-          <span class="btn-circle__label">LEARN MORE</span>
+        <a href="#contact" class="services__cta reveal reveal-delay-3" aria-label="Learn more about our services">
+          <span class="services__cta-circle" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </span>
+          <span class="services__cta-text">LEARN MORE</span>
         </a>
       </div>
     </div>
@@ -260,10 +347,59 @@
        AWARDS & CERTIFICATIONS
   ====================================================== -->
   <section class="awards" id="awards">
-    <div class="awards__bg-text" aria-hidden="true">HONORS</div>
+    <!-- Subtle, realistic natural leaf shadows integrated directly inside section background -->
+    <svg class="awards__shadow-canvas" viewBox="0 0 1200 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <filter id="awards-shadow-blur-tl" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="9" />
+        </filter>
+        <filter id="awards-shadow-blur-tr" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="9" />
+        </filter>
+      </defs>
+      <!-- Top-Left Foliage Shadow -->
+      <g filter="url(#awards-shadow-blur-tl)" fill="#594638" opacity="0.13">
+        <path d="M-20 -10 Q 60 40 190 95" stroke="#594638" stroke-width="4" fill="none"/>
+        <path d="M40 30 Q 110 70 160 125" stroke="#594638" stroke-width="3" fill="none"/>
+        <ellipse cx="45" cy="18" rx="30" ry="13" transform="rotate(32 45 18)"/>
+        <ellipse cx="82" cy="40" rx="34" ry="15" transform="rotate(28 82 40)"/>
+        <ellipse cx="120" cy="58" rx="32" ry="14" transform="rotate(22 120 58)"/>
+        <ellipse cx="158" cy="80" rx="28" ry="12" transform="rotate(35 158 80)"/>
+        <ellipse cx="192" cy="102" rx="24" ry="10" transform="rotate(30 192 102)"/>
+        <ellipse cx="32" cy="45" rx="25" ry="11" transform="rotate(55 32 45)"/>
+        <ellipse cx="68" cy="70" rx="28" ry="12" transform="rotate(48 68 70)"/>
+        <ellipse cx="102" cy="92" rx="30" ry="13" transform="rotate(42 102 92)"/>
+        <ellipse cx="140" cy="120" rx="26" ry="11" transform="rotate(38 140 120)"/>
+        <ellipse cx="170" cy="136" rx="22" ry="9" transform="rotate(45 170 136)"/>
+        <circle cx="10" cy="10" r="50" opacity="0.6"/>
+        <circle cx="75" cy="28" r="38" opacity="0.5"/>
+      </g>
+      <!-- Top-Right Foliage Shadow -->
+      <g filter="url(#awards-shadow-blur-tr)" fill="#594638" opacity="0.13">
+        <path d="M1220 -10 Q 1140 40 1010 95" stroke="#594638" stroke-width="4" fill="none"/>
+        <path d="M1160 30 Q 1090 70 1040 125" stroke="#594638" stroke-width="3" fill="none"/>
+        <ellipse cx="1155" cy="18" rx="30" ry="13" transform="rotate(-32 1155 18)"/>
+        <ellipse cx="1118" cy="40" rx="34" ry="15" transform="rotate(-28 1118 40)"/>
+        <ellipse cx="1080" cy="58" rx="32" ry="14" transform="rotate(-22 1080 58)"/>
+        <ellipse cx="1042" cy="80" rx="28" ry="12" transform="rotate(-35 1042 80)"/>
+        <ellipse cx="1008" cy="102" rx="24" ry="10" transform="rotate(-30 1008 102)"/>
+        <ellipse cx="1168" cy="45" rx="25" ry="11" transform="rotate(-55 1168 45)"/>
+        <ellipse cx="1132" cy="70" rx="28" ry="12" transform="rotate(-48 1132 70)"/>
+        <ellipse cx="1098" cy="92" rx="30" ry="13" transform="rotate(-42 1098 92)"/>
+        <ellipse cx="1060" cy="120" rx="26" ry="11" transform="rotate(-38 1060 120)"/>
+        <ellipse cx="1030" cy="136" rx="22" ry="9" transform="rotate(-45 1030 136)"/>
+        <circle cx="1190" cy="10" r="50" opacity="0.6"/>
+        <circle cx="1125" cy="28" r="38" opacity="0.5"/>
+      </g>
+    </svg>
+
     <div class="awards__inner">
       <div class="awards__header reveal">
-        <p class="section-label">OUR ACHIEVEMENTS</p>
+        <p class="awards__label">
+          <span class="awards__label-line" aria-hidden="true"></span>
+          <span class="awards__label-text">OUR ACHIEVEMENTS</span>
+          <span class="awards__label-line" aria-hidden="true"></span>
+        </p>
         <h2 class="awards__heading">
           Awards &amp; <em>Certifications</em>
         </h2>
@@ -282,16 +418,53 @@
                 alt="Shreeyog Builders receiving recognition at the Builders Day celebration in 2015."
                 class="award-card__img award-card__img--photo"
                 loading="lazy"
+                width="720"
+                height="405"
               />
             </div>
           </div>
           <div class="award-card__info">
-            <span class="award-card__badge">INDUSTRY RECOGNITION</span>
-            <h3 class="award-card__title">Builders Day Recognition | 2015</h3>
-            <p class="award-card__desc">
-              Awarded at the Builders Association of India, Nashik Centre's Builders Day celebration in 2015, recognizing architectural contribution and quality construction.
-            </p>
+            <div class="award-card__icon-col" aria-hidden="true">
+              <svg class="award-card__icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Laurel Left -->
+                <path d="M16 48C11 40 10 28 14 18" stroke="#B99568" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M12 43C9 41 8 37 10 35C12 37 13 41 12 43Z" fill="#B99568"/>
+                <path d="M10 34C7 32 6 28 8 26C10 28 11 32 10 34Z" fill="#B99568"/>
+                <path d="M10 25C8 23 8 19 10 17C12 19 12 23 10 25Z" fill="#B99568"/>
+                <path d="M13 18C12 15 13 11 15 10C16 12 16 16 13 18Z" fill="#B99568"/>
+                <path d="M16 48C18 46 22 47 23 49C21 50 17 50 16 48Z" fill="#B99568"/>
+                <path d="M13 39C15 37 19 38 20 40C18 41 14 41 13 39Z" fill="#B99568"/>
+                <path d="M12 30C14 28 18 29 19 31C17 32 13 32 12 30Z" fill="#B99568"/>
+                <path d="M13 21C15 19 19 20 20 22C18 23 14 23 13 21Z" fill="#B99568"/>
+                <!-- Laurel Right -->
+                <path d="M48 48C53 40 54 28 50 18" stroke="#B99568" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M52 43C55 41 56 37 54 35C52 37 51 41 52 43Z" fill="#B99568"/>
+                <path d="M54 34C57 32 58 28 56 26C54 28 53 32 54 34Z" fill="#B99568"/>
+                <path d="M54 25C56 23 56 19 54 17C52 19 52 23 54 25Z" fill="#B99568"/>
+                <path d="M51 18C52 15 51 11 49 10C48 12 48 16 51 18Z" fill="#B99568"/>
+                <path d="M48 48C46 46 42 47 41 49C43 50 47 50 48 48Z" fill="#B99568"/>
+                <path d="M51 39C49 37 45 38 44 40C46 41 50 41 51 39Z" fill="#B99568"/>
+                <path d="M52 30C50 28 46 29 45 31C47 32 51 32 52 30Z" fill="#B99568"/>
+                <path d="M51 21C49 19 45 20 44 22C46 23 50 23 51 21Z" fill="#B99568"/>
+                <!-- Trophy Center -->
+                <path d="M25 18H39V29C39 33 36 36 32 36C28 36 25 33 25 29V18Z" stroke="#B99568" stroke-width="1.8" fill="#B99568" fill-opacity="0.15"/>
+                <path d="M25 21H21C19.5 21 18.5 22.5 19 24C19.8 26.5 22 28 25 28.5" stroke="#B99568" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M39 21H43C44.5 21 45.5 22.5 45 24C44.2 26.5 42 28 39 28.5" stroke="#B99568" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M32 36V43" stroke="#B99568" stroke-width="2" stroke-linecap="round"/>
+                <path d="M26 43H38" stroke="#B99568" stroke-width="2" stroke-linecap="round"/>
+                <path d="M24 47H40" stroke="#B99568" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="award-card__divider" aria-hidden="true"></div>
+            <div class="award-card__text-col">
+              <span class="award-card__badge">INDUSTRY RECOGNITION</span>
+              <h3 class="award-card__title">Builders Day Recognition | 2015</h3>
+              <p class="award-card__desc">
+                Awarded at the Builders Association of India, Nashik Centre's Builders Day celebration in 2015, recognizing architectural contribution and quality construction.
+              </p>
+            </div>
           </div>
+          <div class="award-card__corner" aria-hidden="true"></div>
         </article>
 
         <!-- Award 2: Best Building of the Year Certificate -->
@@ -303,16 +476,52 @@
                 alt="Certificate recognizing Shreesankalp Apartment as Best Building of the Year 2013–15."
                 class="award-card__img award-card__img--cert"
                 loading="lazy"
+                width="720"
+                height="405"
               />
             </div>
           </div>
           <div class="award-card__info">
-            <span class="award-card__badge">EXCELLENCE CITATION</span>
-            <h3 class="award-card__title">Best Building of the Year | 2013–15</h3>
-            <p class="award-card__desc">
-              Certificate recognizing Shreesankalp Apartment, built by Shreeyog Builders, as "Best Building of the Year 2013-15" in the "Residential Stand Alone" category.
-            </p>
+            <div class="award-card__icon-col" aria-hidden="true">
+              <svg class="award-card__icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Laurel Left -->
+                <path d="M16 48C11 40 10 28 14 18" stroke="#B99568" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M12 43C9 41 8 37 10 35C12 37 13 41 12 43Z" fill="#B99568"/>
+                <path d="M10 34C7 32 6 28 8 26C10 28 11 32 10 34Z" fill="#B99568"/>
+                <path d="M10 25C8 23 8 19 10 17C12 19 12 23 10 25Z" fill="#B99568"/>
+                <path d="M13 18C12 15 13 11 15 10C16 12 16 16 13 18Z" fill="#B99568"/>
+                <path d="M16 48C18 46 22 47 23 49C21 50 17 50 16 48Z" fill="#B99568"/>
+                <path d="M13 39C15 37 19 38 20 40C18 41 14 41 13 39Z" fill="#B99568"/>
+                <path d="M12 30C14 28 18 29 19 31C17 32 13 32 12 30Z" fill="#B99568"/>
+                <path d="M13 21C15 19 19 20 20 22C18 23 14 23 13 21Z" fill="#B99568"/>
+                <!-- Laurel Right -->
+                <path d="M48 48C53 40 54 28 50 18" stroke="#B99568" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M52 43C55 41 56 37 54 35C52 37 51 41 52 43Z" fill="#B99568"/>
+                <path d="M54 34C57 32 58 28 56 26C54 28 53 32 54 34Z" fill="#B99568"/>
+                <path d="M54 25C56 23 56 19 54 17C52 19 52 23 54 25Z" fill="#B99568"/>
+                <path d="M51 18C52 15 51 11 49 10C48 12 48 16 51 18Z" fill="#B99568"/>
+                <path d="M48 48C46 46 42 47 41 49C43 50 47 50 48 48Z" fill="#B99568"/>
+                <path d="M51 39C49 37 45 38 44 40C46 41 50 41 51 39Z" fill="#B99568"/>
+                <path d="M52 30C50 28 46 29 45 31C47 32 51 32 52 30Z" fill="#B99568"/>
+                <path d="M51 21C49 19 45 20 44 22C46 23 50 23 51 21Z" fill="#B99568"/>
+                <!-- Ribbon Medal Center -->
+                <circle cx="32" cy="27" r="10" stroke="#B99568" stroke-width="1.8" fill="#B99568" fill-opacity="0.15"/>
+                <path d="M32 20.5L33.9 24.3L38 24.9L35.1 27.7L35.8 31.8L32 29.8L28.2 31.8L28.9 27.7L26 24.9L30.1 24.3L32 20.5Z" fill="#B99568"/>
+                <!-- Ribbon Tails -->
+                <path d="M28 35L25 46L29 44L32 46L30 36" fill="#B99568" fill-opacity="0.7"/>
+                <path d="M34 36L32 46L35 44L39 46L36 35" fill="#B99568" fill-opacity="0.85"/>
+              </svg>
+            </div>
+            <div class="award-card__divider" aria-hidden="true"></div>
+            <div class="award-card__text-col">
+              <span class="award-card__badge">EXCELLENCE CITATION</span>
+              <h3 class="award-card__title">Best Building of the Year | 2013–15</h3>
+              <p class="award-card__desc">
+                Certificate recognizing Shreesankalp Apartment, built by Shreeyog Builders, as "Best Building of the Year 2013-15" in the "Residential Stand Alone" category.
+              </p>
+            </div>
           </div>
+          <div class="award-card__corner" aria-hidden="true"></div>
         </article>
       </div>
     </div>
@@ -398,7 +607,6 @@
           <a href="index.html#home">Home</a>
           <a href="about.html">About</a>
       <a href="projects.html" class="menu-overlay__link">Projects</a>
-          <a href="gallery.html">Gallery</a>
           <a href="index.html#services">Services</a>
           <a href="index.html#contact">Contact</a>
         </nav>
@@ -424,7 +632,6 @@
       <a href="index.html#home" class="menu-overlay__link">Home</a>
       <a href="about.html" class="menu-overlay__link">About</a>
       <a href="projects.html" class="menu-overlay__link">Projects</a>
-      <a href="gallery.html" class="menu-overlay__link">Gallery</a>
       <a href="index.html#services" class="menu-overlay__link">Services</a>
       <a href="index.html#contact" class="menu-overlay__link">Contact</a>
     </nav>

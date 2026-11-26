@@ -74,11 +74,11 @@ const ALL_PROJECTS = [
 
 
 
-    brochure: 'vishwa-brochure/brochure.pdf',
+    brochure: 'projects/vishwa-brochure/brochure.pdf',
 
 
 
-    projectDetailsUrl: 'vishwa-brochure/shree-vishwa.html'
+    projectDetailsUrl: 'projects/vishwa-brochure/shree-vishwa.html'
 
 
 
@@ -118,11 +118,11 @@ const ALL_PROJECTS = [
 
 
 
-    brochure: 'samruddhi-park/brochure.pdf',
+    brochure: 'projects/samruddhi-park/brochure.pdf',
 
 
 
-    projectDetailsUrl: 'samruddhi-park/samruddhi-park.html'
+    projectDetailsUrl: 'projects/samruddhi-park/samruddhi-park.html'
 
 
 
@@ -162,11 +162,11 @@ const ALL_PROJECTS = [
 
 
 
-    brochure: 'neelkanth-brochure/brochure.pdf',
+    brochure: 'projects/neelkanth-brochure/brochure.pdf',
 
 
 
-    projectDetailsUrl: 'neelkanth-brochure/shree-neelkanth.html'
+    projectDetailsUrl: 'projects/neelkanth-brochure/shree-neelkanth.html'
 
 
 
@@ -230,9 +230,9 @@ const ALL_PROJECTS = [
 
     location: 'Nashik, Maharashtra',
 
-    brochure: 'anant-brochure/brochure.pdf',
+    brochure: 'projects/anant-brochure/brochure.pdf',
 
-    projectDetailsUrl: 'anant-brochure/shree-anant.html'
+    projectDetailsUrl: 'projects/anant-brochure/shree-anant.html'
 
   },
 
@@ -252,9 +252,9 @@ const ALL_PROJECTS = [
 
     location: 'Nashik, Maharashtra',
 
-    brochure: 'niwas-brochure/brochure.pdf',
+    brochure: 'projects/niwas-brochure/brochure.pdf',
 
-    projectDetailsUrl: 'niwas-brochure/shree-niwas.html'
+    projectDetailsUrl: 'projects/niwas-brochure/shree-niwas.html'
 
   },
 
@@ -266,33 +266,21 @@ const ALL_PROJECTS = [
 
     id: 'shree-nath-enclave',
 
-
-
     name: 'ShreeNath Enclave',
-
-
 
     category: 'completed',
 
+    logo: 'images/projects/logos/shree-nath-enclave-logo.png',
 
+    image: 'images/projects/shree-nath-enclave.jpg',
 
-    image: 'images/projects/shree-nath-enclave.svg',
+    shortDescription: 'Premium commercial and office spaces by Shreeyog Builders and Land Developers.',
 
+    location: 'Behind Archit Centre, Mumbai Naka, Nashik',
 
+    brochure: 'projects/shree-nath-enclave/brochure.pdf',
 
-    shortDescription: 'Completed residential enclave by Shreeyog Builders and Land Developers.',
-
-
-
-    location: 'Nashik, Maharashtra',
-
-
-
-    brochure: '',
-
-
-
-    projectDetailsUrl: 'projects/completed/#shree-nath-enclave'
+    projectDetailsUrl: 'projects/shree-nath-enclave/shree-nath-enclave.html'
 
 
 
@@ -301,41 +289,15 @@ const ALL_PROJECTS = [
 
 
   {
-
-
-
     id: 'shree-navshakti',
-
-
-
     name: 'ShreeNavshakti',
-
-
-
     category: 'completed',
-
-
-
-    image: 'images/projects/shree-navshakti.svg',
-
-
-
-    shortDescription: 'Completed residential development by Shreeyog Builders and Land Developers.',
-
-
-
-    location: 'Nashik, Maharashtra',
-
-
-
-    brochure: '',
-
-
-
-    projectDetailsUrl: 'projects/completed/#shree-navshakti'
-
-
-
+    logo: 'images/projects/logos/shree-navshakti-logo.png',
+    image: 'images/projects/shree-navshakti.jpg',
+    shortDescription: 'Completed 2 & 3 BHK luxurious residences at Navshakti Chowk, Bhabha Nagar, Nashik by Shreeyog Builders.',
+    location: 'Navshakti Chowk, Bhabha Nagar, Nashik',
+    brochure: 'projects/shree-navashakti/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-navashakti/shree-navashakti.html'
   },
 
 
@@ -410,9 +372,9 @@ const ALL_PROJECTS = [
 
     location: 'Karmyogi Nagar, Nashik',
 
-    brochure: 'safalya-brochure/brochure.pdf',
+    brochure: 'projects/safalya-brochure/brochure.pdf',
 
-    projectDetailsUrl: 'safalya-brochure/shree-safalya.html'
+    projectDetailsUrl: 'projects/safalya-brochure/shree-safalya.html'
 
   },
 
@@ -432,9 +394,9 @@ const ALL_PROJECTS = [
 
     location: 'Tapovan Road, Nashik',
 
-    brochure: 'pandurang-brochure/brochure.pdf',
+    brochure: 'projects/pandurang-brochure/brochure.pdf',
 
-    projectDetailsUrl: 'pandurang-brochure/shree-pandurang.html'
+    projectDetailsUrl: 'projects/pandurang-brochure/shree-pandurang.html'
 
   },
 
@@ -454,9 +416,9 @@ const ALL_PROJECTS = [
 
     location: 'Bodhale Nagar, Nashik',
 
-    brochure: 'bramhand-brochure/brochure.pdf',
+    brochure: 'projects/bramhand-brochure/brochure.pdf',
 
-    projectDetailsUrl: 'bramhand-brochure/shree-bramhand.html'
+    projectDetailsUrl: 'projects/bramhand-brochure/shree-bramhand.html'
 
   },
 
@@ -472,7 +434,7 @@ const ALL_PROJECTS = [
 
     logo: 'images/projects/logos/shree-nandan-logo.png',
 
-    detailLink: 'nandan-brochure/shree-nandan.html',
+    detailLink: 'projects/nandan-brochure/shree-nandan.html',
 
     shortDescription: 'Ongoing residential development by Shreeyog Builders and Land Developers.',
 
@@ -489,8 +451,8 @@ const ALL_PROJECTS = [
     logo: 'images/projects/logos/shree-venkatesh-logo.png',
     shortDescription: 'Ongoing residential development by Shreeyog Builders and Land Developers.',
     location: 'Khode Nagar, Nashik',
-    brochure: 'venkatesh-brochure/brochure.pdf',
-    projectDetailsUrl: 'venkatesh-brochure/shree-venkatesh.html'
+    brochure: 'projects/venkatesh-brochure/brochure.pdf',
+    projectDetailsUrl: 'projects/venkatesh-brochure/shree-venkatesh.html'
 
   },
 
@@ -510,9 +472,9 @@ const ALL_PROJECTS = [
 
     location: 'Gangapur Road, Nashik',
 
-    brochure: 'malhar-brochure/brochure.pdf',
+    brochure: 'projects/malhar-brochure/brochure.pdf',
 
-    projectDetailsUrl: 'malhar-brochure/shree-malhar.html'
+    projectDetailsUrl: 'projects/malhar-brochure/shree-malhar.html'
 
   }
 

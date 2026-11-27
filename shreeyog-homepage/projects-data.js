@@ -300,6 +300,78 @@ const ALL_PROJECTS = [
     projectDetailsUrl: 'projects/shree-navashakti/shree-navashakti.html'
   },
 
+  {
+    id: 'shree-kala',
+    name: 'ShreeKala',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-kala-logo.png',
+    image: 'images/projects/shree-kala.jpg',
+    shortDescription: 'Completed 2 BHK luxurious residences at Shree Ram Chowk, Ekta Colony, Rane Nagar, Nashik by Shreeyog Builders.',
+    location: 'Rane Nagar, Nashik',
+    brochure: 'projects/shree-kala/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-kala/shree-kala.html'
+  },
+
+  {
+    id: 'shree-nakshatra',
+    name: 'ShreeNakshatra',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-nakshatra-logo.png',
+    image: 'images/projects/shree-nakshatra.jpg',
+    shortDescription: 'Completed 2 BHK premium residences near IT Park, Takali Road, Bhabha Nagar, Nashik by Shreeyog Builders.',
+    location: 'Takali Road, Nashik',
+    brochure: 'projects/shree-nakshatra/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-nakshatra/shree-nakshatra.html'
+  },
+
+  {
+    id: 'shree-vrundavan',
+    name: 'ShreeVrundavan',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-vrundavan-logo.png',
+    image: 'images/projects/shree-vrundavan.jpg',
+    shortDescription: 'Completed 2 & 3 BHK premium residences at Shreejay Nagar, Behind HDFC Bank, Indira Nagar, Nashik by Shreeyog Builders.',
+    location: 'Indira Nagar, Nashik',
+    brochure: 'projects/shree-vrundavan/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-vrundavan/shree-vrundavan.html'
+  },
+
+  {
+    id: 'shree-vithal-park',
+    name: 'ShreeVithalPark',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-vithal-park-logo.png',
+    image: 'images/projects/shree-vithal-park.jpg',
+    shortDescription: 'Completed 2 & 3 BHK luxurious residences near Charvak Chowk, Indira Nagar, Off Mumbai-Agra Highway, Nashik by Shreeyog Builders.',
+    location: 'Indira Nagar, Nashik',
+    brochure: 'projects/shree-vithal-park/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-vithal-park/shree-vithal-park.html'
+  },
+
+  {
+    id: 'shree-shakuntal',
+    name: 'ShreeShakuntal',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-shakuntal-logo.png',
+    image: 'images/projects/shree-shakuntal.jpg',
+    shortDescription: 'Completed 1 & 2 BHK premium residences near Saraf Lawn, Indira Nagar, Off Mumbai-Agra Highway, Nashik by Shreeyog Builders.',
+    location: 'Indira Nagar, Nashik',
+    brochure: 'projects/shree-shakuntal/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-shakuntal/shree-shakuntal.html'
+  },
+
+  {
+    id: 'shree-niketan',
+    name: 'ShreeNiketan',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-niketan-logo.png',
+    image: 'images/projects/shree-niketan.jpg',
+    shortDescription: 'Completed 2 BHK luxury homes and commercial retail shops at Gulmohar Colony, DGP Nagar Road, Kamatwada, Nashik by Shreeyog Builders.',
+    location: 'Kamatwada, Nashik',
+    brochure: 'projects/shree-niketan/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-niketan/shree-niketan.html'
+  },
+
 
 
   {

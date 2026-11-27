@@ -535,6 +535,58 @@ body.projects-page {
   padding: 0 !important;
 }
 
+.project-card[data-project-id="shree-kala"] .project-card__media {
+  background: #EDE7DC !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-kala"] .project-card__img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 30% !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-kala"] .project-card__logo-scrim {
+  display: none !important;
+}
+
+.project-card[data-project-id="shree-kala"] .project-card__logo-img {
+  max-height: 74px !important;
+  max-width: 140px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.95));
+}
+
+.project-card[data-project-id="shree-nakshatra"] .project-card__media {
+  background: #EDE7DC !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-nakshatra"] .project-card__img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-nakshatra"] .project-card__logo-scrim {
+  display: none !important;
+}
+
+.project-card[data-project-id="shree-nakshatra"] .project-card__logo-img {
+  max-height: 54px !important;
+  max-width: 155px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.9));
+}
+
 .project-card[data-project-id="shree-samruddhi-park"] .project-card__img {
   object-position: center 25%;
 }
@@ -1466,4 +1518,170 @@ body.projects-page {
     grid-template-columns: 1fr;
     gap: 0;
   }
+}
+
+/* Shree Vrundavan Project Card Customizations */
+.project-card[data-project-id="shree-vrundavan"] .project-card__media {
+  background: #EDE7DC !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-vrundavan"] .project-card__img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-vrundavan"] .project-card__logo-scrim {
+  display: none !important;
+}
+
+.project-card[data-project-id="shree-vrundavan"] .project-card__logo-badge {
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  top: 1.15rem !important;
+  left: 1.25rem !important;
+}
+
+.project-card[data-project-id="shree-vrundavan"] .project-card__logo-img {
+  max-height: 56px !important;
+  max-width: 160px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.95)) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.8)) !important;
+}
+
+/* Shree Vithal Park Project Card Customizations */
+.project-card[data-project-id="shree-vithal-park"] .project-card__media {
+  background: #EDE7DC !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-vithal-park"] .project-card__img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-vithal-park"] .project-card__logo-scrim {
+  display: none !important;
+}
+
+.project-card[data-project-id="shree-vithal-park"] .project-card__logo-badge {
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  top: 1.15rem !important;
+  left: 1.25rem !important;
+}
+
+.project-card[data-project-id="shree-vithal-park"] .project-card__logo-img {
+  max-height: 54px !important;
+  max-width: 165px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.4)) drop-shadow(0 1px 2px rgba(255, 255, 255, 0.8)) !important;
+}
+
+/* Shree Shakuntal Project Card Customizations */
+.project-card[data-project-id="shree-shakuntal"] .project-card__media {
+  background: #EDE7DC !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-shakuntal"] .project-card__img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  padding: 0 !important;
+  display: block !important;
+}
+
+.project-card[data-project-id="shree-shakuntal"] .project-card__logo-scrim {
+  display: none !important;
+}
+
+.project-card[data-project-id="shree-shakuntal"] .project-card__logo-badge {
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  top: 1.15rem !important;
+  left: 1.25rem !important;
+}
+
+.project-card[data-project-id="shree-shakuntal"] .project-card__logo-img {
+  max-height: 56px !important;
+  max-width: 165px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45)) drop-shadow(0 1px 2px rgba(255, 255, 255, 0.7)) !important;
+}
+
+/* Shree Niketan Project Card Customizations */
+.project-card[data-project-id="shree-niketan"] .project-card__media {
+  background: #EDE7DC !important;
+  padding: 0 !important;
+}
+
+.project-card[data-project-id="shree-niketan"] .project-card__img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  padding: 0 !important;
+  display: block !important;
+}
+
+.project-card[data-project-id="shree-niketan"] .project-card__logo-scrim {
+  display: none !important;
+}
+
+.project-card[data-project-id="shree-niketan"] .project-card__logo-badge {
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  top: 1.15rem !important;
+  left: 1.25rem !important;
+}
+
+.project-card[data-project-id="shree-niketan"] .project-card__logo-img {
+  max-height: 58px !important;
+  max-width: 175px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  filter: drop-shadow(0 2px 8px rgba(255, 255, 255, 0.85)) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35)) !important;
 }

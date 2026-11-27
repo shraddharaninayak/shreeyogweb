@@ -47,16 +47,16 @@
       "destination": "/shreeyog-homepage/gallery.html"
     },
     {
-      "source": "/neelkanth-brochure/(.*)",
-      "destination": "/shreeyog-homepage/neelkanth-brochure/$1"
+      "source": "/projects/neelkanth-brochure/(.*)",
+      "destination": "/shreeyog-homepage/projects/projects/neelkanth-brochure/$1"
     },
     {
-      "source": "/samruddhi-park/(.*)",
-      "destination": "/shreeyog-homepage/samruddhi-park/$1"
+      "source": "/projects/samruddhi-park/(.*)",
+      "destination": "/shreeyog-homepage/projects/projects/samruddhi-park/$1"
     },
     {
-      "source": "/vishwa-brochure/(.*)",
-      "destination": "/shreeyog-homepage/vishwa-brochure/$1"
+      "source": "/projects/vishwa-brochure/(.*)",
+      "destination": "/shreeyog-homepage/projects/projects/vishwa-brochure/$1"
     },
     {
       "source": "/images/(.*)",

@@ -372,6 +372,32 @@ const ALL_PROJECTS = [
     projectDetailsUrl: 'projects/shree-niketan/shree-niketan.html'
   },
 
+  {
+    id: 'shree-chintamani',
+    name: 'Shree Chintamani',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-chintamani-logo.png',
+    image: 'images/projects/shree-chintamani.jpg',
+    shortDescription: 'Completed 2 & 3 BHK luxurious apartments at Datta Chowk, Near Nirmala Convent, Gangapur Road, Nashik by Shreeyog Builders.',
+    location: 'Gangapur Road, Nashik',
+    brochure: 'projects/shree-chintamani/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-chintamani/shree-chintamani.html'
+  },
+
+  {
+    id: 'shree-samarth',
+    name: 'Shree Samarth',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-samarth-logo.png',
+    image: 'images/projects/shree-samarth.jpg',
+    shortDescription: 'Completed 2 & 3 BHK luxurious apartments at Indira Nagar Annex, Near LIC Colony, Nashik by Shreeyog Builders. RERA Reg. P51600000748.',
+    location: 'Indira Nagar Annex, Nashik',
+    brochure: 'projects/shree-samarth/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-samarth/shree-samarth.html'
+  },
+
+
+
 
 
   {

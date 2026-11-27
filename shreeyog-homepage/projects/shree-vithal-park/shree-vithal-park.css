@@ -757,6 +757,84 @@ body.brochure-page-body {
 }
 
 /* ----------------------------------------------------------
+   SECTION 03: ARCHITECTURE HIGHLIGHTS (2-Column Grid)
+   ---------------------------------------------------------- */
+.arch-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.8rem;
+  margin-top: 1.5rem;
+}
+
+.arch-stat-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+  padding: 2.2rem 2.4rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.arch-stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+  border-color: rgba(184, 107, 53, 0.35);
+}
+
+.arch-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  gap: 1rem;
+}
+
+.arch-stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background-color: var(--sk-saffron-light);
+  color: var(--sk-saffron);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.arch-stat-card:hover .arch-stat-icon {
+  background-color: var(--sk-saffron);
+  color: #FFFFFF;
+}
+
+.arch-stat-val {
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--sk-saffron);
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.arch-stat-title {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--sk-charcoal);
+  margin-bottom: 0.6rem;
+  line-height: 1.3;
+}
+
+.arch-stat-desc {
+  font-size: 0.95rem;
+  color: var(--sk-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ----------------------------------------------------------
    FLOOR PLANS (#parking-plan, #typical-plan)
    ---------------------------------------------------------- */
 .plan-showcase-card {
@@ -1613,6 +1691,111 @@ body.brochure-page-body {
   color: #FFFFFF;
 }
 
+.contact-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contact-sep {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.8rem;
+}
+
+.enquiry-tel-link,
+.enquiry-mail-link,
+.enquiry-map-link {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.enquiry-tel-link:hover,
+.enquiry-mail-link:hover,
+.enquiry-map-link:hover {
+  color: var(--sk-saffron);
+  text-decoration: underline;
+}
+
+.enquiry-office-sub {
+  display: block;
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 0.25rem;
+  line-height: 1.4;
+}
+
+.enquiry-dev-profile {
+  padding: 0.9rem 1.1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid var(--sk-saffron);
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 1.5rem;
+}
+
+.enquiry-dev-name {
+  display: block;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #FFFFFF;
+}
+
+.enquiry-dev-lead {
+  display: block;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 0.2rem;
+}
+
+.enquiry-quick-actions {
+  display: flex;
+  gap: 0.85rem;
+  margin: 1.5rem 0;
+}
+
+.enquiry-action-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.78rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.enquiry-action-btn--primary {
+  background-color: var(--sk-saffron);
+  color: #FFFFFF;
+  border: 1px solid var(--sk-saffron);
+  box-shadow: 0 4px 12px rgba(184, 107, 53, 0.25);
+}
+
+.enquiry-action-btn--primary:hover {
+  background-color: var(--sk-saffron-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(184, 107, 53, 0.35);
+}
+
+.enquiry-action-btn--secondary {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.enquiry-action-btn--secondary:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
 .enquiry-badge-note {
   margin-top: auto;
   padding-top: 1.5rem;
@@ -1768,6 +1951,85 @@ body.brochure-page-body {
   align-items: center;
   justify-content: center;
   margin: 0 auto 1.2rem;
+}
+
+/* ----------------------------------------------------------
+   PROJECT LEADERSHIP & CONSULTANTS CREDENTIALS STRIP
+   ---------------------------------------------------------- */
+.project-credentials-strip {
+  margin-top: 2.8rem;
+  padding: 2rem 2.4rem;
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.cred-strip-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1.4rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  padding-bottom: 0.75rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cred-strip-title {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--sk-charcoal);
+  letter-spacing: 0.02em;
+}
+
+.cred-strip-sub {
+  font-size: 0.8rem;
+  color: var(--sk-muted);
+}
+
+.cred-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.cred-strip-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.8rem;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.015);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.cred-strip-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(184, 107, 53, 0.25);
+}
+
+.cred-role {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--sk-saffron);
+}
+
+.cred-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--sk-charcoal);
+  font-family: var(--serif);
+}
+
+.cred-detail {
+  font-size: 0.8rem;
+  color: var(--sk-muted);
+  line-height: 1.4;
 }
 
 /* ----------------------------------------------------------
@@ -2386,5 +2648,59 @@ body.brochure-page-body {
 
   .location-landmarks-card {
     padding: 1.4rem 1.1rem;
+  }
+}
+
+/* ----------------------------------------------------------
+   RESPONSIVE RULES: ARCHITECTURE & ENQUIRY SECTIONS
+   ---------------------------------------------------------- */
+@media (max-width: 900px) {
+  .cred-strip-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .arch-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .arch-stat-card {
+    padding: 1.6rem 1.4rem;
+  }
+
+  .arch-stat-val {
+    font-size: 1.75rem;
+  }
+
+  .project-credentials-strip {
+    padding: 1.5rem 1.4rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .cred-strip-grid {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .enquiry-quick-actions {
+    flex-direction: column;
+  }
+
+  .enquiry-action-btn {
+    width: 100%;
+  }
+
+  .contact-links-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .contact-sep {
+    display: none;
   }
 }

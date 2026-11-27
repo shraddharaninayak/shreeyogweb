@@ -1515,8 +1515,9 @@ body.brochure-page-body {
 }
 
 /* ----------------------------------------------------------
-   SECTION: ENQUIRY & SITE VISIT (#enquiry)
+   SECTION 10: ENQUIRY & SITE VISIT (#enquiry)
    ---------------------------------------------------------- */
+.section-enquiry-inpage,
 .brochure-section--enquiry {
   background: linear-gradient(180deg, #FFFFFF 0%, var(--sk-cream) 100%);
   padding: 5rem 3rem;
@@ -1527,24 +1528,27 @@ body.brochure-page-body {
 .enquiry-card-wrapper {
   display: grid;
   grid-template-columns: 0.95fr 1.05fr;
-  gap: 2.5rem;
+  gap: 0;
   background-color: var(--sk-white);
-  border: 1px solid var(--sk-charcoal-border-light);
-  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.07);
   box-sizing: border-box;
 }
 
-/* Left Panel */
+/* Left Panel - Developer Contact Information */
+.enquiry-card-sidebar,
 .enquiry-info-panel {
   background: linear-gradient(145deg, var(--sk-charcoal-deep) 0%, var(--sk-charcoal-sidebar) 100%);
   color: #FFFFFF;
-  padding: 2.8rem 2.4rem;
+  padding: 3rem 2.6rem;
   display: flex;
   flex-direction: column;
+  position: relative;
 }
 
+.enquiry-eyebrow,
 .enquiry-info-badge {
   font-size: 0.72rem;
   font-weight: 600;
@@ -1555,27 +1559,59 @@ body.brochure-page-body {
   display: block;
 }
 
+.enquiry-title,
 .enquiry-info-title {
   font-family: var(--serif);
   font-size: 2rem;
   font-weight: 500;
   color: #FFFFFF;
-  line-height: 1.2;
-  margin-bottom: 0.9rem;
+  line-height: 1.25;
+  margin-bottom: 0.85rem;
 }
 
+.enquiry-title strong,
+.enquiry-info-title strong {
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.enquiry-subtitle,
 .enquiry-info-desc {
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: rgba(255, 255, 255, 0.75);
   line-height: 1.65;
-  margin-bottom: 2rem;
+  margin-bottom: 1.6rem;
+}
+
+.enquiry-dev-profile {
+  padding: 0.95rem 1.15rem;
+  background: rgba(255, 255, 255, 0.06);
+  border-left: 3px solid var(--sk-saffron);
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 1.6rem;
+}
+
+.enquiry-dev-name {
+  display: block;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #FFFFFF;
+  letter-spacing: 0.02em;
+}
+
+.enquiry-dev-lead {
+  display: block;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 0.25rem;
+  line-height: 1.4;
 }
 
 .enquiry-contact-list {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
-  margin-bottom: 2rem;
+  gap: 1.3rem;
+  margin-bottom: 1.8rem;
 }
 
 .enquiry-contact-item {
@@ -1585,8 +1621,8 @@ body.brochure-page-body {
 }
 
 .enquiry-contact-icon {
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.15);
@@ -1595,27 +1631,112 @@ body.brochure-page-body {
   justify-content: center;
   color: var(--sk-saffron);
   flex-shrink: 0;
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
+.enquiry-contact-item:hover .enquiry-contact-icon {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-1px);
+}
+
+.contact-lbl,
 .enquiry-contact-label {
   display: block;
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: rgba(255, 255, 255, 0.6);
-  margin-bottom: 0.15rem;
+  margin-bottom: 0.2rem;
 }
 
-.enquiry-contact-val {
-  display: block;
-  font-size: 0.92rem;
-  font-weight: 500;
+.contact-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contact-sep {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.8rem;
+}
+
+.enquiry-tel-link,
+.enquiry-mail-link,
+.enquiry-map-link {
   color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.94rem;
+  transition: color 0.2s ease;
 }
 
+.enquiry-tel-link:hover,
+.enquiry-mail-link:hover,
+.enquiry-map-link:hover {
+  color: var(--sk-saffron);
+  text-decoration: underline;
+}
+
+.enquiry-office-sub {
+  display: block;
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 0.3rem;
+  line-height: 1.4;
+}
+
+.enquiry-quick-actions {
+  display: flex;
+  gap: 0.85rem;
+  margin: 1.5rem 0;
+}
+
+.enquiry-action-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.enquiry-action-btn--primary {
+  background-color: var(--sk-saffron);
+  color: #FFFFFF;
+  border: 1px solid var(--sk-saffron);
+  box-shadow: 0 4px 12px rgba(184, 107, 53, 0.25);
+}
+
+.enquiry-action-btn--primary:hover {
+  background-color: var(--sk-saffron-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(184, 107, 53, 0.35);
+}
+
+.enquiry-action-btn--secondary {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.enquiry-action-btn--secondary:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.enquiry-sidebar-footer,
 .enquiry-badge-note {
   margin-top: auto;
-  padding-top: 1.5rem;
+  padding-top: 1.6rem;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   display: flex;
   align-items: center;
@@ -1624,55 +1745,75 @@ body.brochure-page-body {
   color: rgba(255, 255, 255, 0.65);
 }
 
+.enquiry-sidebar-footer svg,
 .enquiry-badge-note svg {
   color: var(--sk-saffron);
   flex-shrink: 0;
 }
 
-/* Right Panel (Form) */
+/* Right Panel - Enquiry Form */
+.enquiry-card-form,
 .enquiry-form-panel {
-  padding: 2.8rem 2.5rem 2.8rem 1rem;
+  padding: 3rem 2.8rem;
+  background-color: #FFFFFF;
   display: flex;
   flex-direction: column;
 }
 
+.enquiry-tabs,
 .modal-tab-row {
   display: flex;
-  gap: 0.5rem;
-  margin-bottom: 1.8rem;
-  border-bottom: 1px solid var(--sk-charcoal-border-light);
-  padding-bottom: 0.2rem;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+  background: #F4F1EA;
+  padding: 0.35rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
+.enquiry-tab,
 .modal-tab-btn {
-  padding: 0.6rem 1.2rem;
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-family: var(--sans);
   font-size: 0.82rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
   color: var(--sk-muted);
-  background: none;
+  background: transparent;
   border: none;
-  border-bottom: 2px solid transparent;
+  border-radius: 6px;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: all 0.25s cubic-bezier(0.2, 0, 0, 1);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
+.enquiry-tab:hover,
 .modal-tab-btn:hover {
   color: var(--sk-charcoal);
 }
 
+.enquiry-tab.active,
 .modal-tab-btn.active {
+  background-color: #FFFFFF;
   color: var(--sk-saffron);
-  border-bottom-color: var(--sk-saffron);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  font-weight: 700;
 }
 
+.enquiry-form,
 .modal-form {
   display: flex;
   flex-direction: column;
-  gap: 1.2rem;
+  gap: 1.25rem;
 }
 
-.form-row {
+.form-row,
+.form-row-2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
@@ -1681,27 +1822,31 @@ body.brochure-page-body {
 .form-group {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.4rem;
 }
 
 .form-group label {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--sk-charcoal);
+  font-family: var(--sans);
 }
 
-.form-group label .req {
+.form-group label .req,
+.form-group label span.req {
   color: #D32F2F;
+  font-weight: 700;
 }
 
 .form-group input,
 .form-group select,
 .form-group textarea {
   width: 100%;
-  padding: 0.75rem 0.95rem;
-  border: 1px solid rgba(0, 0, 0, 0.15);
+  height: 46px;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(0, 0, 0, 0.16);
   border-radius: 6px;
   font-family: var(--sans);
   font-size: 0.92rem;
@@ -1711,51 +1856,79 @@ body.brochure-page-body {
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.form-group textarea {
+  height: auto;
+  min-height: 96px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
   outline: none;
   border-color: var(--sk-saffron);
-  box-shadow: 0 0 0 3px var(--sk-saffron-light);
+  box-shadow: 0 0 0 3px rgba(184, 107, 53, 0.18);
 }
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-  color: rgba(0, 0, 0, 0.38);
+  color: rgba(0, 0, 0, 0.4);
+  font-style: normal;
 }
 
 .form-submit-btn,
 .enquiry-submit-btn {
   width: 100%;
+  height: 50px;
   margin-top: 0.5rem;
-  padding: 0.95rem 1.6rem;
-  background-color: var(--sk-saffron);
+  padding: 0 1.6rem;
+  background: linear-gradient(135deg, var(--sk-saffron) 0%, var(--sk-saffron-hover) 100%);
   color: #FFFFFF;
   border: none;
   border-radius: 6px;
-  font-size: 0.88rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
-  box-shadow: 0 4px 12px rgba(199, 134, 44, 0.25);
-  display: block;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(184, 107, 53, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
 }
 
 .form-submit-btn:hover,
 .enquiry-submit-btn:hover {
-  background-color: var(--sk-saffron-hover);
-  transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(199, 134, 44, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(184, 107, 53, 0.42);
+  filter: brightness(1.05);
 }
 
+.form-submit-btn:active,
+.enquiry-submit-btn:active {
+  transform: translateY(0);
+}
+
+.form-success-note,
 .modal-success-state {
-  padding: 3rem 2rem;
+  padding: 1.25rem 1.5rem;
+  background-color: #E8F5E9;
+  border: 1px solid #C8E6C9;
+  border-radius: 6px;
+  color: #2E7D32;
+  font-size: 0.92rem;
+  font-weight: 500;
   text-align: center;
-  background: var(--sk-charcoal-mist);
-  border-radius: 8px;
-  border: 1px solid var(--sk-charcoal-border-light);
+  line-height: 1.5;
+  margin-top: 1rem;
 }
 
 .modal-success-icon {
@@ -2386,5 +2559,70 @@ body.brochure-page-body {
 
   .location-landmarks-card {
     padding: 1.4rem 1.1rem;
+  }
+}
+
+/* ----------------------------------------------------------
+   RESPONSIVE RULES: ENQUIRY & BOOKINGS SECTION
+   ---------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .enquiry-card-wrapper {
+    grid-template-columns: 1fr !important;
+  }
+
+  .enquiry-card-sidebar,
+  .enquiry-info-panel {
+    padding: 2.6rem 2.2rem !important;
+  }
+
+  .enquiry-card-form,
+  .enquiry-form-panel {
+    padding: 2.6rem 2.2rem !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .form-row,
+  .form-row-2 {
+    grid-template-columns: 1fr !important;
+    gap: 0.85rem !important;
+  }
+
+  .enquiry-tabs,
+  .modal-tab-row {
+    flex-direction: column !important;
+    gap: 0.4rem !important;
+  }
+
+  .enquiry-tab,
+  .modal-tab-btn {
+    width: 100% !important;
+    padding: 0.7rem 0.85rem !important;
+  }
+
+  .enquiry-card-sidebar,
+  .enquiry-card-form,
+  .enquiry-info-panel,
+  .enquiry-form-panel {
+    padding: 2rem 1.35rem !important;
+  }
+
+  .enquiry-quick-actions {
+    flex-direction: column !important;
+    gap: 0.6rem !important;
+  }
+
+  .enquiry-action-btn {
+    width: 100% !important;
+  }
+
+  .contact-links-row {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.35rem !important;
+  }
+
+  .contact-sep {
+    display: none !important;
   }
 }

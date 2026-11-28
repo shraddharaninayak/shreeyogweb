@@ -105,11 +105,9 @@ if (heroVideo && heroSection) {
   };
 
   const markReady = () => {
-    if (heroVideo.currentTime >= START_TIME - 0.5) {
-      hasSeekedToStart = true;
-      heroVideo.classList.add('is-ready');
-      heroSection.classList.add('loaded');
-    }
+    hasSeekedToStart = true;
+    heroVideo.classList.add('is-ready');
+    heroSection.classList.add('loaded');
   };
 
   // Immediate seek attempt if metadata is already loaded
@@ -125,6 +123,18 @@ if (heroVideo && heroSection) {
       markReady();
     }
   });
+
+  heroVideo.addEventListener('playing', () => {
+    if (heroVideo.currentTime >= START_TIME - 0.5) {
+      markReady();
+    }
+  });
+
+  // Safety fallback: ensure hero is revealed even on slow seek/network
+  setTimeout(() => {
+    heroVideo.classList.add('is-ready');
+    heroSection.classList.add('loaded');
+  }, 1500);
 
   // Dual protection during playback:
   // 1. Reveal video once it passes START_TIME

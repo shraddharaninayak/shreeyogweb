@@ -197,7 +197,16 @@ body.projects-page {
 }
 
 /* ----------------------------------------------------------
-   2. HERO SECTION (FULL-WIDTH EDGE-TO-EDGE LUXURY ASYMMETRICAL)
+   0.1 MAIN CONTAINER RESET
+   Neutralize rogue padding-top from generic style.css
+   ---------------------------------------------------------- */
+.projects-page__main {
+  position: relative;
+  padding-top: 0 !important;
+}
+
+/* ----------------------------------------------------------
+   2. HERO SECTION (CLEAN BALANCED TWO-COLUMN LUXURY EDITORIAL)
    ---------------------------------------------------------- */
 .projects-hero {
   position: relative;
@@ -214,13 +223,17 @@ body.projects-page {
   width: 100%;
   max-width: 100%;
   margin: 0;
-  padding: 0;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(380px, 1fr) minmax(500px, 1.25fr);
   align-items: center;
-  justify-content: space-between;
-  min-height: 460px;
-  position: relative;
+  gap: clamp(1.5rem, 3vw, 3.5rem);
+  min-height: auto;
+  padding-top: clamp(4.6rem, 5.8vw, 5.6rem);
+  padding-bottom: clamp(1rem, 1.8vw, 1.6rem);
+  padding-left: clamp(2rem, 6vw, 6.5rem);
+  padding-right: 0;
   box-sizing: border-box;
+  position: relative;
 }
 
 /* Left Content: Editorial typography aligned with page grid */
@@ -229,14 +242,12 @@ body.projects-page {
   z-index: 2;
   width: 100%;
   max-width: 580px;
-  padding-left: clamp(2rem, 7vw, 7.5rem);
-  padding-right: 2rem;
-  padding-top: 5rem;
-  padding-bottom: 2rem;
+  padding: 0;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  justify-content: center;
 }
 
 .projects-hero__eyebrow {
@@ -245,28 +256,28 @@ body.projects-page {
   gap: 0.9rem;
   font-family: var(--sans);
   font-size: 0.72rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: var(--proj-gold);
-  margin-bottom: 0.85rem;
+  color: var(--proj-gold, #A07D54);
+  margin-bottom: 1.1rem;
 }
 
 .projects-hero__eyebrow-line {
   display: inline-block;
-  width: 40px;
+  width: 42px;
   height: 1px;
-  background: var(--proj-gold);
+  background: var(--proj-gold, #A07D54);
   opacity: 0.8;
 }
 
 .projects-hero__heading {
   font-family: var(--serif);
-  font-size: clamp(2.6rem, 4vw, 3.8rem);
+  font-size: clamp(2.6rem, 4.2vw, 3.8rem);
   font-weight: 300;
-  line-height: 1.1;
-  color: var(--proj-mahogany);
-  margin: 0 0 1rem;
+  line-height: 1.12;
+  color: var(--proj-mahogany, #261C14);
+  margin: 0 0 1.25rem 0;
   letter-spacing: -0.015em;
 }
 
@@ -278,26 +289,28 @@ body.projects-page {
 
 .projects-hero__subtext {
   font-family: var(--sans);
-  font-size: clamp(0.88rem, 1.05vw, 1rem);
+  font-size: clamp(0.92rem, 1.05vw, 1.02rem);
   font-weight: 300;
-  line-height: 1.62;
-  color: var(--proj-text-muted);
+  line-height: 1.7;
+  color: #635245;
   max-width: 480px;
   margin: 0;
 }
 
-/* Right Visual: Full-Bleed Edge-to-Edge Architectural Image */
+/* Right Visual: Large Architectural Building Image — Full Bleed to Right Edge */
 .projects-hero__visual {
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: clamp(480px, 55vw, 920px);
-  height: 100%;
+  position: relative;
+  width: 100%;
+  height: clamp(500px, 38vw, 580px);
+  min-height: 480px;
+  max-height: 600px;
   z-index: 1;
   overflow: hidden;
-  pointer-events: none;
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-right: 0;
+  padding-right: 0;
 }
 
 .projects-hero__img-wrap {
@@ -307,10 +320,11 @@ body.projects-page {
   max-width: 100%;
   overflow: hidden;
   border-radius: 0;
-  mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.85) 24%, black 100%),
-              linear-gradient(to bottom, black 82%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,0.85) 24%, black 100%),
-                      linear-gradient(to bottom, black 82%, transparent 100%);
+  box-shadow: none;
+  mask-image: linear-gradient(to right, transparent 0%, black 14%),
+              linear-gradient(to bottom, black 88%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 14%),
+                      linear-gradient(to bottom, black 88%, transparent 100%);
   mask-composite: intersect;
   -webkit-mask-composite: source-in;
 }
@@ -319,27 +333,8 @@ body.projects-page {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: right top;
+  object-position: right 20%;
   display: block;
-}
-
-.projects-hero__gradient-blend {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, #FAF7F2 0%, rgba(250, 247, 242, 0.4) 14%, transparent 38%),
-              linear-gradient(0deg, #FAF7F2 0%, transparent 22%);
-  pointer-events: none;
-}
-
-.projects-hero__hanging-leaves {
-  position: absolute;
-  top: 0;
-  right: clamp(1rem, 5vw, 5.5rem);
-  width: clamp(100px, 9vw, 135px);
-  height: auto;
-  opacity: 0.9;
-  pointer-events: none;
-  z-index: 3;
 }
 
 
@@ -895,33 +890,33 @@ body.projects-page {
   }
 
   .projects-hero__container {
-    flex-direction: column;
-    align-items: stretch;
+    grid-template-columns: 1fr;
     min-height: auto;
-    gap: 0;
+    gap: 1.5rem;
+    padding: clamp(4.2rem, 10vw, 4.8rem) 1.25rem 1.2rem;
   }
 
   .projects-hero__content {
-    padding: 3.8rem 1.25rem 0.4rem;
+    padding: 0;
     max-width: 100%;
     box-sizing: border-box;
   }
 
   .projects-hero__eyebrow {
-    margin-bottom: 0.45rem;
+    margin-bottom: 0.65rem;
     font-size: 0.68rem;
     letter-spacing: 0.24em;
   }
 
   .projects-hero__heading {
-    font-size: clamp(2rem, 6.8vw, 2.5rem);
-    margin-bottom: 0.45rem;
+    font-size: clamp(2.1rem, 7vw, 2.7rem);
+    margin-bottom: 0.75rem;
     line-height: 1.15;
   }
 
   .projects-hero__subtext {
-    font-size: 0.88rem;
-    line-height: 1.5;
+    font-size: 0.9rem;
+    line-height: 1.6;
     margin: 0;
     max-width: 100%;
   }
@@ -929,32 +924,21 @@ body.projects-page {
   .projects-hero__visual {
     position: relative;
     width: 100%;
-    height: 220px;
-    margin-top: 0.35rem; /* Sits immediately below description with balanced luxury spacing */
-    top: auto;
-    right: auto;
-    bottom: auto;
+    height: clamp(260px, 58vw, 320px);
+    min-height: 250px;
+    max-height: 340px;
     overflow: hidden;
   }
 
   .projects-hero__img-wrap {
     height: 100%;
-    mask-image: linear-gradient(to bottom, black 72%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to bottom, black 72%, transparent 100%);
+    border-radius: 12px;
+    mask-image: linear-gradient(to bottom, black 86%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, black 86%, transparent 100%);
   }
 
   .projects-hero__img {
-    object-position: right 22%; /* Eliminates excess empty sky and frames the architecture roof tightly */
-  }
-
-  .projects-hero__gradient-blend {
-    background: linear-gradient(180deg, rgba(250, 247, 242, 0.2) 0%, transparent 20%, transparent 70%, #FAF7F2 100%);
-  }
-
-  .projects-hero__hanging-leaves {
-    top: -6px;
-    right: 1.25rem;
-    width: 80px;
+    object-position: center 22%;
   }
 
   .projects-filter-section {

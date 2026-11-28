@@ -95,6 +95,7 @@ if (heroVideo && heroSection) {
   heroVideo.playsInline = true;
   const START_TIME = 18;
   let hasSeekedToStart = false;
+  let isLooping = false;
 
   const seekToStart = () => {
     try {
@@ -110,6 +111,15 @@ if (heroVideo && heroSection) {
     heroSection.classList.add('loaded');
   };
 
+  const playVideo = () => {
+    if (heroVideo.paused) {
+      const p = heroVideo.play();
+      if (p !== undefined) {
+        p.catch(() => {});
+      }
+    }
+  };
+
   // Immediate seek attempt if metadata is already loaded
   if (heroVideo.readyState >= 1) {
     seekToStart();
@@ -117,11 +127,13 @@ if (heroVideo && heroSection) {
     heroVideo.addEventListener('loadedmetadata', seekToStart, { once: true });
   }
 
-  // Once seeking completes, reveal video
+  // Once seeking completes, reveal video and ensure playback continues
   heroVideo.addEventListener('seeked', () => {
+    isLooping = false;
     if (heroVideo.currentTime >= START_TIME - 0.5) {
       markReady();
     }
+    playVideo();
   });
 
   heroVideo.addEventListener('playing', () => {
@@ -136,10 +148,26 @@ if (heroVideo && heroSection) {
     heroSection.classList.add('loaded');
   }, 1500);
 
-  // Dual protection during playback:
-  // 1. Reveal video once it passes START_TIME
-  // 2. Prevent any frame under 18s from showing once initial seek passed
-  // 3. Loop back to START_TIME when reaching the end of the video
+  // Buffer recovery: ensure playback resumes when media buffer fills
+  heroVideo.addEventListener('canplay', playVideo);
+  heroVideo.addEventListener('canplaythrough', playVideo);
+
+  // Auto-recovery: if browser pauses unexpectedly due to buffer stall or connection reset, resume immediately
+  heroVideo.addEventListener('pause', () => {
+    if (!document.hidden && !isLooping) {
+      setTimeout(playVideo, 150);
+    }
+  });
+
+  // Tab switch & window focus recovery: resume playback when user returns to tab
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) {
+      playVideo();
+    }
+  });
+  window.addEventListener('focus', playVideo);
+
+  // Loop back to 18 seconds before end, and prevent frames < 18s
   heroVideo.addEventListener('timeupdate', () => {
     if (!hasSeekedToStart) {
       if (heroVideo.currentTime >= START_TIME - 0.5) {
@@ -148,35 +176,39 @@ if (heroVideo && heroSection) {
         seekToStart();
       }
     } else {
-      if (heroVideo.currentTime < START_TIME - 0.5) {
+      if (heroVideo.currentTime < START_TIME - 0.5 && !isLooping) {
+        isLooping = true;
         heroVideo.currentTime = START_TIME;
+        playVideo();
       }
     }
 
-    if (heroVideo.duration && heroVideo.currentTime >= heroVideo.duration - 0.25) {
+    // Seamless loop before reaching the final end of the video
+    if (heroVideo.duration && heroVideo.currentTime >= heroVideo.duration - 0.5 && !isLooping) {
+      isLooping = true;
       heroVideo.currentTime = START_TIME;
-      heroVideo.play().catch(() => {});
+      playVideo();
     }
   });
 
-  // Handle ended event to loop back to 18 seconds
+  // Native loop fallback: if ended fires, loop back to 18s
   heroVideo.addEventListener('ended', () => {
+    isLooping = true;
     heroVideo.currentTime = START_TIME;
-    heroVideo.play().catch(() => {});
+    playVideo();
   });
 
-  const playPromise = heroVideo.play();
-  if (playPromise !== undefined) {
-    playPromise
-      .then(() => {
-        seekToStart();
-      })
-      .catch(() => {
-        heroSection.classList.add('loaded');
-      });
-  } else {
-    heroSection.classList.add('loaded');
-  }
+  // Network error recovery: reload and resume on connection drop
+  heroVideo.addEventListener('error', () => {
+    const resumeTime = (heroVideo.currentTime && heroVideo.currentTime >= START_TIME) ? heroVideo.currentTime : START_TIME;
+    setTimeout(() => {
+      heroVideo.load();
+      heroVideo.currentTime = resumeTime;
+      playVideo();
+    }, 500);
+  });
+
+  playVideo();
 } else if (heroSection) {
   heroSection.classList.add('loaded');
 }

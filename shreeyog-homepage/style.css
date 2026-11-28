@@ -206,8 +206,8 @@ button {
   align-items: center;
   justify-content: space-between;
   padding: 1.6rem 3.5rem;
-  background: linear-gradient(180deg, rgba(20, 15, 11, 0.70) 0%, rgba(20, 15, 11, 0.30) 60%, rgba(20, 15, 11, 0) 100%);
-  transition: background 0.4s ease, padding 0.35s ease, backdrop-filter 0.35s ease, box-shadow 0.35s ease, transform 0.36s cubic-bezier(0.16, 1, 0.3, 1);
+  background: transparent;
+  transition: padding 0.35s ease, transform 0.36s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: transform;
   transform: translateY(0);
 }
@@ -217,12 +217,12 @@ button {
 }
 
 .nav.scrolled {
-  background: rgba(241, 234, 218, 0.96);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   padding: 0.95rem 3.5rem;
-  box-shadow: 0 4px 24px rgba(88, 71, 56, 0.10);
-  border-bottom: 1px solid rgba(88, 71, 56, 0.08);
+  box-shadow: none;
+  border-bottom: none;
 }
 
 .nav__left {
@@ -253,7 +253,12 @@ button {
 
 .nav.scrolled .nav__logo-img {
   width: 115px;
-  filter: none;
+  filter: brightness(1.22) contrast(1.12) drop-shadow(0 2px 8px rgba(0,0,0,0.45));
+}
+
+.nav.nav--over-light .nav__logo-img {
+  width: 115px;
+  filter: drop-shadow(0 1px 3px rgba(0,0,0,0.15));
 }
 
 .nav__center {
@@ -310,13 +315,13 @@ button {
   width: 100%;
 }
 
-.nav.scrolled .nav__desktop-link {
+.nav.nav--over-light .nav__desktop-link {
   color: var(--color-mahogany);
   text-shadow: none;
 }
 
-.nav.scrolled .nav__desktop-link:hover,
-.nav.scrolled .nav__desktop-link.nav__desktop-link--active {
+.nav.nav--over-light .nav__desktop-link:hover,
+.nav.nav--over-light .nav__desktop-link.nav__desktop-link--active {
   color: var(--color-tobacco);
 }
 
@@ -416,14 +421,14 @@ button {
   text-shadow: none;
 }
 
-.nav.scrolled .nav__btn-enquire {
+.nav.nav--over-light .nav__btn-enquire {
   background: var(--color-mahogany);
   color: var(--color-vanilla);
   border-color: var(--color-mahogany);
   text-shadow: none;
 }
 
-.nav.scrolled .nav__btn-enquire:hover {
+.nav.nav--over-light .nav__btn-enquire:hover {
   background: var(--color-tobacco);
   border-color: var(--color-tobacco);
   color: var(--color-mahogany);
@@ -445,6 +450,7 @@ button {
   letter-spacing: 0.22em;
   text-transform: uppercase;
   transition: all 0.25s ease;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 .nav__menu-btn:hover {
   color: var(--color-tobacco);
@@ -464,6 +470,7 @@ button {
   background: var(--color-vanilla);
   border-radius: 1px;
   transition: transform 0.3s ease, opacity 0.3s ease, background 0.3s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
 }
 
 .nav__menu-label {
@@ -472,18 +479,22 @@ button {
   letter-spacing: 0.2em;
   color: var(--color-vanilla);
   font-weight: 500;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 
-.nav.scrolled .nav__menu-btn {
+.nav.nav--over-light .nav__menu-btn {
   color: var(--color-mahogany);
+  text-shadow: none;
 }
 
-.nav.scrolled .nav__menu-icon span {
+.nav.nav--over-light .nav__menu-icon span {
   background: var(--color-mahogany);
+  box-shadow: none;
 }
 
-.nav.scrolled .nav__menu-label {
+.nav.nav--over-light .nav__menu-label {
   color: var(--color-mahogany);
+  text-shadow: none;
 }
 
 /* Legacy support for contact and search icons if referenced on other pages */
@@ -491,25 +502,28 @@ button {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(255, 255, 255, 0.9);
   font-family: var(--sans);
   font-size: 0.68rem;
   letter-spacing: 0.04em;
   transition: color 0.2s;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 .nav__contact:hover { color: white; }
-.nav__contact svg { flex-shrink: 0; }
-.nav.scrolled .nav__contact { color: var(--color-mahogany); }
+.nav__contact svg { flex-shrink: 0; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6)); }
+.nav.nav--over-light .nav__contact { color: var(--color-mahogany); text-shadow: none; }
+.nav.nav--over-light .nav__contact svg { filter: none; }
 
 .nav__search {
   color: white;
   display: flex;
   align-items: center;
-  opacity: 0.85;
+  opacity: 0.9;
   transition: opacity 0.2s;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.7));
 }
 .nav__search:hover { opacity: 1; }
-.nav.scrolled .nav__search { color: var(--color-mahogany); opacity: 1; }
+.nav.nav--over-light .nav__search { color: var(--color-mahogany); opacity: 1; filter: none; }
 
 /* ----------------------------------------------------------
    HERO SECTION

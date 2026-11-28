@@ -396,6 +396,30 @@ const ALL_PROJECTS = [
     projectDetailsUrl: 'projects/shree-samarth/shree-samarth.html'
   },
 
+  {
+    id: 'shree-vinayak',
+    name: 'Shree Vinayak',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-vinayak-logo.png',
+    image: 'images/projects/shree-vinayak.jpg',
+    shortDescription: 'Completed 2 & 3 BHK premium apartments behind Hotel Tapasvi, Indira Nagar, Nashik by Shreeyog Builders. Ground stilt parking, passenger elevator, and Sanskar Mandir.',
+    location: 'Indira Nagar, Nashik',
+    brochure: 'projects/shree-vinayak/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-vinayak/shree-vinayak.html'
+  },
+
+  {
+    id: 'shree-nisarg',
+    name: 'Shree Nisarg',
+    category: 'completed',
+    logo: 'images/projects/logos/shree-nisarg-logo.png',
+    image: 'images/projects/shree-nisarg.jpg',
+    shortDescription: 'Completed 2 & 3 BHK luxurious flats near Nirmala Convent School, Gangapur Road, Nashik by Shreeyog Builders. Ground stilt parking, passenger elevators, landscaped garden and walking path.',
+    location: 'Gangapur Road, Nashik',
+    brochure: 'projects/shree-nisarg/brochure.pdf',
+    projectDetailsUrl: 'projects/shree-nisarg/shree-nisarg.html'
+  },
+
 
 
 

@@ -40,35 +40,38 @@ function qsa(sel, ctx) { return Array.from((ctx || document).querySelectorAll(se
   const TOP_THRESHOLD = 50;
 
   function updateNav() {
-  if (!nav) return;
+    if (!nav) return;
 
-  const currentScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
+    const currentScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
+    const heroEl = qs('.hero');
+    const isPastHero = heroEl ? (currentScrollY >= (heroEl.offsetHeight - 80)) : (currentScrollY > TOP_THRESHOLD);
+    nav.classList.toggle('nav--over-light', isPastHero);
 
-  if (currentScrollY <= TOP_THRESHOLD) {
-    nav.classList.remove('nav--hidden');
-    nav.classList.toggle('scrolled', currentScrollY > 30);
-    lastScrollY = currentScrollY;
-    ticking = false;
-    return;
-  }
-
-  nav.classList.add('scrolled');
-
-  const diff = currentScrollY - lastScrollY;
-  if (Math.abs(diff) >= SCROLL_DELTA) {
-    const isMenuOpen = menuOverlay && menuOverlay.classList.contains('open');
-
-    if (!isMenuOpen) {
-    if (diff > 0 && currentScrollY > TOP_THRESHOLD) {
-      nav.classList.add('nav--hidden');
-    } else if (diff < 0) {
+    if (currentScrollY <= TOP_THRESHOLD) {
       nav.classList.remove('nav--hidden');
+      nav.classList.toggle('scrolled', currentScrollY > 30);
+      lastScrollY = currentScrollY;
+      ticking = false;
+      return;
     }
-    }
-    lastScrollY = currentScrollY;
-  }
 
-  ticking = false;
+    nav.classList.add('scrolled');
+
+    const diff = currentScrollY - lastScrollY;
+    if (Math.abs(diff) >= SCROLL_DELTA) {
+      const isMenuOpen = menuOverlay && menuOverlay.classList.contains('open');
+
+      if (!isMenuOpen) {
+        if (diff > 0 && currentScrollY > TOP_THRESHOLD) {
+          nav.classList.add('nav--hidden');
+        } else if (diff < 0) {
+          nav.classList.remove('nav--hidden');
+        }
+      }
+      lastScrollY = currentScrollY;
+    }
+
+    ticking = false;
   }
 
   function handleNavScroll() {

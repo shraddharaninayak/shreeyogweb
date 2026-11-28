@@ -550,7 +550,18 @@ button {
   z-index: 0;
 }
 
-.hero__video,
+.hero__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
 .hero__fallback-img {
   position: absolute;
   inset: 0;
@@ -559,6 +570,11 @@ button {
   object-fit: cover;
   object-position: center 30%;
   pointer-events: none;
+}
+
+.hero.loaded .hero__video,
+.hero__video.is-ready {
+  opacity: 1;
 }
 
 .hero__overlay {
@@ -1846,10 +1862,11 @@ button {
 .projects-carousel__track {
   display: flex;
   width: max-content;
-  animation: carouselMoveRight 58s linear infinite;
+  animation: carouselMoveRight 45s linear infinite;
   will-change: transform;
 }
 
+.projects-carousel__viewport:hover .projects-carousel__track,
 .projects-carousel__track:hover {
   animation-play-state: paused;
 }

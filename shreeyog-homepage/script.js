@@ -92,21 +92,74 @@ const heroVideo   = qs('#heroVideo');
 
 if (heroVideo && heroSection) {
   heroVideo.muted = true;
-  const advanceToVisual = () => {
+  heroVideo.playsInline = true;
+  const START_TIME = 18;
+  let hasSeekedToStart = false;
+
+  const seekToStart = () => {
     try {
-      if (heroVideo.currentTime < 2) heroVideo.currentTime = 3.5;
+      if (heroVideo.currentTime < START_TIME) {
+        heroVideo.currentTime = START_TIME;
+      }
     } catch (_) {}
   };
+
+  const markReady = () => {
+    if (heroVideo.currentTime >= START_TIME - 0.5) {
+      hasSeekedToStart = true;
+      heroVideo.classList.add('is-ready');
+      heroSection.classList.add('loaded');
+    }
+  };
+
+  // Immediate seek attempt if metadata is already loaded
   if (heroVideo.readyState >= 1) {
-    advanceToVisual();
+    seekToStart();
   } else {
-    heroVideo.addEventListener('loadedmetadata', advanceToVisual, { once: true });
+    heroVideo.addEventListener('loadedmetadata', seekToStart, { once: true });
   }
+
+  // Once seeking completes, reveal video
+  heroVideo.addEventListener('seeked', () => {
+    if (heroVideo.currentTime >= START_TIME - 0.5) {
+      markReady();
+    }
+  });
+
+  // Dual protection during playback:
+  // 1. Reveal video once it passes START_TIME
+  // 2. Prevent any frame under 18s from showing once initial seek passed
+  // 3. Loop back to START_TIME when reaching the end of the video
+  heroVideo.addEventListener('timeupdate', () => {
+    if (!hasSeekedToStart) {
+      if (heroVideo.currentTime >= START_TIME - 0.5) {
+        markReady();
+      } else {
+        seekToStart();
+      }
+    } else {
+      if (heroVideo.currentTime < START_TIME - 0.5) {
+        heroVideo.currentTime = START_TIME;
+      }
+    }
+
+    if (heroVideo.duration && heroVideo.currentTime >= heroVideo.duration - 0.25) {
+      heroVideo.currentTime = START_TIME;
+      heroVideo.play().catch(() => {});
+    }
+  });
+
+  // Handle ended event to loop back to 18 seconds
+  heroVideo.addEventListener('ended', () => {
+    heroVideo.currentTime = START_TIME;
+    heroVideo.play().catch(() => {});
+  });
+
   const playPromise = heroVideo.play();
   if (playPromise !== undefined) {
     playPromise
       .then(() => {
-        heroSection.classList.add('loaded');
+        seekToStart();
       })
       .catch(() => {
         heroSection.classList.add('loaded');

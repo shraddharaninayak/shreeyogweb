@@ -190,7 +190,7 @@ const ALL_PROJECTS = [
 
 
 
-    image: 'images/projects/shree-padma.jpg',
+    image: 'images/projects/shree-padma.jpg?v=2',
 
 
 
@@ -202,11 +202,11 @@ const ALL_PROJECTS = [
 
 
 
-    brochure: '',
+    brochure: 'projects/shree-padma/brochure.pdf',
 
 
 
-    projectDetailsUrl: 'projects/completed/#shree-padma'
+    projectDetailsUrl: 'projects/shree-padma/shree-padma.html'
 
 
 

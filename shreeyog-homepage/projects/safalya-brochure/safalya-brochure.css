@@ -618,7 +618,8 @@ button {
   width: 100%;
   height: 520px;
   object-fit: cover;
-  object-position: center top;
+  object-position: center center;
+  display: block;
 }
 
 .zoom-overlay-hint {
@@ -1577,6 +1578,18 @@ button {
   .amenity-render-box img {
     height: 400px;
   }
+
+  .hero-visual-card {
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .hero-visual-card img {
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-position: center center;
+  }
 }
 
 @media (max-width: 640px) {
@@ -1610,6 +1623,12 @@ button {
   .elevation-frame img,
   .amenity-render-box img {
     height: 280px;
+  }
+
+  .hero-visual-card img {
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-position: center center;
   }
 
   .brochure-footer-bottom {

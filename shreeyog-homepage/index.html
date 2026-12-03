@@ -455,26 +455,52 @@
   </section>
 
   <!-- ======================================================
-       TESTIMONIALS
+       TESTIMONIALS (TWO-COLUMN CINEMATIC VIDEO SLIDER)
   ====================================================== -->
-  <section class="testimonials">
-    <div class="testimonials__bg">
-      <img
-        src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1920&q=80"
-        alt="Premium residence bedroom"
-        class="testimonials__img"
-        loading="lazy"
-      />
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials__bg" aria-hidden="true">
+      <div
+        class="testimonials__arch-bg"
+        style="background-image: url('images/services-luxury-balcony@2x.jpg');"
+      ></div>
+      <div
+        class="testimonials__foliage-glow"
+        style="background-image: url('images/services-luxury-balcony@2x.jpg');"
+      ></div>
       <div class="testimonials__overlay"></div>
     </div>
 
-    <div class="testimonials__content">
-      <p class="section-label section-label--light">HAPPY CLIENTS</p>
-      <div class="testimonials__slider">
-        <div class="testimonials__track" id="testimonialsTrack"></div>
+    <div class="testimonials__shell">
+      <button
+        type="button"
+        class="testimonials__nav testimonials__nav--prev"
+        id="testimonialPrev"
+        aria-label="Previous client testimonial"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <div class="testimonials__container">
+        <div class="testimonials__slider" id="testimonialsSlider">
+          <div class="testimonials__track" id="testimonialsTrack"></div>
+        </div>
       </div>
-      <div class="testimonials__dots" id="testimonialDots"></div>
+
+      <button
+        type="button"
+        class="testimonials__nav testimonials__nav--next"
+        id="testimonialNext"
+        aria-label="Next client testimonial"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
     </div>
+
+    <div class="testimonials__dots" id="testimonialDots" aria-label="Choose testimonial slide"></div>
   </section>
 
   <!-- ======================================================
@@ -866,6 +892,31 @@
           <p>Your request has been successfully recorded. Our property consultant will contact you promptly.</p>
         </div>
       </form>
+    </div>
+  </div>
+
+  <!-- ======================================================
+       CLIENT TESTIMONIAL VIDEO MODAL
+  ====================================================== -->
+  <div class="testimonial-video-modal" id="testimonialVideoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="videoModalClientName">
+    <div class="testimonial-video-modal__backdrop" id="videoModalBackdrop"></div>
+    <div class="testimonial-video-modal__dialog">
+      <button type="button" class="testimonial-video-modal__close" id="videoModalClose" aria-label="Close testimonial video">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="testimonial-video-modal__player-wrap">
+        <video
+          id="testimonialModalVideo"
+          class="testimonial-video-modal__video"
+          controls
+          playsinline
+          preload="metadata"
+        ></video>
+      </div>
+      <div class="testimonial-video-modal__meta">
+        <p class="testimonial-video-modal__client" id="videoModalClientName"></p>
+        <p class="testimonial-video-modal__project" id="videoModalProjectName"></p>
+      </div>
     </div>
   </div>
 

@@ -7,18 +7,49 @@
 // ----------------------------------------------------------
 // DATA (Projects data loaded globally from projects-data.js)
 // ----------------------------------------------------------
+// Client Video Testimonials Configuration
+// Videos sourced directly from "Testimonial video/" in exact order (1 to 4).
+// Optional fields: project, quote, thumbnail, duration, bgPosition, avatarPosition
 const TESTIMONIALS = [
   {
-    quote: '"Shreeyog delivered a home that exceeded every expectation. The craftsmanship and attention to detail is simply unmatched."',
-    name:  'CLIENT PLACEHOLDER — PUNE RESIDENCE'
+    videoSrc: 'Testimonial video/Tes vdo 1.mp4',
+    thumbnail: 'images/testimonial-1-thumb.jpg',
+    name: 'Dinesh Rushi Pathak',
+    project: 'Shreeyog Builders • Nashik',
+    quote: '"It is the uniqueness of Shreeyog Developers & B.M. Kale Builders that their after-sales service and constant guidance from Kale Sir and the entire team are truly exemplary."',
+    duration: '0:57',
+    bgPosition: 'center 44%',
+    avatarPosition: 'center 26%'
   },
   {
-    quote: '"From the first consultation to the handover, the entire experience was seamless. We could not be happier with our new home."',
-    name:  'CLIENT PLACEHOLDER — NASHIK PROJECT'
+    videoSrc: 'Testimonial video/Tes vdo 2.mp4',
+    thumbnail: 'images/testimonial-2-thumb.jpg',
+    name: 'Shreeyog Homeowner',
+    project: 'Shreeyog Builders • B.M. Kale',
+    quote: '"Every practical convenience is thoughtfully planned inside the flat, with complete transparency in dealings and registration completed within 7 to 8 days."',
+    duration: '1:39',
+    bgPosition: 'center 25%',
+    avatarPosition: 'center 22%'
   },
   {
-    quote: '"The spaces feel thoughtfully considered at every turn. Shreeyog understands what a home should truly feel like to live in."',
-    name:  'CLIENT PLACEHOLDER — MUMBAI FLAT'
+    videoSrc: 'Testimonial video/TES vdo 3.mp4',
+    thumbnail: 'images/testimonial-3-thumb.jpg',
+    name: 'Shree Nandan Residents',
+    project: 'Shree Nandan • Nashik',
+    quote: '"Built with solid red-brick quality, thoughtful amenities from modular kitchen trolleys to a landscaped terrace garden, and prompt maintenance support — we are truly happy."',
+    duration: '0:57',
+    bgPosition: 'center 47%',
+    avatarPosition: 'center 36%'
+  },
+  {
+    videoSrc: 'Testimonial video/Tes vdo 4.mp4',
+    thumbnail: 'images/testimonial-4-thumb.jpg',
+    name: 'Poonam Dhadge',
+    project: 'Shree Nandan • Kathe Galli, Nashik',
+    quote: '"Move-in was effortless thanks to the complete household amenities, terrace play zone, open gym, solar systems, and seamless documentation support from the Shreeyog team."',
+    duration: '1:01',
+    bgPosition: 'center 48%',
+    avatarPosition: 'center 36%'
   }
 ];
 
@@ -796,60 +827,225 @@ window.addEventListener('resize', () => {
 buildProjectSlides();
 
 // ----------------------------------------------------------
-// TESTIMONIALS SLIDER
+// TESTIMONIALS VIDEO SLIDER & MODAL PLAYER
 // ----------------------------------------------------------
-const testimonialsTrack = qs('#testimonialsTrack');
-const testimonialDots   = qs('#testimonialDots');
+const testimonialsTrack     = qs('#testimonialsTrack');
+const testimonialDots       = qs('#testimonialDots');
+const testimonialPrevBtn    = qs('#testimonialPrev');
+const testimonialNextBtn    = qs('#testimonialNext');
+const testimonialVideoModal = qs('#testimonialVideoModal');
+const videoModalBackdrop    = qs('#videoModalBackdrop');
+const videoModalClose       = qs('#videoModalClose');
+const testimonialModalVideo = qs('#testimonialModalVideo');
+const videoModalClientName  = qs('#videoModalClientName');
+const videoModalProjectName = qs('#videoModalProjectName');
 
 let currentTestimonial = 0;
 let testimonialTimer   = null;
 
 function buildTestimonials() {
-  if (!testimonialsTrack) return;
+  if (!testimonialsTrack || !Array.isArray(TESTIMONIALS) || TESTIMONIALS.length === 0) return;
+
+  testimonialsTrack.innerHTML = '';
+  if (testimonialDots) testimonialDots.innerHTML = '';
 
   TESTIMONIALS.forEach((t, i) => {
-    // Slide
     const slide = document.createElement('div');
     slide.className = 'testimonial-slide';
+
+    const avatarPos = t.avatarPosition || 'center 24%';
+    const thumbPos  = t.bgPosition || 'center 42%';
+    const avatarContent = t.thumbnail
+      ? `<img src="${t.thumbnail}" alt="${t.name}" style="object-position: ${avatarPos};" />`
+      : `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--color-sand)" stroke-width="1.2">
+           <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+           <circle cx="12" cy="7" r="4"/>
+         </svg>`;
+
+    const cleanQuote = t.quote ? t.quote.replace(/^"+|"+$/g, '').trim() : '';
+    const quoteMarkup = cleanQuote
+      ? `<div class="testimonial-slide__quote-wrap">
+           <blockquote class="testimonial-slide__quote">
+             <span class="testimonial-quote-mark testimonial-quote-mark--open" aria-hidden="true">&ldquo;</span>${cleanQuote}<span class="testimonial-quote-mark testimonial-quote-mark--close" aria-hidden="true">&rdquo;</span>
+           </blockquote>
+         </div>`
+      : '';
+
+    const projectMarkup = t.project
+      ? `<p class="testimonial-slide__project">${t.project}</p>`
+      : '';
+
     slide.innerHTML = `
-      <p class="testimonial-slide__quote">${t.quote}</p>
-      <div class="testimonial-slide__avatar" aria-hidden="true">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--color-sand)" stroke-width="1">
-          <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
-          <circle cx="12" cy="7" r="4"/>
-        </svg>
+      <div class="testimonial-slide__grid">
+        <div class="testimonial-slide__media-wrap">
+          <button
+            type="button"
+            class="testimonial-video-card"
+            data-play-index="${i}"
+            aria-label="Play video testimonial by ${t.name}"
+          >
+            <img
+              src="${t.thumbnail}"
+              alt="${t.name} Video Testimonial Preview"
+              class="testimonial-video-card__thumb"
+              style="object-position: ${thumbPos};"
+            />
+            <span class="testimonial-video-card__scrim" aria-hidden="true"></span>
+            <span class="testimonial-play-btn" aria-hidden="true">
+              <svg class="testimonial-play-btn__icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="6 4 20 12 6 20 6 4"></polygon>
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="testimonial-slide__content">
+          <div class="testimonial-eyebrow-row">
+            <span class="testimonial-eyebrow">HAPPY CLIENTS</span>
+            <span class="testimonial-eyebrow-line" aria-hidden="true"></span>
+          </div>
+          <h2 class="testimonial-heading">Client Experiences</h2>
+          <p class="testimonial-subheading">Real Stories from Our Homeowners</p>
+          ${quoteMarkup}
+          <div class="testimonial-slide__profile">
+            <div class="testimonial-slide__avatar" aria-hidden="true">
+              ${avatarContent}
+            </div>
+            <span class="testimonial-slide__divider" aria-hidden="true"></span>
+            <div class="testimonial-slide__client-info">
+              <p class="testimonial-slide__name">${t.name}</p>
+              ${projectMarkup}
+            </div>
+          </div>
+        </div>
       </div>
-      <p class="testimonial-slide__name">${t.name}</p>
     `;
+
+    const playTrigger = slide.querySelector('.testimonial-video-card');
+    if (playTrigger) {
+      playTrigger.addEventListener('click', () => openTestimonialVideo(i));
+    }
+
     testimonialsTrack.appendChild(slide);
 
-    // Dot
     if (testimonialDots) {
       const dot = document.createElement('button');
+      dot.type = 'button';
       dot.className = 'testimonials__dot' + (i === 0 ? ' active' : '');
       dot.setAttribute('aria-label', `Go to testimonial ${i + 1}`);
-      dot.addEventListener('click', () => goToTestimonial(i));
+      dot.addEventListener('click', () => {
+        goToTestimonial(i);
+        startTestimonialAuto();
+      });
       testimonialDots.appendChild(dot);
     }
   });
 }
 
 function goToTestimonial(index) {
-  currentTestimonial = index;
+  const total = TESTIMONIALS.length;
+  if (total === 0) return;
+
+  if (testimonialModalVideo && !testimonialModalVideo.paused) {
+    testimonialModalVideo.pause();
+  }
+
+  const targetIndex = ((index % total) + total) % total;
+  currentTestimonial = targetIndex;
+
   if (testimonialsTrack) {
-    testimonialsTrack.style.transform = `translateX(${-index * 100}%)`;
+    testimonialsTrack.style.transform = `translateX(${-targetIndex * 100}%)`;
   }
   qsa('.testimonials__dot').forEach((d, i) => {
-    d.classList.toggle('active', i === index);
+    d.classList.toggle('active', i === targetIndex);
   });
 }
 
 function startTestimonialAuto() {
   clearInterval(testimonialTimer);
+  if (TESTIMONIALS.length <= 1) return;
+  if (testimonialVideoModal && testimonialVideoModal.classList.contains('open')) return;
+
   testimonialTimer = setInterval(() => {
-    goToTestimonial((currentTestimonial + 1) % TESTIMONIALS.length);
-  }, 5500);
+    goToTestimonial(currentTestimonial + 1);
+  }, 6000);
 }
+
+function openTestimonialVideo(index) {
+  const item = TESTIMONIALS[index];
+  if (!item || !testimonialVideoModal || !testimonialModalVideo) return;
+
+  clearInterval(testimonialTimer);
+  testimonialModalVideo.pause();
+
+  const encodedSrc = encodeURI(item.videoSrc);
+  if (testimonialModalVideo.getAttribute('src') !== encodedSrc) {
+    testimonialModalVideo.setAttribute('src', encodedSrc);
+    testimonialModalVideo.load();
+  }
+  if (item.thumbnail) {
+    testimonialModalVideo.setAttribute('poster', item.thumbnail);
+  } else {
+    testimonialModalVideo.removeAttribute('poster');
+  }
+
+  testimonialModalVideo.muted = false;
+  testimonialModalVideo.currentTime = 0;
+
+  if (videoModalClientName) {
+    videoModalClientName.textContent = item.name || '';
+  }
+  if (videoModalProjectName) {
+    videoModalProjectName.textContent = item.project || '';
+    videoModalProjectName.style.display = item.project ? 'block' : 'none';
+  }
+
+  testimonialVideoModal.classList.add('open');
+  testimonialVideoModal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+
+  const playPromise = testimonialModalVideo.play();
+  if (playPromise && typeof playPromise.catch === 'function') {
+    playPromise.catch(() => {
+      // Controls remain visible so user can tap play if browser blocks playback
+    });
+  }
+}
+
+function closeTestimonialVideo() {
+  if (!testimonialVideoModal || !testimonialVideoModal.classList.contains('open')) return;
+
+  if (testimonialModalVideo) {
+    testimonialModalVideo.pause();
+  }
+  testimonialVideoModal.classList.remove('open');
+  testimonialVideoModal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  startTestimonialAuto();
+}
+
+if (testimonialPrevBtn) {
+  testimonialPrevBtn.addEventListener('click', () => {
+    goToTestimonial(currentTestimonial - 1);
+    startTestimonialAuto();
+  });
+}
+
+if (testimonialNextBtn) {
+  testimonialNextBtn.addEventListener('click', () => {
+    goToTestimonial(currentTestimonial + 1);
+    startTestimonialAuto();
+  });
+}
+
+if (videoModalClose)    videoModalClose.addEventListener('click', closeTestimonialVideo);
+if (videoModalBackdrop) videoModalBackdrop.addEventListener('click', closeTestimonialVideo);
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && testimonialVideoModal && testimonialVideoModal.classList.contains('open')) {
+    closeTestimonialVideo();
+  }
+});
 
 // Pause auto-advance while user hovers
 const testimonialsSection = qs('.testimonials');

@@ -3113,21 +3113,8 @@ input::placeholder, textarea::placeholder {
   .intro__backdrop {
     display: none;
   }
-  /* Hanging realistic green leaves at top-left corner (pure leaves, zero text) */
   .intro__leaves {
-    display: block;
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: clamp(160px, 46vw, 225px);
-    max-width: 230px;
-    pointer-events: none;
-    z-index: 4;
-  }
-  .intro__leaves-img {
-    display: block;
-    width: 100%;
-    height: auto;
+    display: none;
   }
   .intro__container {
     padding: 0;

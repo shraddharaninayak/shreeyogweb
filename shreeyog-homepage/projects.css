@@ -7,7 +7,7 @@
    0. CSS VARIABLES & BASE RESET
    ---------------------------------------------------------- */
 :root {
-  --proj-bg: #FAF7F2;
+  --proj-bg: #F2EAE0;
   --proj-cream: #F5EFEB;
   --proj-card-bg: #FAF7F2;
   --proj-mahogany: #3E3127;
@@ -472,7 +472,7 @@ body.projects-page {
   position: relative;
   width: 100%;
   min-height: 850px;
-  background: var(--proj-bg, #FAF7F2);
+  background: var(--proj-bg, #F2EAE0);
   padding: 0.5rem 0 3.5rem;
   overflow: hidden;
   box-sizing: border-box;
@@ -1827,5 +1827,253 @@ body.projects-page {
   .project-card[data-project-id="shree-padma"] .project-card__logo-img {
     max-height: 52px !important;
     max-width: 150px !important;
+  }
+}
+
+/* ==========================================================
+   FINAL CTA SECTION (REUSED EXACTLY FROM ABOUT PAGE)
+   ========================================================== */
+.projects-page .about-final-cta {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(180deg, #71523B 0%, #593D2A 100%);
+  padding: 8.5rem 0 9rem;
+  overflow: hidden;
+  color: #FAF7F2;
+  box-sizing: border-box;
+}
+
+.projects-page .about-final-cta__top-wave {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 52px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.projects-page .about-final-cta__top-wave svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.projects-page .about-final-cta__mountain-layer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 55%;
+  background-image: url('images/about-cta-mountains-clean.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right center;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.4) 18%, black 48%);
+  mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.4) 18%, black 48%);
+  opacity: 0.85;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.projects-page .about-final-cta__container {
+  width: min(93vw, 1720px);
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+}
+
+.projects-page .about-final-cta__content {
+  max-width: 780px;
+}
+
+.projects-page .about-final-cta__heading {
+  font-family: var(--serif, 'Cormorant Garamond', Georgia, serif);
+  font-size: clamp(2.6rem, 4.6vw, 4.2rem);
+  font-weight: 300;
+  line-height: 1.14;
+  color: #FAF7F2;
+  margin: 0 0 1.3rem;
+}
+
+.projects-page .about-final-cta__subtext {
+  font-family: var(--sans, 'Jost', -apple-system, BlinkMacSystemFont, sans-serif);
+  font-size: clamp(0.95rem, 1.2vw, 1.15rem);
+  line-height: 1.75;
+  color: rgba(250, 247, 242, 0.84);
+  margin: 0;
+}
+
+.projects-page .about-final-cta__action {
+  flex-shrink: 0;
+}
+
+.projects-page .about-final-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.95rem;
+  background: #FAF7F2;
+  color: #3E3127;
+  text-decoration: none;
+  padding: 1.15rem 3rem;
+  border-radius: 4px;
+  font-family: var(--sans, 'Jost', -apple-system, BlinkMacSystemFont, sans-serif);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.16);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.35s ease, box-shadow 0.35s ease, color 0.35s ease;
+}
+
+.projects-page .about-final-cta__btn svg {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.projects-page .about-final-cta__btn:hover {
+  transform: translateY(-3px);
+  background: #FFFFFF;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+}
+
+.projects-page .about-final-cta__btn:hover svg {
+  transform: translate(2px, -2px);
+}
+
+@media (max-width: 1280px) {
+  .projects-page .about-final-cta__container {
+    width: 94vw;
+  }
+}
+
+@media (max-width: 992px) {
+  .projects-page .about-final-cta {
+    padding: 6.5rem 0 7rem;
+  }
+
+  .projects-page .about-final-cta__container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2.5rem;
+  }
+
+  .projects-page .about-final-cta__mountain-layer {
+    width: 100%;
+    opacity: 0.5;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-page .about-final-cta {
+    padding: 4.5rem 1.25rem 5rem !important;
+    background: linear-gradient(180deg, #71523B 0%, #593D2A 100%) !important;
+    position: relative !important;
+    overflow: hidden !important;
+    text-align: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .projects-page .about-final-cta__top-wave {
+    display: block !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    height: 34px !important;
+    pointer-events: none !important;
+    z-index: 3 !important;
+  }
+
+  .projects-page .about-final-cta__top-wave svg {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .projects-page .about-final-cta__mountain-layer {
+    display: block !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    background-image: url('images/about-cta-mountains-clean.png') !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center bottom !important;
+    opacity: 0.7 !important;
+    pointer-events: none !important;
+    z-index: 1 !important;
+  }
+
+  .projects-page .about-final-cta__container {
+    width: 100% !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 1.4rem !important;
+    position: relative !important;
+    z-index: 2 !important;
+    text-align: center !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .projects-page .about-final-cta__content {
+    max-width: 100% !important;
+    text-align: center !important;
+  }
+
+  .projects-page .about-final-cta__heading {
+    font-size: clamp(1.85rem, 6.2vw, 2.3rem) !important;
+    line-height: 1.2 !important;
+    color: #FAF7F2 !important;
+    margin: 0 0 0.75rem !important;
+    text-align: center !important;
+    font-weight: 300 !important;
+  }
+
+  .projects-page .about-final-cta__subtext {
+    font-size: 0.92rem !important;
+    line-height: 1.65 !important;
+    color: rgba(250, 247, 242, 0.9) !important;
+    max-width: 340px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+  }
+
+  .projects-page .about-final-cta__action {
+    width: auto !important;
+    margin-top: 0.5rem !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  .projects-page .about-final-cta__btn {
+    background: #FAF7F2 !important;
+    color: #3E3127 !important;
+    padding: 0.75rem 2.2rem !important;
+    border-radius: 2px !important;
+    font-size: 0.72rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.18em !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.6rem !important;
+    text-decoration: none !important;
+    width: auto !important;
+    transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease !important;
   }
 }

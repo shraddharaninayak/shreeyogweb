@@ -448,7 +448,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 28%;
 }
 .hero-gradient-overlay {
   position: absolute;
@@ -617,14 +617,22 @@ button {
 
 .elevation-img-wrap {
   position: relative;
+  width: 100%;
   border-radius: 10px;
   overflow: hidden;
   cursor: pointer;
   background-color: var(--nd-beige-surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 .elevation-full-img {
   width: 100%;
   height: auto;
+  max-height: 620px;
+  object-fit: contain;
+  object-position: center center;
   display: block;
   transition: transform 0.4s ease;
 }
@@ -1360,6 +1368,9 @@ button {
     min-height: auto;
     padding: 35px 25px;
   }
+  .hero-bg-img {
+    object-position: center 18%;
+  }
   .hero-content {
     padding: 0;
   }
@@ -1408,6 +1419,38 @@ button {
   .terrace-grid,
   .connectivity-card {
     padding: 24px 18px;
+  }
+  .elevation-showcase-card {
+    padding: 22px 14px;
+  }
+  .elevation-header {
+    margin-bottom: 18px;
+  }
+  .elevation-header h3 {
+    font-size: 1.55rem;
+    line-height: 1.25;
+  }
+  .elevation-img-wrap {
+    border-radius: 8px;
+    background-color: var(--nd-beige-surface);
+  }
+  .elevation-full-img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    object-position: center center;
+  }
+  .elevation-img-wrap .zoom-hint {
+    position: static;
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    border-radius: 0 0 8px 8px;
+    padding: 10px 14px;
+    font-size: 0.74rem;
+    box-shadow: none;
+    backdrop-filter: none;
   }
   .specs-category-grid,
   .legacy-grid {

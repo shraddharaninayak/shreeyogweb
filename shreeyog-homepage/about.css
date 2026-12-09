@@ -1174,12 +1174,13 @@ body.js-reveal .reveal.active {
     filter: none !important;
   }
 
-  /* Right: Empty symmetrical spacer */
+  /* Right: Minimal Contact Us button */
   .about-page .nav__right {
     flex: 1 1 0 !important;
     order: 0 !important;
     display: flex !important;
     align-items: center !important;
+    justify-content: flex-end !important;
     gap: 0.75rem !important;
     margin: 0 !important;
   }

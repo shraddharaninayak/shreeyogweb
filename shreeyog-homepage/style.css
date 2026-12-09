@@ -442,6 +442,60 @@ button {
   color: var(--color-mahogany);
 }
 
+/* Minimal Right-Side Navbar Contact Us CTA */
+.nav__contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-family: var(--sans, 'Jost', sans-serif);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 0.56rem 1.05rem;
+  border-radius: 2px;
+  border: 1px solid rgba(223, 192, 138, 0.55);
+  background: transparent;
+  color: var(--color-vanilla, #FAF7F2);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition: color 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+
+.nav__contact-btn svg {
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.nav__contact-btn:hover,
+.nav__contact-btn:focus-visible {
+  border-color: #DFC08A;
+  background: rgba(181, 158, 125, 0.18);
+  color: #FFFFFF;
+}
+
+.nav__contact-btn:hover svg {
+  transform: translate(1.5px, -1.5px);
+}
+
+.nav.nav--over-light .nav__contact-btn,
+.gallery-page .nav .nav__contact-btn {
+  color: var(--color-mahogany, #3E3127);
+  border-color: rgba(88, 71, 56, 0.36);
+  text-shadow: none;
+}
+
+.nav.nav--over-light .nav__contact-btn:hover,
+.nav.nav--over-light .nav__contact-btn:focus-visible,
+.gallery-page .nav .nav__contact-btn:hover,
+.gallery-page .nav .nav__contact-btn:focus-visible {
+  color: var(--color-mahogany, #3E3127);
+  border-color: var(--color-tobacco, #B59E7D);
+  background: rgba(181, 158, 125, 0.14);
+}
+
 /* Mobile Menu Button */
 .nav__menu-btn {
   display: inline-flex;
@@ -3308,6 +3362,16 @@ input::placeholder, textarea::placeholder {
   .nav.scrolled .nav__logo-img,
   .about-page .nav.scrolled .nav__logo-img,
   .gallery-page .nav.scrolled .nav__logo-img { width: 96px; }
+  .nav__contact-btn {
+    font-size: 0.54rem;
+    letter-spacing: 0.1em;
+    padding: 0.38rem 0.62rem;
+    gap: 0.28rem;
+  }
+  .nav__contact-btn svg {
+    width: 10px;
+    height: 10px;
+  }
   .nav__contact { font-size: 0.6rem; gap: 0.35rem; }
 
   .hero {

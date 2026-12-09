@@ -1178,6 +1178,7 @@ if ('IntersectionObserver' in window) {
 // ----------------------------------------------------------
 qsa('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
+    if (this.hasAttribute('data-open-enquiry')) return;
     const id = this.getAttribute('href');
     if (id === '#') return;
     const target = qs(id);
@@ -1188,10 +1189,11 @@ qsa('a[href^="#"]').forEach(anchor => {
   });
 });
 
-// Navbar Search / Enquiry Action
-const navSearchBtn = qs('#navSearchBtn');
-if (navSearchBtn) {
-  navSearchBtn.addEventListener('click', () => {
+// Contact Links & CTA Triggers -> Consultation Popup
+qsa('[data-open-enquiry], .footer__nav a[href$="#contact"], .menu-overlay__link[href$="#contact"], .cta__btn').forEach(trigger => {
+  trigger.addEventListener('click', function (e) {
+    e.preventDefault();
+    if (typeof closeMenu === 'function') closeMenu();
     openEnquiryModal('enquiry');
   });
-}
+});

@@ -25,6 +25,9 @@
     if (!nav) return;
 
     const currentScrollY = Math.max(0, window.pageYOffset || document.documentElement.scrollTop);
+    const heroEl = qs('.projects-hero');
+    const isPastHero = heroEl ? (currentScrollY >= (heroEl.offsetHeight - 80)) : (currentScrollY > TOP_THRESHOLD);
+    nav.classList.toggle('nav--over-light', isPastHero);
 
     if (currentScrollY <= TOP_THRESHOLD) {
       nav.classList.remove('nav--hidden');
@@ -319,11 +322,14 @@
     switchCategory('highlighted');
   }
 
-  if (navSearchBtn) {
-    navSearchBtn.addEventListener('click', () => {
+  // Contact Links & Triggers -> Consultation Popup
+  qsa('[data-open-enquiry], .footer__nav a[href$="#contact"], .menu-overlay__link[href$="#contact"]').forEach(trigger => {
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      closeMenu();
       openEnquiryModal('enquiry');
     });
-  }
+  });
 
   // Card Enquire Buttons in Grid
   qsa('.project-card__btn-enquire, .project-card__enquire-btn').forEach(btn => {

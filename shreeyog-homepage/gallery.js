@@ -94,6 +94,15 @@
   if (menuCloseBtn) menuCloseBtn.addEventListener('click', closeMenu);
   menuLinks.forEach(link => link.addEventListener('click', closeMenu));
 
+  // Contact Links & Triggers -> Consultation Popup
+  qsa('[data-open-enquiry], .footer__nav a[href$="#contact"], .menu-overlay__link[href$="#contact"]').forEach(trigger => {
+    trigger.addEventListener('click', function (e) {
+      e.preventDefault();
+      closeMenu();
+      openEnquiryModal('enquiry');
+    });
+  });
+
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
       closeMenu();
@@ -187,7 +196,7 @@
       if (visitInput) visitInput.required = isVisit;
     }
     if (modalHeading) {
-      modalHeading.textContent = isVisit ? 'Book a Private Site Visit' : 'Schedule Your Enquiry';
+      modalHeading.textContent = isVisit ? 'Book a Private Site Visit' : 'Schedule Your Consultation';
     }
     if (enquiryTypeInput) {
       enquiryTypeInput.value = isVisit ? 'Site Visit' : 'General Enquiry';

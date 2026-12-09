@@ -38,15 +38,7 @@
       </a>
     </div>
 
-    <div class="nav__right">
-      <a href="tel:+919823534751" class="nav__contact" aria-label="Call +91 98235 34751">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-        <span>+91 98235 34751</span>
-      </a>
-      <button type="button" class="nav__search" id="navSearchBtn" aria-label="Enquire & Search">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-      </button>
-    </div>
+    <div class="nav__right" aria-hidden="true"></div>
   </nav>
 
   <!-- ======================================================
@@ -168,119 +160,95 @@
        per approved reference design.
   ====================================================== -->
   <footer class="footer" id="contact">
-    <div class="container footer__container">
-      <div class="footer__grid">
+    <div class="footer__inner">
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
 
-        <!-- Column 1: Brand -->
-        <div class="footer__col footer__col--brand">
-          <a href="index.html#home" class="footer__logo-wrap" aria-label="Shreeyog Builders — Home">
-            <img
-              src="images/shreeyog-logo.png"
-              alt="Shreeyog Builders"
-              class="footer__logo"
-              width="165"
-              loading="lazy"
-            />
-          </a>
-          <p class="footer__tagline">Thoughtfully Designed. Beautifully Built.</p>
-          <div class="footer__social" aria-label="Social media profiles">
-            <a
-              href="https://www.facebook.com/profile.php?id=100064135355593"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="footer__social-link"
-              aria-label="Visit Shreeyog Builders on Facebook"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
-              </svg>
-            </a>
-            <a
-              href="https://www.instagram.com/shreeyogbuilderslanddevelopers"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="footer__social-link"
-              aria-label="Visit Shreeyog Builders on Instagram"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-              </svg>
-            </a>
-            <a
-              href="https://www.youtube.com/@Shreeyogbuilders"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="footer__social-link"
-              aria-label="Visit Shreeyog Builders on YouTube"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
-                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
-              </svg>
-            </a>
-          </div>
-        </div>
-
-        <!-- Column 2: Quick Navigation -->
-        <div class="footer__col footer__col--nav">
-          <h4 class="footer__heading">Quick Navigation</h4>
-          <span class="footer__heading-line" aria-hidden="true"></span>
-          <ul class="footer__links">
-            <li><a href="index.html#home">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-          </ul>
-        </div>
-
-        <!-- Column 3: Contact & Office -->
-        <div class="footer__col footer__col--contact">
-          <h4 class="footer__heading">Contact &amp; Office</h4>
-          <span class="footer__heading-line" aria-hidden="true"></span>
-          <ul class="footer__contact-list">
-            <li>
-              <div class="footer__contact-icon" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                  <circle cx="12" cy="10" r="3"/>
-                </svg>
-              </div>
-              <span class="footer__contact-text">Nashik, Maharashtra, India</span>
-            </li>
-            <li>
-              <div class="footer__contact-icon" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
-                </svg>
-              </div>
-              <a href="tel:+919823534751" class="footer__contact-link">+91 98235 34751</a>
-            </li>
-            <li>
-              <div class="footer__contact-icon" aria-hidden="true">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                  <polyline points="22,6 12,13 2,6"/>
-                </svg>
-              </div>
-              <a href="mailto:hello@shreeyogbuilders.com" class="footer__contact-link">hello@shreeyogbuilders.com</a>
-            </li>
-          </ul>
-        </div>
-
-      </div>
-
-      <!-- Bottom Section -->
-      <div class="footer__bottom">
-        <p class="footer__copy">&copy; 2026 Shreeyog Builders Pvt. Ltd. All rights reserved.</p>
-        <a href="#top" class="footer__back-to-top" aria-label="Back to top of page">
-          <span>BACK TO TOP</span>
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="18 15 12 9 6 15"/>
-          </svg>
+      <div class="footer__brand">
+        <a href="index.html#home" class="footer__logo-link" aria-label="Shreeyog Builders — Home">
+          <img
+            src="images/shreeyog-logo.png"
+            alt="Shreeyog Builders"
+            class="footer__logo"
+            width="165"
+            loading="lazy"
+          />
         </a>
+        <p class="footer__tagline">Thoughtfully Designed. Beautifully Built.</p>
+        <div class="footer__social" aria-label="Social media profiles">
+          <a
+            href="https://www.facebook.com/profile.php?id=100064135355593"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer__social-link"
+            aria-label="Visit Shreeyog Builders on Facebook"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a
+            href="https://www.instagram.com/shreeyogbuilderslanddevelopers"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer__social-link"
+            aria-label="Visit Shreeyog Builders on Instagram"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a
+            href="https://www.youtube.com/@Shreeyogbuilders"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer__social-link"
+            aria-label="Visit Shreeyog Builders on YouTube"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+            </svg>
+          </a>
+        </div>
       </div>
+
+      <div class="footer__contact" aria-label="Contact details">
+        <a href="tel:+919823534751" class="footer__contact-item">
+          <span class="footer__contact-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </span>
+          <span>+91 98235 34751</span>
+        </a>
+        <a href="mailto:hello@shreeyogbuilders.com" class="footer__contact-item">
+          <span class="footer__contact-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </span>
+          <span>hello@shreeyogbuilders.com</span>
+        </a>
+        <div class="footer__contact-item">
+          <span class="footer__contact-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </span>
+          <span>Nashik, Maharashtra</span>
+        </div>
+      </div>
+
+      <p class="footer__copy">&copy; 2026 Shreeyog Builders Pvt. Ltd. All rights reserved.</p>
     </div>
   </footer>
 
@@ -336,7 +304,7 @@
 
       <div class="enquiry-modal__header">
         <span class="enquiry-modal__brand-badge">SHREEYOG BUILDERS</span>
-        <h3 class="enquiry-modal__title" id="modalHeading">Schedule Your Enquiry</h3>
+        <h3 class="enquiry-modal__title" id="modalHeading">Schedule Your Consultation</h3>
         <p class="enquiry-modal__subtitle">Connect directly with our dedicated property advisory team in Nashik.</p>
         
         <div class="enquiry-modal__tabs" role="tablist">
@@ -404,6 +372,14 @@
             <span>Submit Request</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
           </button>
+        </div>
+
+        <div class="enquiry-modal__direct">
+          <span class="enquiry-modal__direct-label">Direct Advisory:</span>
+          <a href="tel:+919422514151" class="enquiry-modal__phone-link" aria-label="Call +91 9422514151">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.43 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l.82-.82a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>+91 9422514151</span>
+          </a>
         </div>
 
         <div class="enquiry-modal__success" id="enquirySuccess" style="display: none;">

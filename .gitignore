@@ -1,3 +1,12 @@
 
 # Raw high-res source brochure PDF (>200MB); kept locally only
-shreeyog-homepage/projects/Shree Padma Brochure/
+public/projects/Shree Padma Brochure/
+
+node_modules/
+.env
+
+# Vite build output
+dist/
+
+# Source media archive (kept locally, not part of the site build)
+_archive/

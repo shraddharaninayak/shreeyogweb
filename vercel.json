@@ -1,82 +1,152 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/gallery.html",
+      "destination": "/gallery",
+      "permanent": true
+    },
+    {
+      "source": "/projects.html",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-kala/shree-kala.html",
+      "destination": "/projects/shree-kala",
+      "permanent": true
+    },
+    {
+      "source": "/projects/anant-brochure/shree-anant.html",
+      "destination": "/projects/shree-anant",
+      "permanent": true
+    },
+    {
+      "source": "/projects/bramhand-brochure/shree-bramhand.html",
+      "destination": "/projects/shree-bramhand",
+      "permanent": true
+    },
+    {
+      "source": "/projects/malhar-brochure/shree-malhar.html",
+      "destination": "/projects/shree-malhar",
+      "permanent": true
+    },
+    {
+      "source": "/projects/nandan-brochure/shree-nandan.html",
+      "destination": "/projects/shree-nandan",
+      "permanent": true
+    },
+    {
+      "source": "/projects/neelkanth-brochure/shree-neelkanth.html",
+      "destination": "/projects/shree-neelkanth",
+      "permanent": true
+    },
+    {
+      "source": "/projects/niwas-brochure/shree-niwas.html",
+      "destination": "/projects/shree-niwas",
+      "permanent": true
+    },
+    {
+      "source": "/projects/pandurang-brochure/shree-pandurang.html",
+      "destination": "/projects/shree-pandurang",
+      "permanent": true
+    },
+    {
+      "source": "/projects/safalya-brochure/shree-safalya.html",
+      "destination": "/projects/shree-safalya",
+      "permanent": true
+    },
+    {
+      "source": "/projects/samruddhi-park/samruddhi-park.html",
+      "destination": "/projects/samruddhi-park",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-chintamani/shree-chintamani.html",
+      "destination": "/projects/shree-chintamani",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-nakshatra/shree-nakshatra.html",
+      "destination": "/projects/shree-nakshatra",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-nath-enclave/shree-nath-enclave.html",
+      "destination": "/projects/shree-nath-enclave",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-navashakti/shree-navashakti.html",
+      "destination": "/projects/shree-navashakti",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-niketan/shree-niketan.html",
+      "destination": "/projects/shree-niketan",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-nisarg/shree-nisarg.html",
+      "destination": "/projects/shree-nisarg",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-padma/shree-padma.html",
+      "destination": "/projects/shree-padma",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-samarth/shree-samarth.html",
+      "destination": "/projects/shree-samarth",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-shakuntal/shree-shakuntal.html",
+      "destination": "/projects/shree-shakuntal",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-vinayak/shree-vinayak.html",
+      "destination": "/projects/shree-vinayak",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-vithal-park/shree-vithal-park.html",
+      "destination": "/projects/shree-vithal-park",
+      "permanent": true
+    },
+    {
+      "source": "/projects/shree-vrundavan/shree-vrundavan.html",
+      "destination": "/projects/shree-vrundavan",
+      "permanent": true
+    },
+    {
+      "source": "/projects/venkatesh-brochure/shree-venkatesh.html",
+      "destination": "/projects/shree-venkatesh",
+      "permanent": true
+    },
+    {
+      "source": "/projects/vishwa-brochure/shree-vishwa.html",
+      "destination": "/projects/shree-vishwa",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
-      "source": "/",
-      "destination": "/shreeyog-homepage/index.html"
-    },
-    {
-      "source": "/about",
-      "destination": "/shreeyog-homepage/about.html"
-    },
-    {
-      "source": "/about/",
-      "destination": "/shreeyog-homepage/about.html"
-    },
-    {
-      "source": "/projects",
-      "destination": "/shreeyog-homepage/projects.html"
-    },
-    {
-      "source": "/projects/",
-      "destination": "/shreeyog-homepage/projects.html"
-    },
-    {
-      "source": "/projects/completed",
-      "destination": "/shreeyog-homepage/projects.html?tab=completed"
-    },
-    {
-      "source": "/projects/completed/",
-      "destination": "/shreeyog-homepage/projects.html?tab=completed"
-    },
-    {
-      "source": "/projects/ongoing",
-      "destination": "/shreeyog-homepage/projects.html?tab=ongoing"
-    },
-    {
-      "source": "/projects/ongoing/",
-      "destination": "/shreeyog-homepage/projects.html?tab=ongoing"
-    },
-    {
-      "source": "/gallery",
-      "destination": "/shreeyog-homepage/gallery.html"
-    },
-    {
-      "source": "/gallery/",
-      "destination": "/shreeyog-homepage/gallery.html"
-    },
-    {
-      "source": "/projects/neelkanth-brochure/(.*)",
-      "destination": "/shreeyog-homepage/projects/projects/neelkanth-brochure/$1"
-    },
-    {
-      "source": "/projects/samruddhi-park/(.*)",
-      "destination": "/shreeyog-homepage/projects/projects/samruddhi-park/$1"
-    },
-    {
-      "source": "/projects/vishwa-brochure/(.*)",
-      "destination": "/shreeyog-homepage/projects/projects/vishwa-brochure/$1"
-    },
-    {
-      "source": "/images/(.*)",
-      "destination": "/shreeyog-homepage/images/$1"
-    },
-    {
-      "source": "/about/(.*)",
-      "destination": "/shreeyog-homepage/$1"
-    },
-    {
-      "source": "/projects/(.*)",
-      "destination": "/shreeyog-homepage/$1"
-    },
-    {
-      "source": "/gallery/(.*)",
-      "destination": "/shreeyog-homepage/$1"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/shreeyog-homepage/$1"
+      "source": "/((?!.*\\.).*)",
+      "destination": "/index.html"
     }
   ]
 }

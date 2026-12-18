@@ -1,12 +1,5 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
   "redirects": [
-    {
-      "source": "/index.html",
-      "destination": "/",
-      "permanent": true
-    },
     {
       "source": "/about.html",
       "destination": "/about",
@@ -146,7 +139,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "/"
+      "destination": "/index.html"
     }
   ]
 }

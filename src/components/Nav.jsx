@@ -17,7 +17,7 @@ export default function Nav({ className, onMenu, onContact }) {
       </div>
       <div className="nav__center">
         <Link to="/#home" className="nav__logo" aria-label="Shreeyog Builders — Home">
-          <img src="/images/shreeyog-logo.webp" alt="Shreeyog Builders" className="nav__logo-img" width="145" />
+          <img src={className?.includes('nav--over-light') ? '/images/shreeyog-logo.webp' : '/images/shreeyog-logo-light.webp'} alt="Shreeyog Builders" className="nav__logo-img" width="145" />
         </Link>
       </div>
       <ul className="nav__desktop-menu" aria-label="Website navigation">

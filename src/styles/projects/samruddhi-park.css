@@ -2,8 +2,8 @@
    SHREEYOG BUILDERS — SHREE SAMRUDDHI PARK INTERACTIVE DIGITAL BROCHURE
    Architectural Presentation & Left-Side Navigation System
    Color Palette: Source of Truth from Original PDF Brochure & Official Logo
-   Palette: Forest & Emerald Green (#1D6E42), Logo Crimson (#A31D24),
-            Autumn Amber (#C85A17), Warm Ivory (#FAF7F2) & Deep Slate (#172D23)
+   Palette: Forest & Emerald Green (#A3141A), Logo Crimson (#A3141A),
+            Autumn Amber (#A3141A), Warm Ivory (#FFFDF8) & Deep Slate (#7E0F14)
    ========================================================== */
 
 /* ----------------------------------------------------------
@@ -11,43 +11,41 @@
    ---------------------------------------------------------- */
 :root {
   /* Signature Samruddhi Forest/Emerald Green & Nature Palette */
-  --nk-teal-darkest:      #11211A;
-  --nk-teal-sidebar:      #172D23;
-  --nk-teal-deep:         #1E3B2F;
-  --nk-teal-primary:      #1D6E42;
-  --nk-teal-medium:       #2A8253;
-  --nk-teal-soft:         #5E8F74;
-  --nk-teal-mist:         #F2F7F4;
-  --nk-teal-surface:      #E6EFEA;
-  --nk-teal-border:       rgba(29, 110, 66, 0.22);
-  --nk-teal-border-light: rgba(29, 110, 66, 0.12);
+  --nk-teal-darkest:      #5E0A0E;
+  --nk-teal-sidebar:      #7E0F14;
+  --nk-teal-deep:         #8E1319;
+  --nk-teal-primary:      #A3141A;
+  --nk-teal-medium:       #A3141A;
+  --nk-teal-soft:         #8F4A3F;
+  --nk-teal-mist:         #FFFDF8;
+  --nk-teal-surface:      #F6EFE3;
+  --nk-teal-border:       rgba(28, 25, 23, 0.18);
+  --nk-teal-border-light: rgba(28, 25, 23, 0.10);
 
   /* Authentic Logo Crimson Accent */
-  --nk-crimson:           #A31D24;
-  --nk-crimson-hover:     #BD252D;
-  --nk-crimson-dark:      #7E151A;
-  --nk-crimson-glow:      rgba(163, 29, 36, 0.25);
-  --nk-crimson-light:     rgba(163, 29, 36, 0.08);
+  --nk-crimson:           #A3141A;
+  --nk-crimson-hover:     #7E0F14;
+  --nk-crimson-dark:      #7E0F14;
+  --nk-crimson-glow:      rgba(163, 20, 26, 0.22);
+  --nk-crimson-light:     rgba(163, 20, 26, 0.07);
 
   /* Autumn Amber / Terracotta Accent (From Cover Tree) */
-  --sp-amber:             #C85A17;
-  --sp-amber-hover:       #DE681E;
-  --sp-amber-light:       rgba(200, 90, 23, 0.10);
+  --sp-amber:             #F5B400;
+  --sp-amber-hover:       #7E0F14;
+  --sp-amber-light:       rgba(163, 20, 26, 0.07);
 
   /* High-Contrast Neutrals */
-  --nk-charcoal:          #16211C;
-  --nk-slate:             #2D3D35;
-  --nk-muted:             #63756C;
-  --nk-cream:             #FAF7F2;
+  --nk-charcoal:          #1C1917;
+  --nk-slate:             #3A332E;
+  --nk-muted:             #5F564F;
+  --nk-cream:             #FFFDF8;
   --nk-white:             #FFFFFF;
-  --nk-text-dark:         #16211C;
-  --nk-text-muted:        #4A5D53;
-  --nk-text-light:        #FAF7F2;
-  --nk-text-light-muted:  rgba(250, 247, 242, 0.78);
+  --nk-text-dark:         #1C1917;
+  --nk-text-muted:        #5F564F;
+  --nk-text-light:        #FFFDF8;
+  --nk-text-light-muted:  rgba(255, 253, 248, 0.82);
 
   /* Typography */
-  --serif:                'Cormorant Garamond', Georgia, serif;
-  --sans:                 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
   --sidebar-w:            290px;
 }
 
@@ -81,7 +79,7 @@ html, body {
   width: var(--sidebar-w);
   background: var(--nk-teal-sidebar);
   color: var(--nk-text-light);
-  border-right: 1px solid rgba(123, 168, 166, 0.2);
+  border-right: 1px solid rgba(163, 20, 26, 0.2);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -89,7 +87,7 @@ html, body {
   box-shadow: 4px 0 24px rgba(0, 0, 0, 0.2);
   overflow-y: auto;
   scrollbar-width: thin;
-  scrollbar-color: rgba(123, 168, 166, 0.3) transparent;
+  scrollbar-color: rgba(163, 20, 26, 0.3) transparent;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -97,7 +95,7 @@ html, body {
   width: 4px;
 }
 .brochure-sidebar::-webkit-scrollbar-thumb {
-  background: rgba(123, 168, 166, 0.3);
+  background: rgba(163, 20, 26, 0.3);
   border-radius: 4px;
 }
 
@@ -105,8 +103,8 @@ html, body {
 .sidebar-branding {
   padding: 2.2rem 1.6rem 1.6rem;
   text-align: center;
-  border-bottom: 1px solid rgba(244, 248, 248, 0.12);
-  background: linear-gradient(180deg, rgba(16, 27, 27, 0.35) 0%, transparent 100%);
+  border-bottom: 1px solid rgba(255, 253, 248, 0.12);
+  background: linear-gradient(180deg, rgba(20, 12, 10, 0.35) 0%, transparent 100%);
 }
 
 .sidebar-logo-card {
@@ -179,7 +177,7 @@ html, body {
   font-size: 1.25rem;
   font-weight: 400;
   letter-spacing: 0.02em;
-  color: rgba(244, 248, 248, 0.82);
+  color: rgba(255, 253, 248, 0.82);
   text-decoration: none;
   border-left: 3px solid transparent;
   transition: all 0.25s ease;
@@ -209,11 +207,11 @@ html, body {
 /* Active Link State (Echoing Avenue Reference) */
 .sidebar-nav__link.active {
   color: var(--nk-white);
-  background: rgba(163, 29, 36, 0.2);
-  border-left-color: var(--nk-crimson);
+  background: rgba(163, 20, 26, 0.2);
+  border-left-color: #F5B400;
   font-weight: 500;
   padding-left: 2rem;
-  box-shadow: inset 0 0 15px rgba(163, 29, 36, 0.15);
+  box-shadow: inset 0 0 15px rgba(163, 20, 26, 0.15);
 }
 
 .sidebar-nav__link.active .sidebar-nav__num {
@@ -224,8 +222,8 @@ html, body {
 /* Bottom Actions & Credentials Footer (Avenue Return Button) */
 .sidebar-footer {
   padding: 1.5rem 1.4rem 1.8rem;
-  border-top: 1px solid rgba(244, 248, 248, 0.12);
-  background: rgba(16, 27, 27, 0.35);
+  border-top: 1px solid rgba(255, 253, 248, 0.12);
+  background: rgba(20, 12, 10, 0.35);
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
@@ -239,7 +237,7 @@ html, body {
   width: 100%;
   padding: 0.85rem 1rem;
   background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(244, 248, 248, 0.32);
+  border: 1px solid rgba(255, 253, 248, 0.32);
   color: var(--nk-text-light);
   font-family: var(--sans);
   font-size: 0.72rem;
@@ -254,7 +252,7 @@ html, body {
 
 .sidebar-btn-return:hover {
   background: var(--nk-white);
-  color: var(--nk-teal-darkest);
+  color: #F5B400;
   border-color: var(--nk-white);
   transform: translateY(-2px);
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
@@ -317,7 +315,7 @@ html, body {
 
 .sidebar-btn-visit:hover {
   background: var(--nk-teal-primary);
-  border-color: var(--nk-teal-primary);
+  border-color: #F5B400;
   color: var(--nk-white);
 }
 
@@ -332,7 +330,7 @@ html, body {
   text-transform: uppercase;
   color: var(--nk-teal-soft);
   padding-top: 0.6rem;
-  border-top: 1px solid rgba(244, 248, 248, 0.08);
+  border-top: 1px solid rgba(255, 253, 248, 0.08);
 }
 
 .sidebar-badge-item strong {
@@ -381,7 +379,7 @@ html, body {
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: 0 4px 16px rgba(23, 38, 37, 0.04);
+  box-shadow: 0 4px 16px rgba(20, 12, 10, 0.04);
 }
 
 .desktop-header-left {
@@ -471,7 +469,7 @@ html, body {
   padding: 0.75rem 1.25rem;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid rgba(123, 168, 166, 0.2);
+  border-bottom: 1px solid rgba(163, 20, 26, 0.2);
 }
 
 .mobile-header-toggle {
@@ -521,7 +519,7 @@ html, body {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(15, 25, 25, 0.7);
+  background: rgba(20, 12, 10, 0.7);
   backdrop-filter: blur(4px);
   z-index: 190;
   opacity: 0;
@@ -568,9 +566,9 @@ html, body {
   inset: 0;
   background: linear-gradient(
     135deg,
-    rgba(23, 38, 37, 0.94) 0%,
-    rgba(30, 51, 50, 0.82) 45%,
-    rgba(23, 38, 37, 0.92) 100%
+    rgba(20, 12, 10, 0.94) 0%,
+    rgba(20, 12, 10, 0.82) 45%,
+    rgba(20, 12, 10, 0.92) 100%
   );
   z-index: 2;
 }
@@ -609,8 +607,8 @@ html, body {
   gap: 0.5rem;
   padding: 0.35rem 0.95rem;
   border-radius: 999px;
-  background: rgba(123, 168, 166, 0.16);
-  border: 1px solid rgba(123, 168, 166, 0.35);
+  background: rgba(163, 20, 26, 0.16);
+  border: 1px solid rgba(163, 20, 26, 0.35);
   font-family: var(--sans);
   font-size: 0.68rem;
   letter-spacing: 0.22em;
@@ -659,7 +657,7 @@ html, body {
   font-size: 1.3rem;
   font-style: italic;
   line-height: 1.5;
-  color: rgba(244, 248, 248, 0.92);
+  color: rgba(255, 253, 248, 0.92);
   border-left: 3px solid var(--nk-crimson);
   padding-left: 1.25rem;
   margin-bottom: 2rem;
@@ -710,7 +708,7 @@ html, body {
   text-transform: uppercase;
   background: rgba(255, 255, 255, 0.06);
   color: var(--nk-text-light);
-  border: 1px solid rgba(123, 168, 166, 0.4);
+  border: 1px solid rgba(163, 20, 26, 0.4);
   padding: 0.9rem 1.75rem;
   border-radius: 999px;
   text-decoration: none;
@@ -726,17 +724,17 @@ html, body {
 
 /* Hero Stats Glass Panel */
 .samruddhi-hero__card {
-  background: rgba(23, 38, 37, 0.85);
+  background: rgba(20, 12, 10, 0.85);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(123, 168, 166, 0.35);
+  border: 1px solid rgba(163, 20, 26, 0.35);
   border-radius: 8px;
   padding: 2.2rem 2rem;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
 }
 
 .samruddhi-hero__card-header {
-  border-bottom: 1px solid rgba(244, 248, 248, 0.14);
+  border-bottom: 1px solid rgba(255, 253, 248, 0.14);
   padding-bottom: 1.1rem;
   margin-bottom: 1.5rem;
 }
@@ -788,7 +786,7 @@ html, body {
 .samruddhi-hero__card-footer {
   margin-top: 1.5rem;
   padding-top: 1.1rem;
-  border-top: 1px solid rgba(244, 248, 248, 0.14);
+  border-top: 1px solid rgba(255, 253, 248, 0.14);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -887,7 +885,7 @@ html, body {
   position: relative;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 20px 45px rgba(23, 38, 37, 0.12);
+  box-shadow: 0 20px 45px rgba(20, 12, 10, 0.12);
   border: 1px solid var(--nk-teal-border);
   background: var(--nk-teal-darkest);
 }
@@ -907,7 +905,7 @@ html, body {
   position: absolute;
   bottom: 1.2rem;
   right: 1.2rem;
-  background: rgba(23, 38, 37, 0.88);
+  background: rgba(20, 12, 10, 0.88);
   color: var(--nk-text-light);
   font-family: var(--sans);
   font-size: 0.68rem;
@@ -918,7 +916,7 @@ html, body {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  border: 1px solid rgba(123, 168, 166, 0.3);
+  border: 1px solid rgba(163, 20, 26, 0.3);
   cursor: pointer;
   backdrop-filter: blur(8px);
   transition: all 0.25s ease;
@@ -981,7 +979,7 @@ html, body {
   width: 20px;
   height: 20px;
   border-radius: 50%;
-  background: rgba(163, 29, 36, 0.14);
+  background: rgba(163, 20, 26, 0.14);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1006,14 +1004,14 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   padding: 2.8rem 2.5rem;
   border-radius: 8px;
-  box-shadow: 0 10px 30px rgba(23, 38, 37, 0.05);
+  box-shadow: 0 10px 30px rgba(20, 12, 10, 0.05);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
 .samruddhi-legacy__motto-box {
-  background: rgba(77, 118, 116, 0.1);
+  background: rgba(163, 20, 26, 0.1);
   border-left: 3px solid var(--nk-teal-primary);
   padding: 1.25rem 1.5rem;
   margin: 1.6rem 0;
@@ -1076,12 +1074,12 @@ html, body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border: 1px solid rgba(123, 168, 166, 0.28);
+  border: 1px solid rgba(163, 20, 26, 0.28);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
 }
 
 .advisory-header {
-  border-bottom: 1px solid rgba(244, 248, 248, 0.14);
+  border-bottom: 1px solid rgba(255, 253, 248, 0.14);
   padding-bottom: 1.2rem;
   margin-bottom: 1.6rem;
 }
@@ -1102,8 +1100,8 @@ html, body {
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: rgba(123, 168, 166, 0.18);
-  border: 1px solid rgba(123, 168, 166, 0.35);
+  background: rgba(163, 20, 26, 0.18);
+  border: 1px solid rgba(163, 20, 26, 0.35);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1136,7 +1134,7 @@ html, body {
 .advisory-landmarks {
   margin-top: 1.6rem;
   padding-top: 1.2rem;
-  border-top: 1px solid rgba(244, 248, 248, 0.14);
+  border-top: 1px solid rgba(255, 253, 248, 0.14);
 }
 
 .advisory-landmarks__label {
@@ -1161,7 +1159,7 @@ html, body {
   padding: 0.2rem 0.6rem;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(123, 168, 166, 0.25);
+  border: 1px solid rgba(163, 20, 26, 0.25);
   color: var(--nk-text-light);
 }
 
@@ -1192,7 +1190,7 @@ html, body {
 }
 
 .specs-tab-btn:hover {
-  background: rgba(77, 118, 116, 0.15);
+  background: rgba(163, 20, 26, 0.15);
   border-color: var(--nk-teal-primary);
 }
 
@@ -1213,13 +1211,13 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 8px;
   padding: 2.2rem 1.9rem;
-  box-shadow: 0 8px 24px rgba(23, 38, 37, 0.05);
+  box-shadow: 0 8px 24px rgba(20, 12, 10, 0.05);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .spec-category-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 36px rgba(23, 38, 37, 0.12);
+  box-shadow: 0 16px 36px rgba(20, 12, 10, 0.12);
   border-color: var(--nk-teal-primary);
 }
 
@@ -1227,7 +1225,7 @@ html, body {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(77, 118, 116, 0.16);
+  background: rgba(163, 20, 26, 0.16);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1297,7 +1295,7 @@ html, body {
 }
 
 .plan-tab-btn:hover {
-  background: rgba(77, 118, 116, 0.15);
+  background: rgba(163, 20, 26, 0.15);
 }
 
 .plan-tab-btn.active {
@@ -1311,7 +1309,7 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 8px;
   padding: 1.5rem;
-  box-shadow: 0 16px 40px rgba(23, 38, 37, 0.08);
+  box-shadow: 0 16px 40px rgba(20, 12, 10, 0.08);
   position: relative;
   overflow: hidden;
 }
@@ -1333,7 +1331,7 @@ html, body {
 .plan-img-wrap {
   position: relative;
   width: 100%;
-  background: #faf8f5;
+  background: #FFFDF8;
   border-radius: 4px;
   overflow: hidden;
   cursor: zoom-in;
@@ -1360,9 +1358,9 @@ html, body {
 }
 
 .plan-btn-inspect {
-  background: rgba(23, 38, 37, 0.88);
+  background: rgba(20, 12, 10, 0.88);
   color: var(--nk-text-light);
-  border: 1px solid rgba(123, 168, 166, 0.35);
+  border: 1px solid rgba(163, 20, 26, 0.35);
   backdrop-filter: blur(8px);
   padding: 0.5rem 1rem;
   border-radius: 999px;
@@ -1420,7 +1418,7 @@ html, body {
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
-  border: 1px solid rgba(123, 168, 166, 0.3);
+  border: 1px solid rgba(163, 20, 26, 0.3);
   margin-bottom: 3.5rem;
 }
 
@@ -1434,11 +1432,11 @@ html, body {
   position: absolute;
   top: 1.5rem;
   left: 1.5rem;
-  background: rgba(23, 38, 37, 0.88);
+  background: rgba(20, 12, 10, 0.88);
   backdrop-filter: blur(10px);
   padding: 0.5rem 1.1rem;
   border-radius: 999px;
-  border: 1px solid rgba(123, 168, 166, 0.4);
+  border: 1px solid rgba(163, 20, 26, 0.4);
   font-family: var(--sans);
   font-size: 0.68rem;
   letter-spacing: 0.18em;
@@ -1454,7 +1452,7 @@ html, body {
 
 .terrace-card {
   background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(123, 168, 166, 0.22);
+  border: 1px solid rgba(163, 20, 26, 0.22);
   border-radius: 8px;
   padding: 1.8rem 1.4rem;
   text-align: center;
@@ -1462,7 +1460,7 @@ html, body {
 }
 
 .terrace-card:hover {
-  background: rgba(123, 168, 166, 0.16);
+  background: rgba(163, 20, 26, 0.16);
   border-color: var(--nk-teal-soft);
   transform: translateY(-4px);
 }
@@ -1474,7 +1472,7 @@ html, body {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: rgba(163, 29, 36, 0.25);
+  background: rgba(163, 20, 26, 0.25);
   font-family: var(--serif);
   font-size: 1.2rem;
   font-weight: 500;
@@ -1522,7 +1520,7 @@ html, body {
 }
 
 .unit-tab-btn:hover {
-  background: rgba(77, 118, 116, 0.15);
+  background: rgba(163, 20, 26, 0.15);
 }
 
 .unit-tab-btn.active {
@@ -1552,7 +1550,7 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 8px;
   padding: 1.5rem;
-  box-shadow: 0 16px 36px rgba(23, 38, 37, 0.08);
+  box-shadow: 0 16px 36px rgba(20, 12, 10, 0.08);
 }
 
 .unit-media-card__img {
@@ -1567,7 +1565,7 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 8px;
   padding: 2.4rem 2.2rem;
-  box-shadow: 0 10px 30px rgba(23, 38, 37, 0.05);
+  box-shadow: 0 10px 30px rgba(20, 12, 10, 0.05);
 }
 
 .unit-details__badge {
@@ -1651,7 +1649,7 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 8px;
   padding: 1.25rem;
-  box-shadow: 0 16px 40px rgba(23, 38, 37, 0.08);
+  box-shadow: 0 16px 40px rgba(20, 12, 10, 0.08);
 }
 
 .location-map-img {
@@ -1672,7 +1670,7 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 8px;
   padding: 1.5rem 1.6rem;
-  box-shadow: 0 4px 16px rgba(23, 38, 37, 0.04);
+  box-shadow: 0 4px 16px rgba(20, 12, 10, 0.04);
 }
 
 .location-cat-card__header {
@@ -1707,7 +1705,7 @@ html, body {
   font-size: 0.74rem;
   padding: 0.35rem 0.75rem;
   border-radius: 999px;
-  background: rgba(77, 118, 116, 0.12);
+  background: rgba(163, 20, 26, 0.12);
   color: var(--nk-text-dark);
   border: 1px solid var(--nk-teal-border);
 }
@@ -1724,7 +1722,7 @@ html, body {
 
 .rera-crisil-card {
   background: var(--nk-teal-sidebar);
-  border: 1px solid rgba(123, 168, 166, 0.35);
+  border: 1px solid rgba(163, 20, 26, 0.35);
   border-radius: 8px;
   padding: 3rem 2.8rem;
   color: var(--nk-text-light);
@@ -1735,8 +1733,8 @@ html, body {
 }
 
 .rera-badge-box {
-  background: rgba(123, 168, 166, 0.16);
-  border: 1px solid rgba(123, 168, 166, 0.35);
+  background: rgba(163, 20, 26, 0.16);
+  border: 1px solid rgba(163, 20, 26, 0.35);
   border-radius: 8px;
   padding: 1.5rem;
   margin: 1.5rem 0;
@@ -1777,8 +1775,8 @@ html, body {
   align-items: center;
   gap: 1rem;
   padding: 1.25rem 0;
-  border-top: 1px solid rgba(244, 248, 248, 0.14);
-  border-bottom: 1px solid rgba(244, 248, 248, 0.14);
+  border-top: 1px solid rgba(255, 253, 248, 0.14);
+  border-bottom: 1px solid rgba(255, 253, 248, 0.14);
 }
 
 .crisil-rating-text {
@@ -1803,7 +1801,7 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 8px;
   padding: 3rem 2.5rem;
-  box-shadow: 0 10px 30px rgba(23, 38, 37, 0.05);
+  box-shadow: 0 10px 30px rgba(20, 12, 10, 0.05);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1879,7 +1877,7 @@ html, body {
   position: fixed;
   inset: 0;
   z-index: 1000;
-  background: rgba(18, 30, 29, 0.95);
+  background: rgba(20, 12, 10, 0.95);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   display: flex;
@@ -1960,7 +1958,7 @@ html, body {
   background: var(--nk-teal-darkest);
   color: var(--nk-text-light);
   padding: 4.5rem 3.5rem 3rem;
-  border-top: 1px solid rgba(123, 168, 166, 0.2);
+  border-top: 1px solid rgba(163, 20, 26, 0.2);
 }
 
 .brochure-footer__inner {
@@ -1974,7 +1972,7 @@ html, body {
   gap: 3rem;
   margin-bottom: 3rem;
   padding-bottom: 3rem;
-  border-bottom: 1px solid rgba(244, 248, 248, 0.1);
+  border-bottom: 1px solid rgba(255, 253, 248, 0.1);
 }
 
 .brochure-footer__brand-col p {
@@ -2164,14 +2162,14 @@ html, body {
   background: var(--nk-white);
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 6px 20px rgba(17, 33, 26, 0.06);
+  box-shadow: 0 6px 20px rgba(20, 12, 10, 0.06);
   border: 1px solid var(--nk-teal-border);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .special-feature-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 28px rgba(17, 33, 26, 0.12);
+  box-shadow: 0 12px 28px rgba(20, 12, 10, 0.12);
   border-color: var(--nk-teal-primary);
 }
 
@@ -2229,12 +2227,12 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 10px;
   padding: 2rem;
-  box-shadow: 0 12px 32px rgba(17, 33, 26, 0.07);
+  box-shadow: 0 12px 32px rgba(20, 12, 10, 0.07);
 }
 
 .plan-card__media {
   position: relative;
-  background: #FAF7F2;
+  background: #FFFDF8;
   border: 1px solid var(--nk-teal-border-light);
   border-radius: 8px;
   padding: 0.85rem;
@@ -2440,13 +2438,13 @@ html, body {
   border: 1px solid var(--nk-teal-border);
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 4px 16px rgba(17, 33, 26, 0.05);
+  box-shadow: 0 4px 16px rgba(20, 12, 10, 0.05);
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .spec-highlight-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(17, 33, 26, 0.1);
+  box-shadow: 0 10px 24px rgba(20, 12, 10, 0.1);
   border-color: var(--nk-teal-primary);
 }
 
@@ -2549,7 +2547,7 @@ html, body {
   position: relative;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 4px 20px rgba(17, 33, 26, 0.08);
+  box-shadow: 0 4px 20px rgba(20, 12, 10, 0.08);
   border: 1px solid var(--nk-teal-border-light);
   background: var(--nk-white);
   padding: 0.75rem;

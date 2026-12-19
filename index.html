@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#1c1510" />
+  <meta name="theme-color" content="#FFFDF8" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="image" href="/images/hero-video-poster.jpg?v=2" fetchpriority="high" />
-  <link rel="preload" as="image" href="/images/shreeyog-logo-light.webp" />
+  <link rel="preload" as="image" href="/images/shreeyog-logo.webp" />
   <style id="preloader-css">
-    #preloader{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2rem;background:radial-gradient(ellipse at 50% 40%,#3a2d22 0%,#1c1510 70%);color:#F1EADA;transition:opacity .7s ease,visibility .7s ease}
+    #preloader{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2rem;background:#FFFDF8;color:#1C1917;transition:opacity .7s ease,visibility .7s ease}
     #preloader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
     #preloader.is-quick{transition-duration:.25s}
     .pre__logo{width:min(220px,52vw);height:auto;animation:preBreath 2.4s ease-in-out infinite}
     .pre__meter{width:min(280px,64vw);display:flex;flex-direction:column;align-items:center;gap:.9rem}
-    .pre__track{width:100%;height:2px;background:rgba(241,234,218,.16);overflow:hidden;border-radius:2px}
-    .pre__bar{height:100%;width:100%;background:linear-gradient(90deg,#B59E7D,#F1EADA);transform:scaleX(0);transform-origin:left;transition:transform .3s ease-out}
-    .pre__pct{font:300 .8rem/1 Georgia,'Times New Roman',serif;letter-spacing:.32em;color:#CEC1A8;text-indent:.32em;font-variant-numeric:tabular-nums}
+    .pre__track{width:100%;height:2px;background:rgba(28,25,23,.12);overflow:hidden;border-radius:2px}
+    .pre__bar{height:100%;width:100%;background:#A3141A;border-right:3px solid #F5B400;transform:scaleX(0);transform-origin:left;transition:transform .3s ease-out}
+    .pre__pct{font:400 .8rem/1 'Outfit',system-ui,sans-serif;letter-spacing:.32em;color:#1C1917;text-indent:.32em;font-variant-numeric:tabular-nums}
     .pre--off .pre__meter{visibility:hidden}
     @keyframes preBreath{0%,100%{opacity:.82}50%{opacity:1}}
     /* hold hero entrance animations until the preloader has finished */
@@ -24,13 +24,13 @@
     @media (prefers-reduced-motion:reduce){#preloader,#preloader.is-quick{transition-duration:.01s}.pre__logo{animation:none}.pre__bar{transition:none}}
   </style>
   <link rel="stylesheet" href="/style.css" />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" onload="this.rel='stylesheet'" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Outfit:wght@300..600&display=swap" onload="this.rel='stylesheet'" />
   <link rel="icon" type="image/png" href="/images/shreeyog-logo.webp" />
   <title>Shreeyog Builders — Spaces Designed to Inspire</title>
 </head>
 <body>
   <div id="preloader" role="status" aria-label="Loading">
-    <img class="pre__logo" src="/images/shreeyog-logo-light.webp" alt="Shreeyog Builders" width="941" height="519" fetchpriority="high" />
+    <img class="pre__logo" src="/images/shreeyog-logo.webp" alt="Shreeyog Builders" width="941" height="519" fetchpriority="high" />
     <div class="pre__meter">
       <div class="pre__track"><div class="pre__bar" id="preBar"></div></div>
       <div class="pre__pct" id="prePct">0%</div>

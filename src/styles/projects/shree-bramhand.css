@@ -1,10 +1,10 @@
 /* ==========================================================
    SHREEYOG BUILDERS — SHREE BRAMHAND INTERACTIVE BROCHURE
    Architectural Presentation & Stationary Sidebar System
-   Color Palette: Deep Cosmic Midnight Navy (#080E1E, #0B1325),
-                  Regal Celestial Gold (#D4AF37, #C59B27, #F3E5AB),
-                  Starlight Silver (#A0B0C8),
-                  Warm Alabaster (#F8F9FB),
+   Color Palette: Deep Cosmic Midnight Navy (#7E0F14, #5E0A0E),
+                  Regal Celestial Gold (#F5B400, #F5B400, #F5B400),
+                  Starlight Silver (#F3E3D3),
+                  Warm Alabaster (#FFFDF8),
                   and Crisp Pure White (#FFFFFF)
    ========================================================== */
 
@@ -13,33 +13,31 @@
    ---------------------------------------------------------- */
 :root {
   /* Signature Cosmic Navy Palette */
-  --bm-space-darkest:     #050811;
-  --bm-space-sidebar:     #080E1E;
-  --bm-space-deep:        #0C162E;
-  --bm-space-card:        #111E3D;
-  --bm-space-elevated:    #16274E;
-  --bm-space-surface:     #F0F3F8;
-  --bm-space-border:      rgba(212, 175, 55, 0.22);
-  --bm-space-border-light: rgba(255, 255, 255, 0.08);
+  --bm-space-darkest:     #5E0A0E;
+  --bm-space-sidebar:     #7E0F14;
+  --bm-space-deep:        #8E1319;
+  --bm-space-card:        #8E1319;
+  --bm-space-elevated:    #8E1319;
+  --bm-space-surface:     #F6EFE3;
+  --bm-space-border:      rgba(28, 25, 23, 0.18);
+  --bm-space-border-light: rgba(28, 25, 23, 0.10);
 
   /* Signature Celestial Gold Accent */
-  --bm-gold:              #D4AF37;
-  --bm-gold-hover:        #E5C365;
-  --bm-gold-dark:         #B8860B;
-  --bm-gold-glow:         rgba(212, 175, 55, 0.32);
-  --bm-gold-light:        rgba(212, 175, 55, 0.10);
-  --bm-gold-gradient:     linear-gradient(135deg, #F9E7B3 0%, #D4AF37 50%, #AA7C11 100%);
+  --bm-gold:              #A3141A;
+  --bm-gold-hover:        #7E0F14;
+  --bm-gold-dark:         #7E0F14;
+  --bm-gold-glow:         rgba(163, 20, 26, 0.22);
+  --bm-gold-light:         rgba(163, 20, 26, 0.07);
+  --bm-gold-gradient:     linear-gradient(135deg, #F5B400 0%, #E0A100 100%);
 
   /* High-Contrast Neutrals */
-  --bm-charcoal:          #080E1E;
-  --bm-slate:             #1F2B42;
-  --bm-muted:             #5E6D86;
-  --bm-cream:             #F8F9FC;
+  --bm-charcoal:          #1C1917;
+  --bm-slate:             #3A332E;
+  --bm-muted:             #5F564F;
+  --bm-cream:             #FFFDF8;
   --bm-white:             #FFFFFF;
 
   /* Typography */
-  --serif:                'Cormorant Garamond', Georgia, serif;
-  --sans:                 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
   --sidebar-w:            290px;
 }
 
@@ -107,7 +105,7 @@ button {
   overflow-y: auto;
   box-shadow: 4px 0 24px rgba(0, 0, 0, 0.25);
   scrollbar-width: thin;
-  scrollbar-color: rgba(212, 175, 55, 0.3) transparent;
+  scrollbar-color: rgba(245, 180, 0, 0.3) transparent;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -115,7 +113,7 @@ button {
   width: 5px;
 }
 .brochure-sidebar::-webkit-scrollbar-thumb {
-  background: rgba(212, 175, 55, 0.3);
+  background: rgba(245, 180, 0, 0.3);
   border-radius: 4px;
 }
 
@@ -125,7 +123,7 @@ button {
   border-bottom: 1px solid var(--bm-space-border-light);
   text-align: center;
   position: relative;
-  background: linear-gradient(180deg, rgba(22, 39, 78, 0.4) 0%, rgba(8, 14, 30, 0.8) 100%);
+  background: linear-gradient(180deg, rgba(20, 12, 10, 0.4) 0%, rgba(20, 12, 10, 0.8) 100%);
 }
 
 .sidebar-logo-card {
@@ -164,7 +162,7 @@ button {
   font-size: 0.74rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--bm-gold);
+  color: #F5B400;
   font-weight: 500;
   margin-bottom: 0.25rem;
 }
@@ -172,7 +170,7 @@ button {
 .sidebar-developer {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
-  color: #8C9BB3;
+  color: #E8D2C0;
 }
 
 /* Sidebar Navigation Items */
@@ -195,29 +193,29 @@ button {
   padding: 0.65rem 1.4rem;
   font-size: 0.82rem;
   letter-spacing: 0.08em;
-  color: #A3B3CC;
+  color: #F3E3D3;
   border-left: 3px solid transparent;
   transition: all 0.22s ease;
 }
 
 .sidebar-nav__link:hover {
   color: #FFFFFF;
-  background: rgba(212, 175, 55, 0.08);
-  border-left-color: rgba(212, 175, 55, 0.5);
+  background: rgba(245, 180, 0, 0.08);
+  border-left-color: rgba(245, 180, 0, 0.5);
   padding-left: 1.6rem;
 }
 
 .sidebar-nav__link.active {
   color: #FFFFFF;
-  background: linear-gradient(90deg, rgba(212, 175, 55, 0.18) 0%, rgba(212, 175, 55, 0.02) 100%);
-  border-left-color: var(--bm-gold);
+  background: linear-gradient(90deg, rgba(245, 180, 0, 0.18) 0%, rgba(245, 180, 0, 0.02) 100%);
+  border-left-color: #F5B400;
   font-weight: 500;
 }
 
 .sidebar-nav__num {
   font-size: 0.70rem;
   font-family: var(--sans);
-  color: var(--bm-gold);
+  color: #F5B400;
   letter-spacing: 0.12em;
   margin-right: 0.85rem;
   font-weight: 600;
@@ -235,7 +233,7 @@ button {
 .sidebar-footer {
   padding: 1.1rem 1.25rem 1.25rem;
   border-top: 1px solid var(--bm-space-border-light);
-  background: rgba(5, 8, 17, 0.7);
+  background: rgba(20, 12, 10, 0.7);
 }
 
 .sidebar-btn-return {
@@ -246,7 +244,7 @@ button {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #8C9BB3;
+  color: #E8D2C0;
   padding: 0.5rem 0.8rem;
   border-radius: 4px;
   background: rgba(255, 255, 255, 0.03);
@@ -256,8 +254,8 @@ button {
 
 .sidebar-btn-return:hover {
   color: #FFFFFF;
-  border-color: var(--bm-gold);
-  background: rgba(212, 175, 55, 0.08);
+  border-color: #F5B400;
+  background: rgba(245, 180, 0, 0.08);
 }
 
 .sidebar-actions {
@@ -282,26 +280,26 @@ button {
 
 .sidebar-action-btn--outline {
   border: 1px solid var(--bm-gold);
-  color: var(--bm-gold);
+  color: #F5B400;
   background: transparent;
 }
 
 .sidebar-action-btn--outline:hover {
   background: var(--bm-gold);
-  color: var(--bm-space-darkest);
+  color: #F5B400;
   box-shadow: 0 4px 14px var(--bm-gold-glow);
 }
 
 .sidebar-action-btn--primary {
   background: var(--bm-gold);
-  color: var(--bm-space-darkest);
+  color: #F5B400;
   border: 1px solid var(--bm-gold);
   font-weight: 600;
 }
 
 .sidebar-action-btn--primary:hover {
   background: var(--bm-gold-hover);
-  border-color: var(--bm-gold-hover);
+  border-color: #F5B400;
   box-shadow: 0 4px 16px var(--bm-gold-glow);
 }
 
@@ -350,7 +348,7 @@ button {
   gap: 0.4rem;
   padding: 0.45rem 0.75rem;
   border-radius: 4px;
-  background: rgba(212, 175, 55, 0.12);
+  background: rgba(245, 180, 0, 0.12);
   border: 1px solid var(--bm-gold);
   color: var(--bm-gold);
   font-size: 0.75rem;
@@ -362,7 +360,7 @@ button {
 .brochure-section {
   padding: 5.5rem 6% 5rem;
   position: relative;
-  border-bottom: 1px solid rgba(12, 22, 46, 0.08);
+  border-bottom: 1px solid rgba(20, 12, 10, 0.08);
   scroll-margin-top: 55px;
 }
 
@@ -414,7 +412,7 @@ button {
 }
 
 .brochure-section--dark .section-desc {
-  color: #A3B3CC;
+  color: #F3E3D3;
 }
 
 /* Gold Gradient Text Accent */
@@ -431,7 +429,7 @@ button {
 .overview-hero {
   position: relative;
   padding: 4.5rem 6% 4.5rem;
-  background: radial-gradient(circle at 80% 20%, rgba(22, 39, 78, 0.8) 0%, #080E1E 75%);
+  background: radial-gradient(circle at 80% 20%, rgba(20, 12, 10, 0.8) 0%, #7E0F14 75%);
   color: #FFFFFF;
   overflow: hidden;
 }
@@ -441,9 +439,9 @@ button {
   position: absolute;
   top: 0; left: 0; right: 0; bottom: 0;
   background: radial-gradient(2px 2px at 20px 30px, #ffffff, rgba(0,0,0,0)),
-              radial-gradient(2px 2px at 90px 80px, rgba(212, 175, 55, 0.9), rgba(0,0,0,0)),
+              radial-gradient(2px 2px at 90px 80px, rgba(245, 180, 0, 0.9), rgba(0,0,0,0)),
               radial-gradient(1px 1px at 150px 120px, #ffffff, rgba(0,0,0,0)),
-              radial-gradient(2px 2px at 240px 50px, rgba(212, 175, 55, 0.8), rgba(0,0,0,0));
+              radial-gradient(2px 2px at 240px 50px, rgba(245, 180, 0, 0.8), rgba(0,0,0,0));
   background-repeat: repeat;
   background-size: 300px 200px;
   opacity: 0.25;
@@ -470,7 +468,7 @@ button {
   gap: 0.5rem;
   padding: 0.4rem 0.9rem;
   border-radius: 999px;
-  background: rgba(212, 175, 55, 0.15);
+  background: rgba(245, 180, 0, 0.15);
   border: 1px solid var(--bm-gold);
   color: var(--bm-gold);
   font-size: 0.68rem;
@@ -517,7 +515,7 @@ button {
   font-family: var(--serif);
   font-size: 1.3rem;
   font-style: italic;
-  color: #D2DDF0;
+  color: #FFFDF8;
   line-height: 1.5;
   margin-bottom: 1.8rem;
   border-left: 2px solid var(--bm-gold);
@@ -533,8 +531,8 @@ button {
 
 .overview-stat-box {
   padding: 1rem 1.15rem;
-  background: rgba(17, 30, 61, 0.75);
-  border: 1px solid rgba(212, 175, 55, 0.18);
+  background: rgba(20, 12, 10, 0.75);
+  border: 1px solid rgba(245, 180, 0, 0.18);
   border-radius: 6px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
 }
@@ -551,7 +549,7 @@ button {
   font-size: 0.74rem;
   letter-spacing: 0.10em;
   text-transform: uppercase;
-  color: #8C9BB3;
+  color: #E8D2C0;
 }
 
 .overview-cta-group {
@@ -588,7 +586,7 @@ button {
   bottom: 16px;
   right: 16px;
   padding: 0.6rem 1rem;
-  background: rgba(8, 14, 30, 0.90);
+  background: rgba(20, 12, 10, 0.90);
   border: 1px solid var(--bm-gold);
   border-radius: 4px;
   font-size: 0.74rem;
@@ -603,7 +601,7 @@ button {
    ---------------------------------------------------------- */
 .legacy-quote-card {
   padding: 2.5rem 3rem;
-  background: linear-gradient(135deg, rgba(17, 30, 61, 0.9) 0%, rgba(8, 14, 30, 0.95) 100%);
+  background: linear-gradient(135deg, rgba(20, 12, 10, 0.9) 0%, rgba(20, 12, 10, 0.95) 100%);
   border: 1px solid var(--bm-space-border);
   border-radius: 8px;
   margin-bottom: 3rem;
@@ -615,7 +613,7 @@ button {
   font-family: var(--serif);
   font-size: 6rem;
   line-height: 1;
-  color: rgba(212, 175, 55, 0.2);
+  color: rgba(245, 180, 0, 0.2);
   position: absolute;
   top: 15px;
   left: 20px;
@@ -649,7 +647,7 @@ button {
 .pillar-card {
   padding: 1.75rem 1.4rem;
   background: #FFFFFF;
-  border: 1px solid rgba(12, 22, 46, 0.08);
+  border: 1px solid rgba(20, 12, 10, 0.08);
   border-radius: 6px;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
   transition: all 0.3s ease;
@@ -658,7 +656,7 @@ button {
 .pillar-card:hover {
   transform: translateY(-4px);
   border-color: var(--bm-gold);
-  box-shadow: 0 10px 24px rgba(212, 175, 55, 0.15);
+  box-shadow: 0 10px 24px rgba(245, 180, 0, 0.15);
 }
 
 .pillar-num {
@@ -696,14 +694,14 @@ button {
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.14);
-  border: 1px solid rgba(12, 22, 46, 0.12);
+  border: 1px solid rgba(20, 12, 10, 0.12);
 }
 
 .arch-content p {
   margin-bottom: 1.2rem;
   font-size: 0.98rem;
   line-height: 1.8;
-  color: #3B4A63;
+  color: #7E0F14;
 }
 
 .arch-highlights-list {
@@ -750,7 +748,7 @@ button {
   left: 0;
   right: 0;
   padding: 2rem 2.5rem;
-  background: linear-gradient(180deg, rgba(8, 14, 30, 0) 0%, rgba(8, 14, 30, 0.92) 100%);
+  background: linear-gradient(180deg, rgba(20, 12, 10, 0) 0%, rgba(20, 12, 10, 0.92) 100%);
   color: #FFFFFF;
 }
 
@@ -775,7 +773,7 @@ button {
 
 .amenity-card {
   padding: 1.75rem 1.4rem;
-  background: rgba(17, 30, 61, 0.85);
+  background: rgba(20, 12, 10, 0.85);
   border: 1px solid var(--bm-space-border-light);
   border-radius: 6px;
   transition: all 0.3s ease;
@@ -784,15 +782,15 @@ button {
 .amenity-card:hover {
   border-color: var(--bm-gold);
   transform: translateY(-3px);
-  background: rgba(22, 39, 78, 0.95);
-  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.15);
+  background: rgba(20, 12, 10, 0.95);
+  box-shadow: 0 8px 24px rgba(245, 180, 0, 0.15);
 }
 
 .amenity-icon {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(212, 175, 55, 0.14);
+  background: rgba(245, 180, 0, 0.14);
   color: var(--bm-gold);
   display: flex;
   align-items: center;
@@ -809,7 +807,7 @@ button {
 
 .amenity-desc {
   font-size: 0.84rem;
-  color: #A3B3CC;
+  color: #F3E3D3;
   line-height: 1.6;
 }
 
@@ -821,7 +819,7 @@ button {
   gap: 0.6rem;
   margin-bottom: 2rem;
   flex-wrap: wrap;
-  border-bottom: 1px solid rgba(12, 22, 46, 0.12);
+  border-bottom: 1px solid rgba(20, 12, 10, 0.12);
   padding-bottom: 0.6rem;
 }
 
@@ -833,7 +831,7 @@ button {
   font-weight: 500;
   color: var(--bm-slate);
   border-radius: 4px;
-  border: 1px solid rgba(12, 22, 46, 0.12);
+  border: 1px solid rgba(20, 12, 10, 0.12);
   background: #FFFFFF;
   transition: all 0.25s ease;
 }
@@ -844,16 +842,16 @@ button {
 }
 
 .plan-tab-btn.active {
-  background: var(--bm-charcoal);
+  background: var(--bm-space-sidebar);
   color: var(--bm-gold);
   border-color: var(--bm-charcoal);
-  box-shadow: 0 4px 12px rgba(8, 14, 30, 0.15);
+  box-shadow: 0 4px 12px rgba(20, 12, 10, 0.15);
 }
 
 .plan-panel {
   display: none;
   background: #FFFFFF;
-  border: 1px solid rgba(12, 22, 46, 0.12);
+  border: 1px solid rgba(20, 12, 10, 0.12);
   border-radius: 8px;
   padding: 1.5rem;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
@@ -903,7 +901,7 @@ button {
 
 .unit-card {
   background: #FFFFFF;
-  border: 1px solid rgba(12, 22, 46, 0.12);
+  border: 1px solid rgba(20, 12, 10, 0.12);
   border-radius: 8px;
   padding: 1.8rem;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
@@ -916,7 +914,7 @@ button {
   justify-content: space-between;
   align-items: baseline;
   margin-bottom: 1.2rem;
-  border-bottom: 1px solid rgba(12, 22, 46, 0.08);
+  border-bottom: 1px solid rgba(20, 12, 10, 0.08);
   padding-bottom: 0.8rem;
 }
 
@@ -937,7 +935,7 @@ button {
 .unit-image-wrap {
   cursor: zoom-in;
   margin-bottom: 1.5rem;
-  background: #FAFAFB;
+  background: #FFFDF8;
   padding: 1rem;
   border-radius: 4px;
 }
@@ -957,7 +955,7 @@ button {
 }
 
 .unit-specs-table tr {
-  border-bottom: 1px solid rgba(12, 22, 46, 0.06);
+  border-bottom: 1px solid rgba(20, 12, 10, 0.06);
 }
 
 .unit-specs-table td {
@@ -981,7 +979,7 @@ button {
 
 .spec-category-box {
   background: #FFFFFF;
-  border: 1px solid rgba(12, 22, 46, 0.10);
+  border: 1px solid rgba(20, 12, 10, 0.10);
   border-radius: 6px;
   padding: 1.6rem 1.4rem;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
@@ -995,7 +993,7 @@ button {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  border-bottom: 1px solid rgba(12, 22, 46, 0.08);
+  border-bottom: 1px solid rgba(20, 12, 10, 0.08);
   padding-bottom: 0.6rem;
 }
 
@@ -1012,7 +1010,7 @@ button {
   padding-left: 1.25rem;
   font-size: 0.88rem;
   line-height: 1.65;
-  color: #425066;
+  color: #7E0F14;
   margin-bottom: 0.75rem;
 }
 
@@ -1038,7 +1036,7 @@ button {
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
-  border: 1px solid rgba(12, 22, 46, 0.12);
+  border: 1px solid rgba(20, 12, 10, 0.12);
   cursor: zoom-in;
 }
 
@@ -1052,7 +1050,7 @@ button {
   gap: 1rem;
   padding: 1rem 1.1rem;
   background: #FFFFFF;
-  border: 1px solid rgba(12, 22, 46, 0.08);
+  border: 1px solid rgba(20, 12, 10, 0.08);
   border-radius: 6px;
   margin-bottom: 0.9rem;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
@@ -1062,7 +1060,7 @@ button {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: rgba(212, 175, 55, 0.15);
+  background: rgba(245, 180, 0, 0.15);
   color: var(--bm-gold-dark);
   display: flex;
   align-items: center;
@@ -1087,7 +1085,7 @@ button {
    ---------------------------------------------------------- */
 .compliance-box {
   padding: 2.2rem 2.5rem;
-  background: rgba(17, 30, 61, 0.95);
+  background: rgba(20, 12, 10, 0.95);
   border: 1px solid var(--bm-gold);
   border-radius: 8px;
   display: flex;
@@ -1120,7 +1118,7 @@ button {
 
 .compliance-sub {
   font-size: 0.82rem;
-  color: #A3B3CC;
+  color: #F3E3D3;
 }
 
 .team-grid {
@@ -1131,7 +1129,7 @@ button {
 
 .team-card {
   padding: 1.6rem 1.4rem;
-  background: rgba(17, 30, 61, 0.65);
+  background: rgba(20, 12, 10, 0.65);
   border: 1px solid var(--bm-space-border-light);
   border-radius: 6px;
 }
@@ -1153,7 +1151,7 @@ button {
 
 .team-contact {
   font-size: 0.82rem;
-  color: #8C9BB3;
+  color: #E8D2C0;
 }
 
 /* ----------------------------------------------------------
@@ -1163,7 +1161,7 @@ button {
   display: none;
   position: fixed;
   top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(5, 8, 17, 0.92);
+  background: rgba(20, 12, 10, 0.92);
   backdrop-filter: blur(8px);
   z-index: 1000;
   padding: 2rem;
@@ -1210,7 +1208,7 @@ button {
   display: none;
   position: fixed;
   top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(5, 8, 17, 0.85);
+  background: rgba(20, 12, 10, 0.85);
   backdrop-filter: blur(6px);
   z-index: 1100;
   align-items: center;
@@ -1230,7 +1228,7 @@ button {
   padding: 2.2rem 2.4rem;
   position: relative;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
-  border: 1px solid rgba(12, 22, 46, 0.12);
+  border: 1px solid rgba(20, 12, 10, 0.12);
 }
 
 .enquiry-close {
@@ -1276,7 +1274,7 @@ button {
 .enquiry-form textarea {
   width: 100%;
   padding: 0.65rem 0.9rem;
-  border: 1px solid rgba(12, 22, 46, 0.18);
+  border: 1px solid rgba(20, 12, 10, 0.18);
   border-radius: 4px;
   font-family: inherit;
   font-size: 0.92rem;
@@ -1289,13 +1287,13 @@ button {
 .enquiry-form textarea:focus {
   outline: none;
   border-color: var(--bm-gold);
-  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+  box-shadow: 0 0 0 3px rgba(245, 180, 0, 0.15);
 }
 
 .enquiry-submit-btn {
   width: 100%;
   padding: 0.8rem;
-  background: var(--bm-charcoal);
+  background: var(--bm-space-sidebar);
   color: var(--bm-gold);
   border: 1px solid var(--bm-gold);
   border-radius: 4px;

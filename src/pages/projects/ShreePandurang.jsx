@@ -1181,8 +1181,8 @@ function ShreePandurangContent() {
           <div className="credentials-grid">
             <div className="credentials-box">
               <h4>Project Site Office</h4>
-              <p style={{ color: "#BFD3E8", fontSize: "0.9rem", lineHeight: "1.6", marginBottom: "1rem" }}>{' '}Uttara Nagar, Opp. Podar International School, Tapovan Road, Nashik, Maharashtra.{' '}</p>
-              <div style={{ fontSize: "0.84rem", color: "#BFD3E8" }}>
+              <p style={{ color: "rgba(255,253,248,0.78)", fontSize: "0.9rem", lineHeight: "1.6", marginBottom: "1rem" }}>{' '}Uttara Nagar, Opp. Podar International School, Tapovan Road, Nashik, Maharashtra.{' '}</p>
+              <div style={{ fontSize: "0.84rem", color: "rgba(255,253,248,0.78)" }}>
                 {' '}Direct Enquiries:{' '}
                 <a href="tel:+919823534751" style={{ color: "var(--pd-gold)", display: "block", fontWeight: "600", marginTop: "0.2rem" }}>+91 98235 34751</a>
                 {' '}
@@ -1191,8 +1191,8 @@ function ShreePandurangContent() {
             </div>
             <div className="credentials-box">
               <h4>Head Office</h4>
-              <p style={{ color: "#BFD3E8", fontSize: "0.9rem", lineHeight: "1.6", marginBottom: "0.8rem" }}>{' '}101/102, 'Shreenath Enclave', Shreehari Kute Marg, Near Sandeep Hotel, Mumbai Naka, Nashik - 422 002.{' '}</p>
-              <div style={{ fontSize: "0.84rem", color: "#BFD3E8" }}>
+              <p style={{ color: "rgba(255,253,248,0.78)", fontSize: "0.9rem", lineHeight: "1.6", marginBottom: "0.8rem" }}>{' '}101/102, 'Shreenath Enclave', Shreehari Kute Marg, Near Sandeep Hotel, Mumbai Naka, Nashik - 422 002.{' '}</p>
+              <div style={{ fontSize: "0.84rem", color: "rgba(255,253,248,0.78)" }}>
                 {' '}Office Tel:{' '}
                 <a href="tel:02532310351" style={{ color: "var(--pd-gold)" }}>0253 - 2310351</a>
                 <br />
@@ -1233,9 +1233,9 @@ function ShreePandurangContent() {
           <div className="brochure-footer-bottom">
             <div>{' '}{"© 2026 Shreeyog Builders & Land Developers. All rights reserved."}{' '}</div>
             <div style={{ display: "flex", gap: "1.5rem", alignItems: "center" }}>
-              <Link to="/projects" style={{ color: "#BFD3E8", fontSize: "0.82rem" }}>← Back to Projects Catalog</Link>
+              <Link to="/projects" style={{ color: "rgba(255,253,248,0.78)", fontSize: "0.82rem" }}>← Back to Projects Catalog</Link>
               {' '}
-              <Link to="/" style={{ color: "#BFD3E8", fontSize: "0.82rem" }}>Home</Link>
+              <Link to="/" style={{ color: "rgba(255,253,248,0.78)", fontSize: "0.82rem" }}>Home</Link>
               {' '}
               <a href="#overview" style={{ color: "var(--pd-gold)", fontSize: "0.82rem" }}>Top ↑</a>
             </div>

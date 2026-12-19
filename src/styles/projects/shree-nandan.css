@@ -11,32 +11,30 @@
 
 :root {
   /* Signature Nandan Color Palette */
-  --nd-maroon:          #9B1B22;
-  --nd-maroon-hover:    #B2222A;
-  --nd-maroon-dark:     #701015;
-  --nd-maroon-glow:     rgba(155, 27, 34, 0.28);
-  --nd-maroon-light:    rgba(155, 27, 34, 0.08);
+  --nd-maroon:          #A3141A;
+  --nd-maroon-hover:    #7E0F14;
+  --nd-maroon-dark:     #7E0F14;
+  --nd-maroon-glow:     rgba(163, 20, 26, 0.22);
+  --nd-maroon-light:    rgba(163, 20, 26, 0.07);
 
-  --nd-beige:           #C7BEB0;
-  --nd-beige-light:     #E8E3D9;
-  --nd-beige-mist:      #F6F3EB;
-  --nd-beige-surface:   #ECE7DC;
+  --nd-beige:           #E4D8C3;
+  --nd-beige-light:     #F1E9DA;
+  --nd-beige-mist:      #FFFDF8;
+  --nd-beige-surface:   #F6EFE3;
   --nd-white:           #FFFFFF;
 
-  --nd-charcoal-dark:   #181514;
-  --nd-charcoal-side:   #221E1D;
-  --nd-charcoal-card:   #2B2524;
-  --nd-charcoal-border: rgba(199, 190, 176, 0.24);
+  --nd-charcoal-dark:   #7E0F14;
+  --nd-charcoal-side:   #7E0F14;
+  --nd-charcoal-card:   #8E1319;
+  --nd-charcoal-border: rgba(28, 25, 23, 0.18);
 
-  --nd-gold:            #C5A572;
-  --nd-gold-light:      rgba(197, 165, 114, 0.16);
+  --nd-gold:            #A3141A;
+  --nd-gold-light:      #F5B400;
 
-  --nd-slate:           #352F2E;
-  --nd-muted:           #665E5C;
+  --nd-slate:           #3A332E;
+  --nd-muted:           #5F564F;
 
   /* Typography & Dimensions */
-  --serif:              'Cormorant Garamond', Georgia, serif;
-  --sans:               'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
   --sidebar-w:          290px;
 }
 
@@ -99,12 +97,12 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border-right: 1px solid rgba(199, 190, 176, 0.18);
+  border-right: 1px solid rgba(255, 253, 248, 0.18);
   z-index: 200;
   overflow-y: auto;
-  box-shadow: 4px 0 25px rgba(24, 21, 20, 0.5);
+  box-shadow: 4px 0 25px rgba(20, 12, 10, 0.5);
   scrollbar-width: thin;
-  scrollbar-color: rgba(199, 190, 176, 0.3) transparent;
+  scrollbar-color: rgba(255, 253, 248, 0.3) transparent;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -112,7 +110,7 @@ button {
   width: 5px;
 }
 .brochure-sidebar::-webkit-scrollbar-thumb {
-  background: rgba(199, 190, 176, 0.3);
+  background: rgba(255, 253, 248, 0.3);
   border-radius: 4px;
 }
 
@@ -433,7 +431,7 @@ button {
   background-color: var(--nd-charcoal-dark);
   color: #FFFFFF;
   margin-bottom: 50px;
-  box-shadow: 0 12px 35px rgba(30, 26, 25, 0.25);
+  box-shadow: 0 12px 35px rgba(20, 12, 10, 0.25);
   min-height: 520px;
   display: flex;
   align-items: flex-end;
@@ -455,9 +453,9 @@ button {
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(24, 21, 20, 0.2) 0%,
-    rgba(24, 21, 20, 0.6) 40%,
-    rgba(24, 21, 20, 0.94) 100%
+    rgba(20, 12, 10, 0.2) 0%,
+    rgba(20, 12, 10, 0.6) 40%,
+    rgba(20, 12, 10, 0.94) 100%
   );
 }
 
@@ -473,7 +471,7 @@ button {
   align-items: center;
   gap: 8px;
   padding: 6px 14px;
-  background: rgba(155, 27, 34, 0.85);
+  background: rgba(163, 20, 26, 0.85);
   backdrop-filter: blur(8px);
   color: #FFFFFF;
   font-size: 0.8rem;
@@ -644,7 +642,7 @@ button {
   bottom: 16px;
   right: 18px;
   padding: 8px 14px;
-  background: rgba(30, 26, 25, 0.85);
+  background: rgba(20, 12, 10, 0.85);
   backdrop-filter: blur(6px);
   color: #FFFFFF;
   font-size: 0.78rem;
@@ -676,7 +674,7 @@ button {
 .legacy-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-  border-color: rgba(155, 27, 34, 0.2);
+  border-color: rgba(163, 20, 26, 0.2);
 }
 .legacy-icon {
   width: 48px;
@@ -857,7 +855,7 @@ button {
   color: var(--nd-slate);
 }
 .room-schedule-table tr:hover td {
-  background: rgba(199, 190, 176, 0.15);
+  background: rgba(255, 253, 248, 0.15);
 }
 
 /* ----------------------------------------------------------
@@ -903,7 +901,7 @@ button {
   padding: 16px 18px;
   background: var(--nd-beige-mist);
   border-radius: 10px;
-  border: 1px solid rgba(199, 190, 176, 0.4);
+  border: 1px solid rgba(255, 253, 248, 0.4);
   transition: all 0.25s ease;
 }
 .terrace-fcard:hover {
@@ -1098,7 +1096,7 @@ button {
 .landmark-tag {
   padding: 5px 12px;
   background: var(--nd-beige-mist);
-  border: 1px solid rgba(199, 190, 176, 0.5);
+  border: 1px solid rgba(255, 253, 248, 0.5);
   border-radius: 4px;
   font-size: 0.82rem;
   color: var(--nd-slate);
@@ -1149,7 +1147,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 25px;
-  box-shadow: 0 8px 30px rgba(30, 26, 25, 0.2);
+  box-shadow: 0 8px 30px rgba(20, 12, 10, 0.2);
 }
 .rera-info h4 {
   font-family: var(--serif);
@@ -1180,7 +1178,7 @@ button {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(14, 11, 11, 0.94);
+  background: rgba(20, 12, 10, 0.94);
   backdrop-filter: blur(8px);
   z-index: 500;
   padding: 40px;
@@ -1230,7 +1228,7 @@ button {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(14, 11, 11, 0.85);
+  background: rgba(20, 12, 10, 0.85);
   backdrop-filter: blur(5px);
   z-index: 400;
   padding: 20px;

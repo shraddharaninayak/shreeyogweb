@@ -11,37 +11,28 @@
    DESIGN TOKENS (PDF SOURCE-OF-TRUTH PALETTE)
    ---------------------------------------------------------- */
 :root {
-  /* Signature Niwas Antique Bronze Gold Palette */
-  --nk-gold:              #B38743;
-  --nk-gold-hover:        #966E2E;
-  --nk-gold-dark:         #7C581E;
-  --nk-gold-glow:         rgba(179, 135, 67, 0.28);
-  --nk-gold-light:        rgba(179, 135, 67, 0.08);
-  --nk-gold-border:       rgba(179, 135, 67, 0.22);
-
-  /* Deep Espresso Charcoal / Slate */
-  --nk-charcoal-darkest:  #151716;
-  --nk-charcoal-sidebar:  #1C1E1D;
-  --nk-charcoal-deep:     #252927;
-  --nk-charcoal-primary:  #303532;
-  --nk-charcoal-medium:   #424844;
-  --nk-charcoal-soft:     #6D7570;
-  --nk-charcoal-mist:     #F3F2EE;
-  --nk-charcoal-surface:  #E8E6E0;
-  --nk-charcoal-border:   rgba(48, 53, 50, 0.22);
-  --nk-charcoal-border-light: rgba(48, 53, 50, 0.12);
-
-  /* Warm High-End Neutrals */
-  --nk-charcoal:          #1C1E1D;
-  --nk-slate:             #2D3230;
-  --nk-muted:             #5F6762;
-  --nk-cream:             #FAF8F3;
-  --nk-sand:              #F2EFE8;
-  --nk-white:             #FFFFFF;
-
-  /* Typography */
-  --serif:                'Cormorant Garamond', Georgia, serif;
-  --sans:                 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+  --nk-charcoal-darkest: #5E0B0F;
+  --nk-charcoal-sidebar: #7E0F14;
+  --nk-charcoal-deep: #8C1218;
+  --nk-charcoal-primary: #A3141A;
+  --nk-charcoal-medium: #4A413B;
+  --nk-charcoal-soft: #6B625B;
+  --nk-charcoal-mist: #F6EFE3;
+  --nk-charcoal-surface: #EFE5D4;
+  --nk-charcoal-border: rgba(28,25,23,0.22);
+  --nk-charcoal-border-light: rgba(28,25,23,0.12);
+  --nk-gold: #A3141A;
+  --nk-gold-hover: #7E0F14;
+  --nk-gold-dark: #5E0B0F;
+  --nk-gold-glow: rgba(163,20,26,0.28);
+  --nk-gold-light: rgba(163,20,26,0.08);
+  --nk-gold-border: rgba(163,20,26,0.22);
+  --nk-charcoal: #1C1917;
+  --nk-slate: #2B2623;
+  --nk-muted: #5E554E;
+  --nk-cream: #FFFDF8;
+  --nk-sand: #F6EFE3;
+  --nk-white: #FFFFFF;
   --sidebar-w:            290px;
 }
 
@@ -147,7 +138,7 @@ body.brochure-page-body {
 .sidebar-developer {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
-  color: var(--nk-gold);
+  color: #F5B400;
   font-weight: 600;
   text-transform: uppercase;
 }
@@ -191,22 +182,22 @@ body.brochure-page-body {
 .sidebar-nav__link:hover {
   color: #FFFFFF;
   background-color: rgba(255, 255, 255, 0.05);
-  border-left-color: var(--nk-gold);
+  border-left-color: #F5B400;
 }
 
 .sidebar-nav__link:hover .sidebar-nav__num {
-  color: var(--nk-gold);
+  color: #F5B400;
 }
 
 .sidebar-nav__link.active {
   color: #FFFFFF;
-  background: linear-gradient(90deg, rgba(179, 135, 67, 0.18) 0%, rgba(179, 135, 67, 0.02) 100%);
-  border-left-color: var(--nk-gold);
+  background: linear-gradient(90deg, rgba(163,20,26, 0.18) 0%, rgba(163,20,26, 0.02) 100%);
+  border-left-color: #F5B400;
   font-weight: 600;
 }
 
 .sidebar-nav__link.active .sidebar-nav__num {
-  color: var(--nk-gold);
+  color: #F5B400;
 }
 
 /* Sidebar Footer Actions */
@@ -267,15 +258,15 @@ body.brochure-page-body {
 }
 
 .sidebar-action-btn--primary {
-  background-color: var(--nk-gold);
-  color: #FFFFFF;
-  box-shadow: 0 4px 14px var(--nk-gold-glow);
+  background-color: #F5B400;
+  color: #1C1917;
+  box-shadow: 0 4px 14px rgba(245,180,0,0.3);
 }
 
 .sidebar-action-btn--primary:hover {
-  background-color: var(--nk-gold-hover);
+  background-color: #FFC933;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(179, 135, 67, 0.4);
+  box-shadow: 0 6px 18px rgba(163,20,26, 0.4);
 }
 
 .sidebar-action-btn--outline {
@@ -526,7 +517,7 @@ body.brochure-page-body {
   position: absolute;
   top: 1.2rem;
   left: 1.2rem;
-  background-color: rgba(28, 30, 29, 0.85);
+  background-color: rgba(20,12,10, 0.85);
   backdrop-filter: blur(8px);
   color: #FFFFFF;
   padding: 0.4rem 0.9rem;
@@ -757,7 +748,7 @@ body.brochure-page-body {
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.1);
-  background-color: #FAFAFA;
+  background-color: #FFFDF8;
   margin-bottom: 1.8rem;
   cursor: pointer;
 }
@@ -779,7 +770,7 @@ body.brochure-page-body {
   position: absolute;
   bottom: 1rem;
   right: 1rem;
-  background-color: rgba(28, 30, 29, 0.8);
+  background-color: rgba(20,12,10, 0.8);
   backdrop-filter: blur(6px);
   color: #FFFFFF;
   padding: 0.45rem 0.85rem;
@@ -1269,7 +1260,7 @@ body.brochure-page-body {
 .lightbox-modal {
   position: fixed;
   inset: 0;
-  background-color: rgba(10, 12, 14, 0.92);
+  background-color: rgba(20,12,10, 0.92);
   backdrop-filter: blur(12px);
   z-index: 1100;
   display: flex;

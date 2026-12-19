@@ -10,33 +10,24 @@
    ========================================================== */
 
 :root {
-  /* Signature Venkatesh Color Palette */
-  --vk-maroon:          #8C1518;
-  --vk-maroon-hover:    #A31B20;
-  --vk-maroon-dark:     #680D10;
-  --vk-maroon-glow:     rgba(140, 21, 24, 0.28);
-  --vk-maroon-light:    rgba(140, 21, 24, 0.08);
-
-  --vk-taupe:           #C4BCBA;
-  --vk-taupe-light:     #E5DFDE;
-  --vk-taupe-mist:      #F7F4F3;
-  --vk-taupe-surface:   #EFEAE8;
-
-  --vk-charcoal-dark:   #181515;
-  --vk-charcoal-side:   #221E1E;
-  --vk-charcoal-card:   #2C2727;
-  --vk-charcoal-border: rgba(196, 188, 186, 0.22);
-
-  --vk-gold:            #C8A97E;
-  --vk-gold-light:      rgba(200, 169, 126, 0.15);
-
-  --vk-slate:           #383232;
-  --vk-muted:           #685E5D;
-  --vk-white:           #FFFFFF;
-
-  /* Typography & Dimensions */
-  --serif:              'Cormorant Garamond', Georgia, serif;
-  --sans:               'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+  --vk-maroon: #A3141A;
+  --vk-maroon-hover: #7E0F14;
+  --vk-maroon-dark: #5E0B0F;
+  --vk-maroon-glow: rgba(163,20,26,0.28);
+  --vk-maroon-light: rgba(163,20,26,0.08);
+  --vk-taupe: #D9CDB8;
+  --vk-taupe-light: #EFE5D4;
+  --vk-taupe-mist: #F6EFE3;
+  --vk-taupe-surface: #F1E8D8;
+  --vk-charcoal-dark: #5E0B0F;
+  --vk-charcoal-side: #7E0F14;
+  --vk-charcoal-card: #8C1218;
+  --vk-charcoal-border: rgba(255,255,255,0.18);
+  --vk-gold: #F5B400;
+  --vk-gold-light: rgba(245,180,0,0.15);
+  --vk-slate: #2B2623;
+  --vk-muted: #5E554E;
+  --vk-white: #FFFFFF;
   --sidebar-w:          290px;
 }
 
@@ -99,12 +90,12 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  border-right: 1px solid rgba(196, 188, 186, 0.15);
+  border-right: 1px solid rgba(228,217,196, 0.15);
   z-index: 200;
   overflow-y: auto;
-  box-shadow: 4px 0 25px rgba(24, 21, 21, 0.5);
+  box-shadow: 4px 0 25px rgba(20,12,10, 0.5);
   scrollbar-width: thin;
-  scrollbar-color: rgba(196, 188, 186, 0.3) transparent;
+  scrollbar-color: rgba(228,217,196, 0.3) transparent;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -112,7 +103,7 @@ button {
   width: 5px;
 }
 .brochure-sidebar::-webkit-scrollbar-thumb {
-  background: rgba(196, 188, 186, 0.3);
+  background: rgba(228,217,196, 0.3);
   border-radius: 4px;
 }
 
@@ -223,8 +214,8 @@ button {
 .sidebar-nav__link.active {
   color: #FFFFFF;
   font-weight: 600;
-  background: linear-gradient(90deg, rgba(140, 21, 24, 0.4) 0%, rgba(140, 21, 24, 0.06) 100%);
-  border-left-color: var(--vk-maroon);
+  background: linear-gradient(90deg, rgba(163,20,26, 0.4) 0%, rgba(163,20,26, 0.06) 100%);
+  border-left-color: #F5B400;
 }
 .sidebar-nav__link.active .sidebar-nav__num {
   color: #FFFFFF;
@@ -247,19 +238,19 @@ button {
   justify-content: center;
   gap: 8px;
   padding: 11px 16px;
-  background: var(--vk-maroon);
+  background: #F5B400;
   color: #FFFFFF;
   font-size: 0.84rem;
   font-weight: 600;
   border-radius: 6px;
   letter-spacing: 0.03em;
-  box-shadow: 0 4px 12px var(--vk-maroon-glow);
+  box-shadow: 0 4px 12px rgba(245,180,0,0.3);
   transition: all 0.25s ease;
 }
 .sidebar-btn-download:hover {
-  background: var(--vk-maroon-hover);
+  background: #FFC933;
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px var(--vk-maroon-glow);
+  box-shadow: 0 6px 16px rgba(245,180,0,0.3);
 }
 
 .sidebar-btn-secondary {
@@ -466,7 +457,7 @@ button {
 .hero-gradient-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(24, 21, 21, 0.35) 0%, rgba(24, 21, 21, 0.75) 55%, rgba(24, 21, 21, 0.95) 100%);
+  background: linear-gradient(180deg, rgba(20,12,10, 0.35) 0%, rgba(20,12,10, 0.75) 55%, rgba(20,12,10, 0.95) 100%);
   z-index: 2;
 }
 
@@ -483,7 +474,7 @@ button {
   align-items: center;
   gap: 10px;
   padding: 7px 18px;
-  background: rgba(140, 21, 24, 0.88);
+  background: rgba(163,20,26, 0.88);
   color: #FFFFFF;
   border-radius: 30px;
   font-size: 0.8rem;
@@ -590,7 +581,7 @@ button {
   grid-template-columns: repeat(4, 1fr);
   background: #FFFFFF;
   border-radius: 12px;
-  box-shadow: 0 8px 30px rgba(24, 21, 21, 0.08);
+  box-shadow: 0 8px 30px rgba(20,12,10, 0.08);
   margin-top: -40px;
   position: relative;
   z-index: 10;
@@ -670,7 +661,7 @@ button {
   border-radius: 12px;
   padding: 35px 30px;
   border: 1px solid var(--vk-charcoal-border);
-  box-shadow: 0 12px 35px rgba(24, 21, 21, 0.25);
+  box-shadow: 0 12px 35px rgba(20,12,10, 0.25);
 }
 
 .legacy-badge {
@@ -729,7 +720,7 @@ button {
   transition: all 0.2s ease;
 }
 .plan-tab-btn:hover {
-  background: rgba(140, 21, 24, 0.1);
+  background: rgba(163,20,26, 0.1);
   color: var(--vk-maroon);
 }
 .plan-tab-btn.active {
@@ -755,7 +746,7 @@ button {
 
 .plan-image-box {
   position: relative;
-  background: #FAFAFA;
+  background: #FFFDF8;
   border-radius: 10px;
   padding: 15px;
   border: 1px solid rgba(0, 0, 0, 0.08);
@@ -776,7 +767,7 @@ button {
   position: absolute;
   bottom: 14px;
   right: 14px;
-  background: rgba(24, 21, 21, 0.8);
+  background: rgba(20,12,10, 0.8);
   color: #FFFFFF;
   padding: 6px 12px;
   border-radius: 20px;
@@ -817,7 +808,7 @@ button {
   font-weight: 600;
 }
 .room-schedule-table tr:hover td {
-  background: rgba(239, 234, 232, 0.5);
+  background: rgba(228,217,196, 0.5);
 }
 
 /* ----------------------------------------------------------
@@ -1187,7 +1178,7 @@ button {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(18, 15, 15, 0.85);
+  background: rgba(20,12,10, 0.85);
   backdrop-filter: blur(6px);
   z-index: 1000;
   align-items: center;
@@ -1262,7 +1253,7 @@ button {
 .form-group textarea {
   padding: 10px 14px;
   border-radius: 6px;
-  border: 1px solid #D5DDD7;
+  border: 1px solid #E4D9C4;
   font-family: inherit;
   font-size: 0.92rem;
   outline: none;

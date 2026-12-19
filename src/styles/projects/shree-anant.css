@@ -1,9 +1,9 @@
 /* ==========================================================
    SHREEYOG BUILDERS — SHREE ANANT INTERACTIVE DIGITAL BROCHURE
    Architectural Presentation & Left-Side Navigation System
-   Color Palette: Deep Slate Charcoal (#1A1D1E, #232729),
-                  Royal Saffron Orange (#F15A24, #D94A17, #FF6E38),
-                  Warm Architectural Ivory (#F8F7F4),
+   Color Palette: Deep Slate Charcoal (#7E0F14, #7E0F14),
+                  Royal Saffron Orange (#A3141A, #7E0F14, #F5B400),
+                  Warm Architectural Ivory (#FFFDF8),
                   and Crisp Alabaster White (#FFFFFF)
    ========================================================== */
 
@@ -12,39 +12,37 @@
    ---------------------------------------------------------- */
 :root {
   /* Signature Anant Slate Charcoal Palette */
-  --nk-charcoal-darkest:  #141617;
-  --nk-charcoal-sidebar:  #1A1D1E;
-  --nk-charcoal-deep:     #232729;
-  --nk-charcoal-primary:  #2F3438;
-  --nk-charcoal-medium:   #3D4347;
-  --nk-charcoal-soft:     #6A7278;
-  --nk-charcoal-mist:     #F4F5F6;
-  --nk-charcoal-surface:  #EAECEE;
-  --nk-charcoal-border:   rgba(47, 52, 56, 0.22);
-  --nk-charcoal-border-light: rgba(47, 52, 56, 0.12);
+  --nk-charcoal-darkest:  #5E0A0E;
+  --nk-charcoal-sidebar:  #7E0F14;
+  --nk-charcoal-deep:     #8E1319;
+  --nk-charcoal-primary:  #8F4A3F;
+  --nk-charcoal-medium:   #8F4A3F;
+  --nk-charcoal-soft:     #8F4A3F;
+  --nk-charcoal-mist:     #FFFDF8;
+  --nk-charcoal-surface:  #F6EFE3;
+  --nk-charcoal-border:   rgba(28, 25, 23, 0.18);
+  --nk-charcoal-border-light: rgba(28, 25, 23, 0.10);
 
   /* Signature Royal Saffron Orange (Logo Accent) */
-  --nk-saffron:           #F15A24;
-  --nk-saffron-hover:     #D94A17;
-  --nk-saffron-dark:      #B83B0E;
-  --nk-saffron-glow:      rgba(241, 90, 36, 0.28);
-  --nk-saffron-light:     rgba(241, 90, 36, 0.08);
+  --nk-saffron:           #A3141A;
+  --nk-saffron-hover:     #7E0F14;
+  --nk-saffron-dark:      #7E0F14;
+  --nk-saffron-glow:      rgba(163, 20, 26, 0.22);
+  --nk-saffron-light:     rgba(163, 20, 26, 0.07);
 
   /* Gold / Amber Secondary Accent */
-  --nk-amber:             #D48B38;
-  --nk-amber-hover:       #B87326;
-  --nk-amber-glow:        rgba(212, 139, 56, 0.25);
+  --nk-amber:             #F5B400;
+  --nk-amber-hover:       #7E0F14;
+  --nk-amber-glow:        rgba(163, 20, 26, 0.22);
 
   /* High-Contrast Neutrals */
-  --nk-charcoal:          #1A1D1E;
-  --nk-slate:             #2E3336;
-  --nk-muted:             #60686E;
-  --nk-cream:             #F8F7F4;
+  --nk-charcoal:          #1C1917;
+  --nk-slate:             #3A332E;
+  --nk-muted:             #5F564F;
+  --nk-cream:             #FFFDF8;
   --nk-white:             #FFFFFF;
 
   /* Typography */
-  --serif:                'Cormorant Garamond', Georgia, serif;
-  --sans:                 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
   --sidebar-w:            290px;
 }
 
@@ -150,7 +148,7 @@ body.brochure-page-body {
 .sidebar-developer {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
-  color: var(--nk-saffron);
+  color: #F5B400;
   font-weight: 600;
   text-transform: uppercase;
 }
@@ -194,22 +192,22 @@ body.brochure-page-body {
 .sidebar-nav__link:hover {
   color: #FFFFFF;
   background-color: rgba(255, 255, 255, 0.05);
-  border-left-color: var(--nk-saffron);
+  border-left-color: #F5B400;
 }
 
 .sidebar-nav__link:hover .sidebar-nav__num {
-  color: var(--nk-saffron);
+  color: #F5B400;
 }
 
 .sidebar-nav__link.active {
   color: #FFFFFF;
-  background: linear-gradient(90deg, rgba(241, 90, 36, 0.18) 0%, rgba(241, 90, 36, 0.02) 100%);
-  border-left-color: var(--nk-saffron);
+  background: linear-gradient(90deg, rgba(163, 20, 26, 0.18) 0%, rgba(163, 20, 26, 0.02) 100%);
+  border-left-color: #F5B400;
   font-weight: 600;
 }
 
 .sidebar-nav__link.active .sidebar-nav__num {
-  color: var(--nk-saffron);
+  color: #F5B400;
 }
 
 /* Sidebar Footer Actions */
@@ -278,7 +276,7 @@ body.brochure-page-body {
 .sidebar-action-btn--primary:hover {
   background-color: var(--nk-saffron-hover);
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(241, 90, 36, 0.4);
+  box-shadow: 0 6px 18px rgba(163, 20, 26, 0.4);
 }
 
 .sidebar-action-btn--outline {
@@ -529,7 +527,7 @@ body.brochure-page-body {
   position: absolute;
   top: 1.2rem;
   left: 1.2rem;
-  background-color: rgba(26, 29, 30, 0.85);
+  background-color: rgba(20, 12, 10, 0.85);
   backdrop-filter: blur(8px);
   color: #FFFFFF;
   padding: 0.4rem 0.9rem;
@@ -760,7 +758,7 @@ body.brochure-page-body {
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.1);
-  background-color: #FAFAFA;
+  background-color: #FFFDF8;
   margin-bottom: 1.8rem;
   cursor: pointer;
 }
@@ -782,7 +780,7 @@ body.brochure-page-body {
   position: absolute;
   bottom: 1rem;
   right: 1rem;
-  background-color: rgba(26, 29, 30, 0.8);
+  background-color: rgba(20, 12, 10, 0.8);
   backdrop-filter: blur(6px);
   color: #FFFFFF;
   padding: 0.45rem 0.85rem;
@@ -1272,7 +1270,7 @@ body.brochure-page-body {
 .lightbox-modal {
   position: fixed;
   inset: 0;
-  background-color: rgba(10, 12, 14, 0.92);
+  background-color: rgba(20, 12, 10, 0.92);
   backdrop-filter: blur(12px);
   z-index: 1100;
   display: flex;

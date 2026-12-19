@@ -4738,3 +4738,13 @@ input::placeholder, textarea::placeholder {
   .nav__desktop-menu { display: none; }
   .nav .nav__contact-btn { padding: 0 1rem; }
 }
+
+/* Contact button is always visible in the navbar (overrides the old "phones use the drawer" rule) */
+nav.nav.nav .nav__right .nav__contact-btn { display: inline-flex !important; visibility: visible !important; opacity: 1 !important; background: #A3141A !important; color: #FFFDF8 !important; border: 1.5px solid #A3141A !important; text-shadow: none !important; }
+nav.nav.nav .nav__right .nav__contact-btn:hover, nav.nav.nav .nav__right .nav__contact-btn:focus-visible { background: #F5B400 !important; border-color: #F5B400 !important; color: #1C1917 !important; }
+nav.nav.nav .nav__right { display: flex !important; }
+nav.nav.nav.nav--over-light { background: #FFFFFF !important; }
+@media (max-width: 767.98px) {
+  nav.nav.nav .nav__right .nav__contact-btn { min-height: 40px; padding: 0 .85rem !important; font-size: .62rem !important; letter-spacing: .1em !important; }
+  nav.nav.nav .nav__right .nav__contact-btn svg { display: none; }
+}

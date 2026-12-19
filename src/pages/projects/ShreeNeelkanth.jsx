@@ -19,7 +19,7 @@ function ShreeNeelkanthContent() {
         </button>
         <div className="sidebar-branding">
           <div className="sidebar-logo-card">
-            <img src="/projects/neelkanth-brochure/assets/images/neelkanth-logo.webp" alt={"Shree Neelkanth — 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={821} height={319} />
+            <img decoding="async" loading="lazy" src="/projects/neelkanth-brochure/assets/images/neelkanth-logo.webp" alt={"Shree Neelkanth — 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={821} height={319} />
           </div>
           <div className="sidebar-location">Rajiv Nagar, Nashik</div>
           <div className="sidebar-developer">{"Kale B. M. Builders & Land Developers"}</div>
@@ -133,7 +133,7 @@ function ShreeNeelkanthContent() {
             {' '}
             <span>Menu</span>
           </button>
-          <img src="/projects/neelkanth-brochure/assets/images/neelkanth-logo.webp" alt="Shree Neelkanth" className="mobile-header-logo-img" width={821} height={319} />
+          <img decoding="async" loading="lazy" src="/projects/neelkanth-brochure/assets/images/neelkanth-logo.webp" alt="Shree Neelkanth" className="mobile-header-logo-img" width={821} height={319} />
           <div className="mobile-header-actions">
             <a href="/projects/neelkanth-brochure/brochure.pdf" download="Shri-Neelkanth-Project-Brochure.pdf" className="mobile-header-btn-pdf">{' '}PDF{' '}</a>
           </div>
@@ -262,7 +262,7 @@ function ShreeNeelkanthContent() {
           <div className="brochure-container">
             <div className="neelkanth-overview__grid">
               <div className="neelkanth-overview__image-card">
-                <img src="/projects/neelkanth-brochure/assets/images/pages/page-6.webp" alt="Shree Neelkanth 3D Elevation Perspective Rendering" className="neelkanth-overview__img" loading="lazy" width={1215} height={1215} />
+                <img decoding="async" src="/projects/neelkanth-brochure/assets/images/pages/page-6.webp" alt="Shree Neelkanth 3D Elevation Perspective Rendering" className="neelkanth-overview__img" loading="lazy" width={1215} height={1215} />
                 <button type="button" className="neelkanth-overview__zoom-badge" data-lightbox-src="/projects/neelkanth-brochure/assets/images/pages/page-6.webp" data-lightbox-caption="Shree Neelkanth — Architectural 3D Elevation Rendering">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <circle cx="11" cy="11" r="8" />
@@ -717,7 +717,7 @@ function ShreeNeelkanthContent() {
                   </button>
                 </div>
                 <div className="plan-img-wrap" data-lightbox-src="/projects/neelkanth-brochure/assets/images/spread-4.webp" data-lightbox-caption="Shree Neelkanth — Ground Floor Plan">
-                  <img src="/projects/neelkanth-brochure/assets/images/spread-4.webp" alt="Shree Neelkanth Ground Floor Plan Layout" loading="lazy" width={2430} height={1215} />
+                  <img decoding="async" src="/projects/neelkanth-brochure/assets/images/spread-4.webp" alt="Shree Neelkanth Ground Floor Plan Layout" loading="lazy" width={2430} height={1215} />
                 </div>
                 <div className="plan-highlights-bar">
                   <div className="plan-highlight-item">
@@ -756,7 +756,7 @@ function ShreeNeelkanthContent() {
                   </button>
                 </div>
                 <div className="plan-img-wrap" data-lightbox-src="/projects/neelkanth-brochure/assets/images/spread-5.webp" data-lightbox-caption="Shree Neelkanth — Typical Floor Plan 1st to 6th Floor">
-                  <img src="/projects/neelkanth-brochure/assets/images/spread-5.webp" alt="Shree Neelkanth Typical Floor Plan (First to Sixth Floor)" loading="lazy" width={2430} height={1215} />
+                  <img decoding="async" src="/projects/neelkanth-brochure/assets/images/spread-5.webp" alt="Shree Neelkanth Typical Floor Plan (First to Sixth Floor)" loading="lazy" width={2430} height={1215} />
                 </div>
                 <div className="plan-highlights-bar">
                   <div className="plan-highlight-item">
@@ -795,7 +795,7 @@ function ShreeNeelkanthContent() {
               <p className="brochure-description">{' '}A serene sanctuary perched above the city with 5 dedicated recreational zones designed for wellness, morning workouts, yoga, and community gatherings.{' '}</p>
             </div>
             <div className="neelkanth-terrace__hero-card">
-              <img src="/projects/neelkanth-brochure/assets/images/spread-7.webp" alt="Shree Neelkanth Panoramic 3D Terrace View Rendering" className="neelkanth-terrace__img" loading="lazy" width={2430} height={1215} />
+              <img decoding="async" src="/projects/neelkanth-brochure/assets/images/spread-7.webp" alt="Shree Neelkanth Panoramic 3D Terrace View Rendering" className="neelkanth-terrace__img" loading="lazy" width={2430} height={1215} />
               <div className="neelkanth-terrace__badge-overlay">
                 <span>Rooftop Horizon • 5 Dedicated Zones</span>
               </div>
@@ -866,7 +866,7 @@ function ShreeNeelkanthContent() {
             <div className="unit-panel active" data-unit-panel="2bhk">
               <div className="unit-showcase-grid">
                 <div className="unit-media-card">
-                  <img src="/projects/neelkanth-brochure/assets/images/pages/page-15.webp" alt="2 BHK Flat Axonometric 3D Cut Section View" className="unit-media-card__img" loading="lazy" width={1215} height={1215} />
+                  <img decoding="async" src="/projects/neelkanth-brochure/assets/images/pages/page-15.webp" alt="2 BHK Flat Axonometric 3D Cut Section View" className="unit-media-card__img" loading="lazy" width={1215} height={1215} />
                   <button type="button" className="plan-btn-inspect" style={{ position: "absolute", bottom: "1.5rem", right: "1.5rem" }} data-lightbox-src="/projects/neelkanth-brochure/assets/images/pages/page-15.webp" data-lightbox-caption={"Shree Neelkanth — 2 BHK Flat Unit Plan & 3D Axonometric View"}>
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -939,7 +939,7 @@ function ShreeNeelkanthContent() {
             <div className="unit-panel" data-unit-panel="3bhk">
               <div className="unit-showcase-grid">
                 <div className="unit-media-card">
-                  <img src="/projects/neelkanth-brochure/assets/images/pages/page-16.webp" alt="3 BHK Flat Axonometric 3D Cut Section View" className="unit-media-card__img" loading="lazy" width={1215} height={1215} />
+                  <img decoding="async" src="/projects/neelkanth-brochure/assets/images/pages/page-16.webp" alt="3 BHK Flat Axonometric 3D Cut Section View" className="unit-media-card__img" loading="lazy" width={1215} height={1215} />
                   <button type="button" className="plan-btn-inspect" style={{ position: "absolute", bottom: "1.5rem", right: "1.5rem" }} data-lightbox-src="/projects/neelkanth-brochure/assets/images/pages/page-16.webp" data-lightbox-caption={"Shree Neelkanth — 3 BHK Flat Unit Plan & 3D Axonometric View"}>
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1031,7 +1031,7 @@ function ShreeNeelkanthContent() {
             </div>
             <div className="neelkanth-location__grid">
               <div className="location-map-wrap">
-                <img src="/projects/neelkanth-brochure/assets/images/pages/page-11.webp" alt={"Shree Neelkanth Location Plan & Connectivity Map"} className="location-map-img" loading="lazy" width={1215} height={1215} />
+                <img decoding="async" src="/projects/neelkanth-brochure/assets/images/pages/page-11.webp" alt={"Shree Neelkanth Location Plan & Connectivity Map"} className="location-map-img" loading="lazy" width={1215} height={1215} />
                 <button type="button" className="plan-btn-inspect" style={{ position: "absolute", bottom: "1.5rem", right: "1.5rem" }} data-lightbox-src="/projects/neelkanth-brochure/assets/images/pages/page-11.webp" data-lightbox-caption="Shree Neelkanth — Official Location Plan Map">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <circle cx="11" cy="11" r="8" />

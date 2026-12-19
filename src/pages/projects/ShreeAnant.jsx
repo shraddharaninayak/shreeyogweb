@@ -19,7 +19,7 @@ function ShreeAnantContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Anant — Return to Overview">
-            <img src="/projects/anant-brochure/assets/logo.webp" alt={"Shree Anant 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={932} height={509} />
+            <img decoding="async" loading="lazy" src="/projects/anant-brochure/assets/logo.webp" alt={"Shree Anant 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={932} height={509} />
           </a>
           <div className="sidebar-location">Indira Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>

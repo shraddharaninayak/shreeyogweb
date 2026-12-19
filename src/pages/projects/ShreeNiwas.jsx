@@ -19,7 +19,7 @@ function ShreeNiwasContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Niwas — Return to Overview">
-            <img src="/projects/niwas-brochure/assets/logo.webp" alt={"Shree Niwas 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={831} height={383} />
+            <img decoding="async" loading="lazy" src="/projects/niwas-brochure/assets/logo.webp" alt={"Shree Niwas 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={831} height={383} />
           </a>
           <div className="sidebar-location">Indira Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>

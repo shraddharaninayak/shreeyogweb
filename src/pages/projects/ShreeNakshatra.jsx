@@ -20,7 +20,7 @@ function ShreeNakshatraContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Nakshatra Apartment — Return to Overview">
-            <img src="/projects/shree-nakshatra/assets/logo.webp" alt="Shree Nakshatra Apartment 2 BHK Apartment" className="sidebar-logo-img" width={852} height={327} />
+            <img decoding="async" loading="lazy" src="/projects/shree-nakshatra/assets/logo.webp" alt="Shree Nakshatra Apartment 2 BHK Apartment" className="sidebar-logo-img" width={852} height={327} />
           </a>
           <div className="sidebar-location">Takali Road, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -697,7 +697,7 @@ function ShreeNakshatraContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-nakshatra/assets/images/page-1.webp" data-zoom-alt="Shree Nakshatra Brochure Page 1">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nakshatra/assets/images/page-1.webp" alt="Brochure Page 1 Spread" loading="lazy" width={2880} height={1095} />
+                  <img decoding="async" src="/projects/shree-nakshatra/assets/images/page-1.webp" alt="Brochure Page 1 Spread" loading="lazy" width={2880} height={1095} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -717,7 +717,7 @@ function ShreeNakshatraContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nakshatra/assets/images/page-2.webp" data-zoom-alt="Shree Nakshatra Brochure Page 2">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nakshatra/assets/images/page-2.webp" alt="Brochure Page 2 Spread" loading="lazy" width={2880} height={1095} />
+                  <img decoding="async" src="/projects/shree-nakshatra/assets/images/page-2.webp" alt="Brochure Page 2 Spread" loading="lazy" width={2880} height={1095} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -737,7 +737,7 @@ function ShreeNakshatraContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nakshatra/assets/images/page-3.webp" data-zoom-alt="Shree Nakshatra Brochure Page 3">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nakshatra/assets/images/page-3.webp" alt="Brochure Page 3 Spread" loading="lazy" width={2880} height={1095} />
+                  <img decoding="async" src="/projects/shree-nakshatra/assets/images/page-3.webp" alt="Brochure Page 3 Spread" loading="lazy" width={2880} height={1095} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -757,7 +757,7 @@ function ShreeNakshatraContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nakshatra/assets/images/page-4.webp" data-zoom-alt="Shree Nakshatra Brochure Page 4">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nakshatra/assets/images/page-4.webp" alt="Brochure Page 4 Spread" loading="lazy" width={2880} height={1095} />
+                  <img decoding="async" src="/projects/shree-nakshatra/assets/images/page-4.webp" alt="Brochure Page 4 Spread" loading="lazy" width={2880} height={1095} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -777,7 +777,7 @@ function ShreeNakshatraContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nakshatra/assets/images/elevation.webp" data-zoom-alt="Shree Nakshatra Master Elevation">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nakshatra/assets/images/elevation.webp" alt="Delivered Landmark Architectural Render" loading="lazy" width={999} height={636} />
+                  <img decoding="async" src="/projects/shree-nakshatra/assets/images/elevation.webp" alt="Delivered Landmark Architectural Render" loading="lazy" width={999} height={636} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -797,7 +797,7 @@ function ShreeNakshatraContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nakshatra/assets/images/elevation-real.webp" data-zoom-alt="Shree Nakshatra Real Photo">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nakshatra/assets/images/elevation-real.webp" alt="Delivered Landmark Photograph" loading="lazy" width={600} height={459} />
+                  <img decoding="async" src="/projects/shree-nakshatra/assets/images/elevation-real.webp" alt="Delivered Landmark Photograph" loading="lazy" width={600} height={459} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1055,7 +1055,7 @@ function ShreeNakshatraContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-nakshatra/assets/logo.webp" alt="Shree Nakshatra Apartment" className="footer-logo-img" width={852} height={327} />
+                <img decoding="async" loading="lazy" src="/projects/shree-nakshatra/assets/logo.webp" alt="Shree Nakshatra Apartment" className="footer-logo-img" width={852} height={327} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 BHK Premium Residences by Shreeyog Builders & Land Developers near IT Park, Takali Road, Bhabha Nagar, Nashik."}{' '}</p>
               </div>
               <div className="footer-nav-col">

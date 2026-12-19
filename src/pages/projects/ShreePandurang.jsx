@@ -19,7 +19,7 @@ function ShreePandurangContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Pandurang • Return to Overview">
-            <img src="/projects/pandurang-brochure/assets/logo.webp" alt={"Shree Pandurang 2 & 3 BHK Luxurious Homes"} className="sidebar-logo-img" width={821} height={325} />
+            <img decoding="async" loading="lazy" src="/projects/pandurang-brochure/assets/logo.webp" alt={"Shree Pandurang 2 & 3 BHK Luxurious Homes"} className="sidebar-logo-img" width={821} height={325} />
           </a>
           <div className="sidebar-location">Opp. Podar School, Tapovan Rd, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>
@@ -123,7 +123,7 @@ function ShreePandurangContent() {
       <div className="sidebar-backdrop" id="sidebarBackdrop"></div>
       <div className="mobile-brochure-bar">
         <div className="mobile-bar-brand">
-          <img src="/projects/pandurang-brochure/assets/logo-transparent.webp" alt="Shree Pandurang" className="mobile-bar-logo" width={821} height={325} />
+          <img decoding="async" loading="lazy" src="/projects/pandurang-brochure/assets/logo-transparent.webp" alt="Shree Pandurang" className="mobile-bar-logo" width={821} height={325} />
           <div className="mobile-bar-title">
             {' '}Shree Pandurang{' '}
             <span>{"2 & 3 BHK Homes"}</span>

@@ -96,7 +96,7 @@ export default function Testimonials() {
                       <div className="testimonial-slide__grid">
                         <div className="testimonial-slide__media-wrap">
                           <button type="button" className="testimonial-video-card" data-play-index={i} aria-label={`Play video testimonial by ${t.name}`} onClick={() => openVideo(i)}>
-                            <img src={t.thumbnail} alt={`${t.name} Video Testimonial Preview`} className="testimonial-video-card__thumb" style={{ objectPosition: thumbPos }} />
+                            <img decoding="async" loading="lazy" src={t.thumbnail} alt={`${t.name} Video Testimonial Preview`} className="testimonial-video-card__thumb" style={{ objectPosition: thumbPos }} />
                             <span className="testimonial-video-card__scrim" aria-hidden="true"></span>
                             <span className="testimonial-play-btn" aria-hidden="true">
                               <svg className="testimonial-play-btn__icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
@@ -122,7 +122,7 @@ export default function Testimonials() {
                           <div className="testimonial-slide__profile">
                             <div className="testimonial-slide__avatar" aria-hidden="true">
                               {t.thumbnail ? (
-                                <img src={t.thumbnail} alt={t.name} style={{ objectPosition: avatarPos }} />
+                                <img decoding="async" loading="lazy" src={t.thumbnail} alt={t.name} style={{ objectPosition: avatarPos }} />
                               ) : (
                                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--color-sand)" strokeWidth="1.2">
                                   <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />

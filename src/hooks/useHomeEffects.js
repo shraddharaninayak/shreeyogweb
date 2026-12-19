@@ -15,7 +15,7 @@ function heroVideoEffect() {
   if (!heroSection) return undefined;
   if (!heroVideo) { heroSection.classList.add('loaded'); return undefined; }
 
-  const START_TIME = 18;
+  const START_TIME = 0;
   let hasSeekedToStart = false;
   let isLooping = false;
   const timers = [];

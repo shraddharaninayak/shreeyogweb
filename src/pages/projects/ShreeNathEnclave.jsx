@@ -19,7 +19,7 @@ function ShreeNathEnclaveContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Nath Enclave — Return to Overview">
-            <img src="/projects/shree-nath-enclave/assets/logo.webp" alt="Shree Nath Enclave Office Spaces" className="sidebar-logo-img" width={180} height={128} />
+            <img decoding="async" loading="lazy" src="/projects/shree-nath-enclave/assets/logo.webp" alt="Shree Nath Enclave Office Spaces" className="sidebar-logo-img" width={180} height={128} />
           </a>
           <div className="sidebar-location">Behind Archit Centre, Mumbai Naka, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>

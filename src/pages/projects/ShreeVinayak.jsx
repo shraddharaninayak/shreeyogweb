@@ -14,7 +14,7 @@ function ShreeVinayakContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-vinayak/assets/logo-light.webp" alt="Shree Vinayak Logo" className="sidebar-logo-img" width={868} height={469} />
+            <img decoding="async" loading="lazy" src="/projects/shree-vinayak/assets/logo-light.webp" alt="Shree Vinayak Logo" className="sidebar-logo-img" width={868} height={469} />
           </div>
           <div className="sidebar-location-sub">Indira Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -954,7 +954,7 @@ function ShreeVinayakContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-vinayak/assets/images/page-1.webp" data-zoom-alt="Shree Vinayak Brochure Page 01 - Front Cover">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vinayak/assets/images/page-1.webp" alt="Shree Vinayak Official Front Cover" loading="lazy" width={2750} height={2125} />
+                  <img decoding="async" src="/projects/shree-vinayak/assets/images/page-1.webp" alt="Shree Vinayak Official Front Cover" loading="lazy" width={2750} height={2125} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -974,7 +974,7 @@ function ShreeVinayakContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vinayak/assets/images/page-2.webp" data-zoom-alt={"Shree Vinayak Brochure Page 02 - Legacy, Specs & 3D Perspective"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vinayak/assets/images/page-2.webp" alt="Shree Vinayak Legacy, Specs and Elevation Spread" loading="lazy" width={2880} height={1113} />
+                  <img decoding="async" src="/projects/shree-vinayak/assets/images/page-2.webp" alt="Shree Vinayak Legacy, Specs and Elevation Spread" loading="lazy" width={2880} height={1113} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -994,7 +994,7 @@ function ShreeVinayakContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vinayak/assets/images/page-3.webp" data-zoom-alt={"Shree Vinayak Brochure Page 03 - Ground & Stilt/1st Floor Plans"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vinayak/assets/images/page-3.webp" alt="Shree Vinayak Ground Stilt and 1st Floor Plans" loading="lazy" width={2880} height={1113} />
+                  <img decoding="async" src="/projects/shree-vinayak/assets/images/page-3.webp" alt="Shree Vinayak Ground Stilt and 1st Floor Plans" loading="lazy" width={2880} height={1113} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1014,7 +1014,7 @@ function ShreeVinayakContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vinayak/assets/images/page-4.webp" data-zoom-alt={"Shree Vinayak Brochure Page 04 - Second & Third Floor Plans"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vinayak/assets/images/page-4.webp" alt="Shree Vinayak Second and Third Floor Plans" loading="lazy" width={2880} height={1113} />
+                  <img decoding="async" src="/projects/shree-vinayak/assets/images/page-4.webp" alt="Shree Vinayak Second and Third Floor Plans" loading="lazy" width={2880} height={1113} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1034,7 +1034,7 @@ function ShreeVinayakContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vinayak/assets/images/page-5.webp" data-zoom-alt={"Shree Vinayak Brochure Page 05 - Location Plan & Professional Team"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vinayak/assets/images/page-5.webp" alt="Shree Vinayak Location Map and Team Details" loading="lazy" width={2750} height={2125} />
+                  <img decoding="async" src="/projects/shree-vinayak/assets/images/page-5.webp" alt="Shree Vinayak Location Map and Team Details" loading="lazy" width={2750} height={2125} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1296,7 +1296,7 @@ function ShreeVinayakContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-vinayak/assets/logo-light.webp" alt="Shree Vinayak Logo" className="footer-logo-img" width={868} height={469} />
+                <img decoding="async" loading="lazy" src="/projects/shree-vinayak/assets/logo-light.webp" alt="Shree Vinayak Logo" className="footer-logo-img" width={868} height={469} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 & 3 BHK Luxurious Residences by Shreeyog Builders & Land Developers at Opp. LIC Colony, Indira Nagar, Nashik. RERA Reg. Delivered Landmark."}{' '}</p>
               </div>
               <div className="footer-nav-col">

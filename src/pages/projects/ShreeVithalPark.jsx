@@ -14,7 +14,7 @@ function ShreeVithalParkContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-vithal-park/assets/logo-light.webp" alt="Shree Vithal Park Logo" className="sidebar-logo-img" width={942} height={314} />
+            <img decoding="async" loading="lazy" src="/projects/shree-vithal-park/assets/logo-light.webp" alt="Shree Vithal Park Logo" className="sidebar-logo-img" width={942} height={314} />
           </div>
           <div className="sidebar-location-sub">Near Charvak Chowk, Indira Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -791,7 +791,7 @@ function ShreeVithalParkContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-vithal-park/assets/images/page-1.webp" data-zoom-alt="Shree Vithal Park Brochure Page 1">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vithal-park/assets/images/page-1.webp" alt="Shree Vithal Park Cover Page" loading="lazy" width={1916} height={1368} />
+                  <img decoding="async" src="/projects/shree-vithal-park/assets/images/page-1.webp" alt="Shree Vithal Park Cover Page" loading="lazy" width={1916} height={1368} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -811,7 +811,7 @@ function ShreeVithalParkContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vithal-park/assets/images/page-2.webp" data-zoom-alt="Shree Vithal Park Brochure Page 2">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vithal-park/assets/images/page-2.webp" alt={"Shree Vithal Park Elevation & Location Spread"} loading="lazy" width={2880} height={1040} />
+                  <img decoding="async" src="/projects/shree-vithal-park/assets/images/page-2.webp" alt={"Shree Vithal Park Elevation & Location Spread"} loading="lazy" width={2880} height={1040} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -831,7 +831,7 @@ function ShreeVithalParkContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vithal-park/assets/images/page-3.webp" data-zoom-alt="Shree Vithal Park Brochure Page 3">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vithal-park/assets/images/page-3.webp" alt={"Shree Vithal Park Parking & Stilt Floor Plans"} loading="lazy" width={2880} height={1052} />
+                  <img decoding="async" src="/projects/shree-vithal-park/assets/images/page-3.webp" alt={"Shree Vithal Park Parking & Stilt Floor Plans"} loading="lazy" width={2880} height={1052} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -851,7 +851,7 @@ function ShreeVithalParkContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vithal-park/assets/images/page-4.webp" data-zoom-alt="Shree Vithal Park Brochure Page 4">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vithal-park/assets/images/page-4.webp" alt={"Shree Vithal Park Typical Floor Plan & Specs"} loading="lazy" width={2880} height={1052} />
+                  <img decoding="async" src="/projects/shree-vithal-park/assets/images/page-4.webp" alt={"Shree Vithal Park Typical Floor Plan & Specs"} loading="lazy" width={2880} height={1052} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -871,7 +871,7 @@ function ShreeVithalParkContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vithal-park/assets/images/page-5.webp" data-zoom-alt="Shree Vithal Park Brochure Page 5">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vithal-park/assets/images/page-5.webp" alt="Shree Vithal Park Professional Team Spread" loading="lazy" width={1872} height={1368} />
+                  <img decoding="async" src="/projects/shree-vithal-park/assets/images/page-5.webp" alt="Shree Vithal Park Professional Team Spread" loading="lazy" width={1872} height={1368} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -891,7 +891,7 @@ function ShreeVithalParkContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vithal-park/assets/images/elevation.webp" data-zoom-alt="Shree Vithal Park Building Perspective">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vithal-park/assets/images/elevation.webp" alt="Shree Vithal Park Building Perspective" loading="lazy" width={2880} height={1619} />
+                  <img decoding="async" src="/projects/shree-vithal-park/assets/images/elevation.webp" alt="Shree Vithal Park Building Perspective" loading="lazy" width={2880} height={1619} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1130,7 +1130,7 @@ function ShreeVithalParkContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-vithal-park/assets/logo-light.webp" alt="Shree Vithal Park Logo" className="footer-logo-img" width={942} height={314} />
+                <img decoding="async" loading="lazy" src="/projects/shree-vithal-park/assets/logo-light.webp" alt="Shree Vithal Park Logo" className="footer-logo-img" width={942} height={314} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 & 3 BHK Luxurious Residences by Shreeyog Builders & Land Developers at Near Charvak Chowk, Indira Nagar, Nashik."}{' '}</p>
               </div>
               <div className="footer-nav-col">

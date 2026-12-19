@@ -19,7 +19,7 @@ function ShreeNandanContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Nandan • Return to Overview">
-            <img src="/projects/nandan-brochure/assets/nandan-logo.webp" alt={"SHREE Nandan - 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={956} height={426} />
+            <img decoding="async" loading="lazy" src="/projects/nandan-brochure/assets/nandan-logo.webp" alt={"SHREE Nandan - 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={956} height={426} />
           </a>
           <div className="sidebar-location">Near Trikoni Garden, Kathe Galli, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>
@@ -116,7 +116,7 @@ function ShreeNandanContent() {
       <div className="sidebar-backdrop" id="sidebarBackdrop"></div>
       <div className="mobile-brochure-bar">
         <div className="mobile-bar-brand">
-          <img src="/projects/nandan-brochure/assets/nandan-logo.webp" alt="Shree Nandan" className="mobile-bar-logo" width={956} height={426} />
+          <img decoding="async" loading="lazy" src="/projects/nandan-brochure/assets/nandan-logo.webp" alt="Shree Nandan" className="mobile-bar-logo" width={956} height={426} />
           <div className="mobile-bar-title">
             {' '}Shree Nandan{' '}
             <span>{"2 & 3 BHK Luxurious Flats"}</span>

@@ -14,7 +14,7 @@ function ShreeVrundavanContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-vrundavan/assets/logo.webp" alt="Shree Vrundavan Logo" className="sidebar-logo-img" width={707} height={455} />
+            <img decoding="async" loading="lazy" src="/projects/shree-vrundavan/assets/logo.webp" alt="Shree Vrundavan Logo" className="sidebar-logo-img" width={707} height={455} />
           </div>
           <div className="sidebar-location-sub">Indira Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -709,7 +709,7 @@ function ShreeVrundavanContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-vrundavan/assets/images/page-1.webp" data-zoom-alt="Shree Vrundavan Brochure Page 1">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vrundavan/assets/images/page-1.webp" alt="Brochure Page 1 Spread" loading="lazy" width={2880} height={1083} />
+                  <img decoding="async" src="/projects/shree-vrundavan/assets/images/page-1.webp" alt="Brochure Page 1 Spread" loading="lazy" width={2880} height={1083} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -729,7 +729,7 @@ function ShreeVrundavanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vrundavan/assets/images/page-2.webp" data-zoom-alt="Shree Vrundavan Brochure Page 2">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vrundavan/assets/images/page-2.webp" alt="Brochure Page 2 Spread" loading="lazy" width={2880} height={1083} />
+                  <img decoding="async" src="/projects/shree-vrundavan/assets/images/page-2.webp" alt="Brochure Page 2 Spread" loading="lazy" width={2880} height={1083} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -749,7 +749,7 @@ function ShreeVrundavanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vrundavan/assets/images/page-3.webp" data-zoom-alt="Shree Vrundavan Brochure Page 3">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vrundavan/assets/images/page-3.webp" alt="Brochure Page 3 Spread" loading="lazy" width={2880} height={1083} />
+                  <img decoding="async" src="/projects/shree-vrundavan/assets/images/page-3.webp" alt="Brochure Page 3 Spread" loading="lazy" width={2880} height={1083} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -769,7 +769,7 @@ function ShreeVrundavanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vrundavan/assets/images/page-4.webp" data-zoom-alt="Shree Vrundavan Brochure Page 4">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vrundavan/assets/images/page-4.webp" alt="Brochure Page 4 Spread" loading="lazy" width={2880} height={1083} />
+                  <img decoding="async" src="/projects/shree-vrundavan/assets/images/page-4.webp" alt="Brochure Page 4 Spread" loading="lazy" width={2880} height={1083} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -789,7 +789,7 @@ function ShreeVrundavanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vrundavan/assets/images/elevation.webp" data-zoom-alt="Shree Vrundavan Master Elevation">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vrundavan/assets/images/elevation.webp" alt="Delivered Landmark Architectural Render" loading="lazy" width={1024} height={592} />
+                  <img decoding="async" src="/projects/shree-vrundavan/assets/images/elevation.webp" alt="Delivered Landmark Architectural Render" loading="lazy" width={1024} height={592} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -809,7 +809,7 @@ function ShreeVrundavanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-vrundavan/assets/images/elevation-real.jpg" data-zoom-alt="Shree Vrundavan Real Photo">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-vrundavan/assets/images/elevation-real.jpg" alt="Delivered Landmark Photograph" loading="lazy" width={600} height={397} />
+                  <img decoding="async" src="/projects/shree-vrundavan/assets/images/elevation-real.jpg" alt="Delivered Landmark Photograph" loading="lazy" width={600} height={397} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1067,7 +1067,7 @@ function ShreeVrundavanContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-vrundavan/assets/logo.webp" alt="Shree Vrundavan" className="footer-logo-img" width={707} height={455} />
+                <img decoding="async" loading="lazy" src="/projects/shree-vrundavan/assets/logo.webp" alt="Shree Vrundavan" className="footer-logo-img" width={707} height={455} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 & 3 BHK Premium Residences by Shreeyog Builders & Land Developers at Shreejay Nagar, Behind HDFC Bank, Indira Nagar, Nashik."}{' '}</p>
               </div>
               <div className="footer-nav-col">

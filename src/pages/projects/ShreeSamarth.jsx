@@ -14,7 +14,7 @@ function ShreeSamarthContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-samarth/assets/logo-light.webp" alt="Shree Samarth Logo" className="sidebar-logo-img" width={876} height={458} />
+            <img decoding="async" loading="lazy" src="/projects/shree-samarth/assets/logo-light.webp" alt="Shree Samarth Logo" className="sidebar-logo-img" width={876} height={458} />
           </div>
           <div className="sidebar-location-sub">Indira Nagar Annex, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -850,7 +850,7 @@ function ShreeSamarthContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-samarth/assets/images/page-1.webp" data-zoom-alt={"Shree Samarth Brochure Spread 01 - Front & Back Cover"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-samarth/assets/images/page-1.webp" alt={"Shree Samarth Official Front & Back Cover Spread"} loading="lazy" width={2400} height={855} />
+                  <img decoding="async" src="/projects/shree-samarth/assets/images/page-1.webp" alt={"Shree Samarth Official Front & Back Cover Spread"} loading="lazy" width={2400} height={855} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -870,7 +870,7 @@ function ShreeSamarthContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-samarth/assets/images/page-2.jpg" data-zoom-alt={"Shree Samarth Brochure Spread 02 - Elevation & Philosophy"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-samarth/assets/images/page-2.jpg" alt="Shree Samarth Architectural Elevation Spread" loading="lazy" width={2400} height={855} />
+                  <img decoding="async" src="/projects/shree-samarth/assets/images/page-2.jpg" alt="Shree Samarth Architectural Elevation Spread" loading="lazy" width={2400} height={855} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -890,7 +890,7 @@ function ShreeSamarthContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-samarth/assets/images/page-3.jpg" data-zoom-alt={"Shree Samarth Brochure Spread 03 - Parking & Play Area"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-samarth/assets/images/page-3.jpg" alt="Shree Samarth Stilt Parking and Amenities Layout Spread" loading="lazy" width={2400} height={855} />
+                  <img decoding="async" src="/projects/shree-samarth/assets/images/page-3.jpg" alt="Shree Samarth Stilt Parking and Amenities Layout Spread" loading="lazy" width={2400} height={855} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -910,7 +910,7 @@ function ShreeSamarthContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-samarth/assets/images/page-4.webp" data-zoom-alt="Shree Samarth Brochure Spread 04 - Typical Floor Plan">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-samarth/assets/images/page-4.webp" alt="Shree Samarth Typical Floor Plan Spread" loading="lazy" width={2400} height={855} />
+                  <img decoding="async" src="/projects/shree-samarth/assets/images/page-4.webp" alt="Shree Samarth Typical Floor Plan Spread" loading="lazy" width={2400} height={855} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -930,7 +930,7 @@ function ShreeSamarthContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-samarth/assets/images/page-5.webp" data-zoom-alt="Shree Samarth Brochure Spread 05 - Fourth Floor Terrace Plan">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-samarth/assets/images/page-5.webp" alt="Shree Samarth Fourth Floor Terrace Plan Spread" loading="lazy" width={2400} height={855} />
+                  <img decoding="async" src="/projects/shree-samarth/assets/images/page-5.webp" alt="Shree Samarth Fourth Floor Terrace Plan Spread" loading="lazy" width={2400} height={855} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -950,7 +950,7 @@ function ShreeSamarthContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-samarth/assets/images/page-6.webp" data-zoom-alt={"Shree Samarth Brochure Spread 06 - Amenities & Location"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-samarth/assets/images/page-6.webp" alt="Shree Samarth Amenities and Location Spread" loading="lazy" width={2400} height={855} />
+                  <img decoding="async" src="/projects/shree-samarth/assets/images/page-6.webp" alt="Shree Samarth Amenities and Location Spread" loading="lazy" width={2400} height={855} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1229,7 +1229,7 @@ function ShreeSamarthContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-samarth/assets/logo-light.webp" alt="Shree Samarth Logo" className="footer-logo-img" width={876} height={458} />
+                <img decoding="async" loading="lazy" src="/projects/shree-samarth/assets/logo-light.webp" alt="Shree Samarth Logo" className="footer-logo-img" width={876} height={458} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 & 3 BHK Luxurious Residences by Shreeyog Builders & Land Developers at Opp. LIC Colony, Indira Nagar Annex, Nashik. RERA Reg. P51600000748."}{' '}</p>
               </div>
               <div className="footer-nav-col">

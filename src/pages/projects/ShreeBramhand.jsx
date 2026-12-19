@@ -19,7 +19,7 @@ function ShreeBramhandContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Bramhand — Return to Overview">
-            <img src="/projects/bramhand-brochure/assets/logo.webp" alt={"Shree Bramhand 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={991} height={479} />
+            <img decoding="async" loading="lazy" src="/projects/bramhand-brochure/assets/logo.webp" alt={"Shree Bramhand 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={991} height={479} />
           </a>
           <div className="sidebar-location">Bodhle Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>
@@ -125,7 +125,7 @@ function ShreeBramhandContent() {
       <div className="sidebar-backdrop" id="sidebarBackdrop"></div>
       <main className="brochure-main-area">
         <header className="brochure-topbar">
-          <img src="/projects/bramhand-brochure/assets/logo.webp" alt="Shree Bramhand" className="brochure-topbar__logo" width={991} height={479} />
+          <img decoding="async" loading="lazy" src="/projects/bramhand-brochure/assets/logo.webp" alt="Shree Bramhand" className="brochure-topbar__logo" width={991} height={479} />
           <button type="button" className="brochure-topbar__toggle" id="sidebarToggle" aria-label="Open Navigation">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <line x1="3" y1="12" x2="21" y2="12" />

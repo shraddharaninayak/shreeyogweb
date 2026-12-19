@@ -31,10 +31,10 @@ function HomeContent() {
       <Nav className={nav.className} onMenu={menu.openMenu} />
     <section className="hero" id="home">
       <div className="hero__bg">
-        <video className="hero__video" id="heroVideo" autoPlay muted loop playsInline poster="/images/hero-video-poster.jpg" preload="metadata" aria-hidden="true">
-          <source src="/images/hero-video.webm#t=18" type="video/webm" />
-          <source src="/images/hero-video.mp4#t=18" type="video/mp4" />
-          <img src="/images/hero-video-poster.jpg" alt="Shreeyog Builders residential landmark" className="hero__fallback-img" width={1920} height={1080} />
+        <video className="hero__video" id="heroVideo" autoPlay muted loop playsInline poster="/images/hero-video-poster.jpg?v=2" preload="auto" aria-hidden="true">
+          <source src="/images/hero-video.webm?v=2" type="video/webm" />
+          <source src="/images/hero-video.mp4?v=2" type="video/mp4" />
+          <img decoding="async" loading="lazy" src="/images/hero-video-poster.jpg?v=2" alt="Shreeyog Builders residential landmark" className="hero__fallback-img" width={1920} height={1080} />
         </video>
         <div className="hero__overlay"></div>
       </div>
@@ -106,7 +106,7 @@ function HomeContent() {
       <div className="intro__backdrop" aria-hidden="true">
         <picture>
           <source srcSet="/images/about-golden-hour.webp" type="image/webp" />
-          <img src="/images/about-golden-hour.jpg" alt="Shreeyog Builders Architectural Residential Tower Nashik" className="intro__backdrop-img" loading="lazy" width="1024" height="512" />
+          <img decoding="async" src="/images/about-golden-hour.jpg" alt="Shreeyog Builders Architectural Residential Tower Nashik" className="intro__backdrop-img" loading="lazy" width="1024" height="512" />
         </picture>
         <div className="intro__backdrop-vignette" aria-hidden="true"></div>
       </div>
@@ -148,14 +148,14 @@ function HomeContent() {
         <div className="intro__mobile-visual reveal reveal-delay-2" aria-hidden="true">
           <picture>
             <source srcSet="/images/about-mobile-arch@2x.webp" type="image/webp" />
-            <img src="/images/about-mobile-arch.jpg" alt="Shreeyog Architectural Residential Tower Nashik" className="intro__mobile-img" loading="lazy" width="565" height="509" />
+            <img decoding="async" src="/images/about-mobile-arch.jpg" alt="Shreeyog Architectural Residential Tower Nashik" className="intro__mobile-img" loading="lazy" width="565" height="509" />
           </picture>
         </div>
       </div>
     </section>
     <section className="statement">
       <div className="statement__bg">
-        <img src="/images/statement-interior-frame.webp" alt="Luxury residential living and dining interior" className="statement__img" loading="lazy" width={1280} height={720} />
+        <img decoding="async" src="/images/statement-interior-frame.webp" alt="Luxury residential living and dining interior" className="statement__img" loading="lazy" width={1280} height={720} />
         <div className="statement__overlay"></div>
       </div>
       <div className="statement__decor" aria-hidden="true">
@@ -177,7 +177,7 @@ function HomeContent() {
         </h2>
       </div>
       <div className="statement__inset">
-        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=500&q=80" alt="Interior detail" loading="lazy" />
+        <img decoding="async" src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=500&q=80" alt="Interior detail" loading="lazy" />
       </div>
     </section>
     <section className="services projects-carousel-section" id="services">
@@ -206,110 +206,110 @@ function HomeContent() {
           <div className="projects-carousel__track" id="projectsCarouselTrack">
             <div className="projects-carousel__group">
               <a href="/projects/shree-bramhand" className="projects-carousel__card" aria-label="Explore Shree Bramhand">
-                <img src="/images/projects/shree-bramhand.jpg" alt="Shree Bramhand" className="projects-carousel__card-img" loading="lazy" width={700} height={647} />
+                <img decoding="async" src="/images/projects/shree-bramhand.jpg" alt="Shree Bramhand" className="projects-carousel__card-img" loading="lazy" width={700} height={647} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-bramhand-logo.webp" alt="Shree Bramhand logo" className="projects-carousel__logo" loading="lazy" width={991} height={479} />
+                  <img decoding="async" src="/images/projects/logos/shree-bramhand-logo.webp" alt="Shree Bramhand logo" className="projects-carousel__logo" loading="lazy" width={991} height={479} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Bramhand
                 </h3>
               </a>
               <a href="/projects/shree-vishwa" className="projects-carousel__card" aria-label="Explore Shree Vishwa">
-                <img src="/images/projects/shree-vishwa.jpg" alt="Shree Vishwa" className="projects-carousel__card-img" loading="lazy" width={1125} height={900} />
+                <img decoding="async" src="/images/projects/shree-vishwa.jpg" alt="Shree Vishwa" className="projects-carousel__card-img" loading="lazy" width={1125} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-vishwa-logo.webp" alt="Shree Vishwa logo" className="projects-carousel__logo" loading="lazy" width={988} height={488} />
+                  <img decoding="async" src="/images/projects/logos/shree-vishwa-logo.webp" alt="Shree Vishwa logo" className="projects-carousel__logo" loading="lazy" width={988} height={488} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Vishwa
                 </h3>
               </a>
               <a href="/projects/shree-safalya" className="projects-carousel__card" aria-label="Explore Shree Safalya">
-                <img src="/images/projects/shree-safalya.jpg" alt="Shree Safalya" className="projects-carousel__card-img" loading="lazy" width={899} height={900} />
+                <img decoding="async" src="/images/projects/shree-safalya.jpg" alt="Shree Safalya" className="projects-carousel__card-img" loading="lazy" width={899} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-safalya-logo.webp" alt="Shree Safalya logo" className="projects-carousel__logo" loading="lazy" width={755} height={463} />
+                  <img decoding="async" src="/images/projects/logos/shree-safalya-logo.webp" alt="Shree Safalya logo" className="projects-carousel__logo" loading="lazy" width={755} height={463} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Safalya
                 </h3>
               </a>
               <a href="/projects/samruddhi-park" className="projects-carousel__card" aria-label="Explore Shree Samruddhi">
-                <img src="/images/projects/shree-samruddhi-park.webp" alt="Shree Samruddhi" className="projects-carousel__card-img" loading="lazy" width={1200} height={900} />
+                <img decoding="async" src="/images/projects/shree-samruddhi-park.webp" alt="Shree Samruddhi" className="projects-carousel__card-img" loading="lazy" width={1200} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-samruddhi-park-logo.webp" alt="Shree Samruddhi logo" className="projects-carousel__logo" loading="lazy" width={799} height={360} />
+                  <img decoding="async" src="/images/projects/logos/shree-samruddhi-park-logo.webp" alt="Shree Samruddhi logo" className="projects-carousel__logo" loading="lazy" width={799} height={360} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Samruddhi
                 </h3>
               </a>
               <a href="/projects/shree-venkatesh" className="projects-carousel__card" aria-label="Explore Shree Venkatesh">
-                <img src="/images/projects/shree-venkatesh.webp" alt="Shree Venkatesh" className="projects-carousel__card-img" loading="lazy" width={700} height={653} />
+                <img decoding="async" src="/images/projects/shree-venkatesh.webp" alt="Shree Venkatesh" className="projects-carousel__card-img" loading="lazy" width={700} height={653} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-venkatesh-logo.webp" alt="Shree Venkatesh logo" className="projects-carousel__logo" loading="lazy" width={921} height={492} />
+                  <img decoding="async" src="/images/projects/logos/shree-venkatesh-logo.webp" alt="Shree Venkatesh logo" className="projects-carousel__logo" loading="lazy" width={921} height={492} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Venkatesh
                 </h3>
               </a>
               <a href="/projects/shree-bramhand" className="projects-carousel__card" aria-label="Explore Shree Bramhand">
-                <img src="/images/projects/shree-bramhand.jpg" alt="Shree Bramhand" className="projects-carousel__card-img" loading="lazy" width={700} height={647} />
+                <img decoding="async" src="/images/projects/shree-bramhand.jpg" alt="Shree Bramhand" className="projects-carousel__card-img" loading="lazy" width={700} height={647} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-bramhand-logo.webp" alt="Shree Bramhand logo" className="projects-carousel__logo" loading="lazy" width={991} height={479} />
+                  <img decoding="async" src="/images/projects/logos/shree-bramhand-logo.webp" alt="Shree Bramhand logo" className="projects-carousel__logo" loading="lazy" width={991} height={479} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Bramhand
                 </h3>
               </a>
               <a href="/projects/shree-vishwa" className="projects-carousel__card" aria-label="Explore Shree Vishwa">
-                <img src="/images/projects/shree-vishwa.jpg" alt="Shree Vishwa" className="projects-carousel__card-img" loading="lazy" width={1125} height={900} />
+                <img decoding="async" src="/images/projects/shree-vishwa.jpg" alt="Shree Vishwa" className="projects-carousel__card-img" loading="lazy" width={1125} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-vishwa-logo.webp" alt="Shree Vishwa logo" className="projects-carousel__logo" loading="lazy" width={988} height={488} />
+                  <img decoding="async" src="/images/projects/logos/shree-vishwa-logo.webp" alt="Shree Vishwa logo" className="projects-carousel__logo" loading="lazy" width={988} height={488} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Vishwa
                 </h3>
               </a>
               <a href="/projects/shree-safalya" className="projects-carousel__card" aria-label="Explore Shree Safalya">
-                <img src="/images/projects/shree-safalya.jpg" alt="Shree Safalya" className="projects-carousel__card-img" loading="lazy" width={899} height={900} />
+                <img decoding="async" src="/images/projects/shree-safalya.jpg" alt="Shree Safalya" className="projects-carousel__card-img" loading="lazy" width={899} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-safalya-logo.webp" alt="Shree Safalya logo" className="projects-carousel__logo" loading="lazy" width={755} height={463} />
+                  <img decoding="async" src="/images/projects/logos/shree-safalya-logo.webp" alt="Shree Safalya logo" className="projects-carousel__logo" loading="lazy" width={755} height={463} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Safalya
                 </h3>
               </a>
               <a href="/projects/samruddhi-park" className="projects-carousel__card" aria-label="Explore Shree Samruddhi">
-                <img src="/images/projects/shree-samruddhi-park.webp" alt="Shree Samruddhi" className="projects-carousel__card-img" loading="lazy" width={1200} height={900} />
+                <img decoding="async" src="/images/projects/shree-samruddhi-park.webp" alt="Shree Samruddhi" className="projects-carousel__card-img" loading="lazy" width={1200} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-samruddhi-park-logo.webp" alt="Shree Samruddhi logo" className="projects-carousel__logo" loading="lazy" width={799} height={360} />
+                  <img decoding="async" src="/images/projects/logos/shree-samruddhi-park-logo.webp" alt="Shree Samruddhi logo" className="projects-carousel__logo" loading="lazy" width={799} height={360} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Samruddhi
                 </h3>
               </a>
               <a href="/projects/shree-venkatesh" className="projects-carousel__card" aria-label="Explore Shree Venkatesh">
-                <img src="/images/projects/shree-venkatesh.webp" alt="Shree Venkatesh" className="projects-carousel__card-img" loading="lazy" width={700} height={653} />
+                <img decoding="async" src="/images/projects/shree-venkatesh.webp" alt="Shree Venkatesh" className="projects-carousel__card-img" loading="lazy" width={700} height={653} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-venkatesh-logo.webp" alt="Shree Venkatesh logo" className="projects-carousel__logo" loading="lazy" width={921} height={492} />
+                  <img decoding="async" src="/images/projects/logos/shree-venkatesh-logo.webp" alt="Shree Venkatesh logo" className="projects-carousel__logo" loading="lazy" width={921} height={492} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Venkatesh
@@ -318,110 +318,110 @@ function HomeContent() {
             </div>
             <div className="projects-carousel__group" aria-hidden="true">
               <a href="/projects/shree-bramhand" className="projects-carousel__card" aria-label="Explore Shree Bramhand">
-                <img src="/images/projects/shree-bramhand.jpg" alt="Shree Bramhand" className="projects-carousel__card-img" loading="lazy" width={700} height={647} />
+                <img decoding="async" src="/images/projects/shree-bramhand.jpg" alt="Shree Bramhand" className="projects-carousel__card-img" loading="lazy" width={700} height={647} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-bramhand-logo.webp" alt="Shree Bramhand logo" className="projects-carousel__logo" loading="lazy" width={991} height={479} />
+                  <img decoding="async" src="/images/projects/logos/shree-bramhand-logo.webp" alt="Shree Bramhand logo" className="projects-carousel__logo" loading="lazy" width={991} height={479} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Bramhand
                 </h3>
               </a>
               <a href="/projects/shree-vishwa" className="projects-carousel__card" aria-label="Explore Shree Vishwa">
-                <img src="/images/projects/shree-vishwa.jpg" alt="Shree Vishwa" className="projects-carousel__card-img" loading="lazy" width={1125} height={900} />
+                <img decoding="async" src="/images/projects/shree-vishwa.jpg" alt="Shree Vishwa" className="projects-carousel__card-img" loading="lazy" width={1125} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-vishwa-logo.webp" alt="Shree Vishwa logo" className="projects-carousel__logo" loading="lazy" width={988} height={488} />
+                  <img decoding="async" src="/images/projects/logos/shree-vishwa-logo.webp" alt="Shree Vishwa logo" className="projects-carousel__logo" loading="lazy" width={988} height={488} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Vishwa
                 </h3>
               </a>
               <a href="/projects/shree-safalya" className="projects-carousel__card" aria-label="Explore Shree Safalya">
-                <img src="/images/projects/shree-safalya.jpg" alt="Shree Safalya" className="projects-carousel__card-img" loading="lazy" width={899} height={900} />
+                <img decoding="async" src="/images/projects/shree-safalya.jpg" alt="Shree Safalya" className="projects-carousel__card-img" loading="lazy" width={899} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-safalya-logo.webp" alt="Shree Safalya logo" className="projects-carousel__logo" loading="lazy" width={755} height={463} />
+                  <img decoding="async" src="/images/projects/logos/shree-safalya-logo.webp" alt="Shree Safalya logo" className="projects-carousel__logo" loading="lazy" width={755} height={463} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Safalya
                 </h3>
               </a>
               <a href="/projects/samruddhi-park" className="projects-carousel__card" aria-label="Explore Shree Samruddhi">
-                <img src="/images/projects/shree-samruddhi-park.webp" alt="Shree Samruddhi" className="projects-carousel__card-img" loading="lazy" width={1200} height={900} />
+                <img decoding="async" src="/images/projects/shree-samruddhi-park.webp" alt="Shree Samruddhi" className="projects-carousel__card-img" loading="lazy" width={1200} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-samruddhi-park-logo.webp" alt="Shree Samruddhi logo" className="projects-carousel__logo" loading="lazy" width={799} height={360} />
+                  <img decoding="async" src="/images/projects/logos/shree-samruddhi-park-logo.webp" alt="Shree Samruddhi logo" className="projects-carousel__logo" loading="lazy" width={799} height={360} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Samruddhi
                 </h3>
               </a>
               <a href="/projects/shree-venkatesh" className="projects-carousel__card" aria-label="Explore Shree Venkatesh">
-                <img src="/images/projects/shree-venkatesh.webp" alt="Shree Venkatesh" className="projects-carousel__card-img" loading="lazy" width={700} height={653} />
+                <img decoding="async" src="/images/projects/shree-venkatesh.webp" alt="Shree Venkatesh" className="projects-carousel__card-img" loading="lazy" width={700} height={653} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-venkatesh-logo.webp" alt="Shree Venkatesh logo" className="projects-carousel__logo" loading="lazy" width={921} height={492} />
+                  <img decoding="async" src="/images/projects/logos/shree-venkatesh-logo.webp" alt="Shree Venkatesh logo" className="projects-carousel__logo" loading="lazy" width={921} height={492} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Venkatesh
                 </h3>
               </a>
               <a href="/projects/shree-bramhand" className="projects-carousel__card" aria-label="Explore Shree Bramhand">
-                <img src="/images/projects/shree-bramhand.jpg" alt="Shree Bramhand" className="projects-carousel__card-img" loading="lazy" width={700} height={647} />
+                <img decoding="async" src="/images/projects/shree-bramhand.jpg" alt="Shree Bramhand" className="projects-carousel__card-img" loading="lazy" width={700} height={647} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-bramhand-logo.webp" alt="Shree Bramhand logo" className="projects-carousel__logo" loading="lazy" width={991} height={479} />
+                  <img decoding="async" src="/images/projects/logos/shree-bramhand-logo.webp" alt="Shree Bramhand logo" className="projects-carousel__logo" loading="lazy" width={991} height={479} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Bramhand
                 </h3>
               </a>
               <a href="/projects/shree-vishwa" className="projects-carousel__card" aria-label="Explore Shree Vishwa">
-                <img src="/images/projects/shree-vishwa.jpg" alt="Shree Vishwa" className="projects-carousel__card-img" loading="lazy" width={1125} height={900} />
+                <img decoding="async" src="/images/projects/shree-vishwa.jpg" alt="Shree Vishwa" className="projects-carousel__card-img" loading="lazy" width={1125} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-vishwa-logo.webp" alt="Shree Vishwa logo" className="projects-carousel__logo" loading="lazy" width={988} height={488} />
+                  <img decoding="async" src="/images/projects/logos/shree-vishwa-logo.webp" alt="Shree Vishwa logo" className="projects-carousel__logo" loading="lazy" width={988} height={488} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Vishwa
                 </h3>
               </a>
               <a href="/projects/shree-safalya" className="projects-carousel__card" aria-label="Explore Shree Safalya">
-                <img src="/images/projects/shree-safalya.jpg" alt="Shree Safalya" className="projects-carousel__card-img" loading="lazy" width={899} height={900} />
+                <img decoding="async" src="/images/projects/shree-safalya.jpg" alt="Shree Safalya" className="projects-carousel__card-img" loading="lazy" width={899} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-safalya-logo.webp" alt="Shree Safalya logo" className="projects-carousel__logo" loading="lazy" width={755} height={463} />
+                  <img decoding="async" src="/images/projects/logos/shree-safalya-logo.webp" alt="Shree Safalya logo" className="projects-carousel__logo" loading="lazy" width={755} height={463} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Safalya
                 </h3>
               </a>
               <a href="/projects/samruddhi-park" className="projects-carousel__card" aria-label="Explore Shree Samruddhi">
-                <img src="/images/projects/shree-samruddhi-park.webp" alt="Shree Samruddhi" className="projects-carousel__card-img" loading="lazy" width={1200} height={900} />
+                <img decoding="async" src="/images/projects/shree-samruddhi-park.webp" alt="Shree Samruddhi" className="projects-carousel__card-img" loading="lazy" width={1200} height={900} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-samruddhi-park-logo.webp" alt="Shree Samruddhi logo" className="projects-carousel__logo" loading="lazy" width={799} height={360} />
+                  <img decoding="async" src="/images/projects/logos/shree-samruddhi-park-logo.webp" alt="Shree Samruddhi logo" className="projects-carousel__logo" loading="lazy" width={799} height={360} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Samruddhi
                 </h3>
               </a>
               <a href="/projects/shree-venkatesh" className="projects-carousel__card" aria-label="Explore Shree Venkatesh">
-                <img src="/images/projects/shree-venkatesh.webp" alt="Shree Venkatesh" className="projects-carousel__card-img" loading="lazy" width={700} height={653} />
+                <img decoding="async" src="/images/projects/shree-venkatesh.webp" alt="Shree Venkatesh" className="projects-carousel__card-img" loading="lazy" width={700} height={653} />
                 <div className="projects-carousel__scrim-top" aria-hidden="true"></div>
                 <div className="projects-carousel__scrim-bottom" aria-hidden="true"></div>
                 <div className="projects-carousel__logo-wrap">
-                  <img src="/images/projects/logos/shree-venkatesh-logo.webp" alt="Shree Venkatesh logo" className="projects-carousel__logo" loading="lazy" width={921} height={492} />
+                  <img decoding="async" src="/images/projects/logos/shree-venkatesh-logo.webp" alt="Shree Venkatesh logo" className="projects-carousel__logo" loading="lazy" width={921} height={492} />
                 </div>
                 <h3 className="projects-carousel__title">
                   Shree Venkatesh
@@ -506,7 +506,7 @@ function HomeContent() {
           <article className="award-card reveal">
             <div className="award-card__frame">
               <div className="award-card__media">
-                <img src="/images/builders-day-award-2015.jpg" alt="Shreeyog Builders receiving recognition at the Builders Day celebration in 2015." className="award-card__img award-card__img--photo" loading="lazy" width="720" height="405" />
+                <img decoding="async" src="/images/builders-day-award-2015.jpg" alt="Shreeyog Builders receiving recognition at the Builders Day celebration in 2015." className="award-card__img award-card__img--photo" loading="lazy" width="720" height="405" />
               </div>
             </div>
             <div className="award-card__info">
@@ -556,7 +556,7 @@ function HomeContent() {
           <article className="award-card reveal reveal-delay-1">
             <div className="award-card__frame">
               <div className="award-card__media">
-                <img src="/images/shreesankalp-best-building-certificate.webp" alt="Certificate recognizing Shreesankalp Apartment as Best Building of the Year 2013–15." className="award-card__img award-card__img--cert" loading="lazy" width="720" height="405" />
+                <img decoding="async" src="/images/shreesankalp-best-building-certificate.webp" alt="Certificate recognizing Shreesankalp Apartment as Best Building of the Year 2013–15." className="award-card__img award-card__img--cert" loading="lazy" width="720" height="405" />
               </div>
             </div>
             <div className="award-card__info">
@@ -606,7 +606,7 @@ function HomeContent() {
     </section>
     <section className="cta" id="contact">
       <div className="cta__bg">
-        <img src="/images/cta-interior-frame.webp" alt="Luxury residential living room interior" className="cta__img" loading="lazy" width={1280} height={720} />
+        <img decoding="async" src="/images/cta-interior-frame.webp" alt="Luxury residential living room interior" className="cta__img" loading="lazy" width={1280} height={720} />
         <div className="cta__overlay"></div>
       </div>
       <div className="cta__content reveal">

@@ -14,7 +14,7 @@ function ShreeNisargContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-nisarg/assets/logo-light.webp" alt="Shree Nisarg Logo" className="sidebar-logo-img" width={964} height={466} />
+            <img decoding="async" loading="lazy" src="/projects/shree-nisarg/assets/logo-light.webp" alt="Shree Nisarg Logo" className="sidebar-logo-img" width={964} height={466} />
           </div>
           <div className="sidebar-location-sub">Gangapur Road, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -984,7 +984,7 @@ function ShreeNisargContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-nisarg/assets/images/page-1.webp" data-zoom-alt="Shree Nisarg Official Front Cover">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nisarg/assets/images/page-1.webp" alt="Shree Nisarg Official Front Cover" loading="lazy" width={1800} height={1275} />
+                  <img decoding="async" src="/projects/shree-nisarg/assets/images/page-1.webp" alt="Shree Nisarg Official Front Cover" loading="lazy" width={1800} height={1275} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1004,7 +1004,7 @@ function ShreeNisargContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nisarg/assets/images/page-2.webp" data-zoom-alt={"Shree Nisarg Legacy, 3D Elevation & Specifications"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nisarg/assets/images/page-2.webp" alt={"Legacy, 3D Elevation & Specifications"} loading="lazy" width={2880} height={1020} />
+                  <img decoding="async" src="/projects/shree-nisarg/assets/images/page-2.webp" alt={"Legacy, 3D Elevation & Specifications"} loading="lazy" width={2880} height={1020} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1024,7 +1024,7 @@ function ShreeNisargContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nisarg/assets/images/page-3.webp" data-zoom-alt={"Shree Nisarg Ground Floor & Typical Floor Plans"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nisarg/assets/images/page-3.webp" alt={"Ground Floor & Typical Floor Plans"} loading="lazy" width={2880} height={1020} />
+                  <img decoding="async" src="/projects/shree-nisarg/assets/images/page-3.webp" alt={"Ground Floor & Typical Floor Plans"} loading="lazy" width={2880} height={1020} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1044,7 +1044,7 @@ function ShreeNisargContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nisarg/assets/images/page-4.webp" data-zoom-alt={"Shree Nisarg Amenities, Specifications & Location Map"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nisarg/assets/images/page-4.webp" alt={"Amenities, Specifications & Location Map"} loading="lazy" width={2880} height={1020} />
+                  <img decoding="async" src="/projects/shree-nisarg/assets/images/page-4.webp" alt={"Amenities, Specifications & Location Map"} loading="lazy" width={2880} height={1020} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1064,7 +1064,7 @@ function ShreeNisargContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-nisarg/assets/images/page-5.webp" data-zoom-alt={"Shree Nisarg Back Cover & Professional Team"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-nisarg/assets/images/page-5.webp" alt={"Back Cover & Professional Team"} loading="lazy" width={1800} height={1275} />
+                  <img decoding="async" src="/projects/shree-nisarg/assets/images/page-5.webp" alt={"Back Cover & Professional Team"} loading="lazy" width={1800} height={1275} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1327,7 +1327,7 @@ function ShreeNisargContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-nisarg/assets/logo-light.webp" alt="Shree Nisarg Logo" className="footer-logo-img" width={964} height={466} />
+                <img decoding="async" loading="lazy" src="/projects/shree-nisarg/assets/logo-light.webp" alt="Shree Nisarg Logo" className="footer-logo-img" width={964} height={466} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 & 3 BHK Luxurious Residences by Shreeyog Builders & Land Developers opposite Pramod Nagar, near Nirmala Convent School, Gangapur Road, Nashik."}{' '}</p>
               </div>
               <div className="footer-nav-col">

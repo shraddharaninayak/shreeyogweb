@@ -121,10 +121,10 @@ function ProjectsContent() {
           <div className="projects-grid">
             <article className="project-card" data-project-id="shree-bramhand">
               <div className="project-card__media">
-                <img alt="Shree Bramhand — Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-bramhand.jpg" width={700} height={647} />
+                <img decoding="async" alt="Shree Bramhand — Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-bramhand.jpg" width={700} height={647} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Bramhand Logo" className="project-card__logo-img" src="/images/projects/logos/shree-bramhand-logo.webp" width={991} height={479} />
+                  <img decoding="async" loading="lazy" alt="Shree Bramhand Logo" className="project-card__logo-img" src="/images/projects/logos/shree-bramhand-logo.webp" width={991} height={479} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -167,10 +167,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-vishwa">
               <div className="project-card__media">
-                <img alt="Shree Vishwa — Premium Residency by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vishwa.jpg" width={1125} height={900} />
+                <img decoding="async" alt="Shree Vishwa — Premium Residency by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vishwa.jpg" width={1125} height={900} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Vishwa Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vishwa-logo.webp" width={988} height={488} />
+                  <img decoding="async" loading="lazy" alt="Shree Vishwa Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vishwa-logo.webp" width={988} height={488} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -213,10 +213,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-safalya">
               <div className="project-card__media">
-                <img alt="Shree Safalya — Live Ultra, Live Opulent by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-safalya.jpg" width={899} height={900} />
+                <img decoding="async" alt="Shree Safalya — Live Ultra, Live Opulent by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-safalya.jpg" width={899} height={900} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Safalya Logo" className="project-card__logo-img" src="/images/projects/logos/shree-safalya-logo.webp" width={755} height={463} />
+                  <img decoding="async" loading="lazy" alt="Shree Safalya Logo" className="project-card__logo-img" src="/images/projects/logos/shree-safalya-logo.webp" width={755} height={463} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -259,10 +259,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-nath-enclave">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Nath Enclave — Completed Commercial Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nath-enclave.jpg" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 48% !important", padding: "0 !important", display: "block !important" }} width={787} height={656} />
+                <img decoding="async" alt="Shree Nath Enclave — Completed Commercial Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nath-enclave.jpg" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 48% !important", padding: "0 !important", display: "block !important" }} width={787} height={656} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Nath Enclave Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nath-enclave-logo.webp" width={180} height={128} />
+                  <img decoding="async" loading="lazy" alt="Shree Nath Enclave Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nath-enclave-logo.webp" width={180} height={128} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -305,10 +305,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-samruddhi-park">
               <div className="project-card__media">
-                <img alt="Shree Samruddhi Park — Premium Homes by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-samruddhi-park.webp" width={1200} height={900} />
+                <img decoding="async" alt="Shree Samruddhi Park — Premium Homes by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-samruddhi-park.webp" width={1200} height={900} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Samruddhi Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-samruddhi-park-logo.webp" width={799} height={360} />
+                  <img decoding="async" loading="lazy" alt="Shree Samruddhi Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-samruddhi-park-logo.webp" width={799} height={360} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -351,10 +351,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-venkatesh">
               <div className="project-card__media">
-                <img alt="Shree Venkatesh Park — Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-venkatesh.webp" width={700} height={653} />
+                <img decoding="async" alt="Shree Venkatesh Park — Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-venkatesh.webp" width={700} height={653} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Venkatesh Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-venkatesh-logo.webp" width={921} height={492} />
+                  <img decoding="async" loading="lazy" alt="Shree Venkatesh Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-venkatesh-logo.webp" width={921} height={492} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -401,10 +401,10 @@ function ProjectsContent() {
           <div className="projects-grid">
             <article className="project-card" data-project-id="shree-safalya">
               <div className="project-card__media">
-                <img alt="Shree Safalya — Live Ultra, Live Opulent by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-safalya.jpg" width={899} height={900} />
+                <img decoding="async" alt="Shree Safalya — Live Ultra, Live Opulent by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-safalya.jpg" width={899} height={900} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Safalya Logo" className="project-card__logo-img" src="/images/projects/logos/shree-safalya-logo.webp" width={755} height={463} />
+                  <img decoding="async" loading="lazy" alt="Shree Safalya Logo" className="project-card__logo-img" src="/images/projects/logos/shree-safalya-logo.webp" width={755} height={463} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -447,10 +447,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-pandurang">
               <div className="project-card__media">
-                <img alt="Shree Pandurang — Modern Family Living by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-pandurang.webp" width={700} height={653} />
+                <img decoding="async" alt="Shree Pandurang — Modern Family Living by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-pandurang.webp" width={700} height={653} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Pandurang Logo" className="project-card__logo-img" src="/images/projects/logos/shree-pandurang-logo.webp" width={821} height={325} />
+                  <img decoding="async" loading="lazy" alt="Shree Pandurang Logo" className="project-card__logo-img" src="/images/projects/logos/shree-pandurang-logo.webp" width={821} height={325} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -493,10 +493,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-nandan">
               <div className="project-card__media">
-                <img alt="Shree Nandan — Contemporary Homes by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nandan.webp" width={700} height={653} />
+                <img decoding="async" alt="Shree Nandan — Contemporary Homes by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nandan.webp" width={700} height={653} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Nandan Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nandan-logo.webp" width={956} height={426} />
+                  <img decoding="async" loading="lazy" alt="Shree Nandan Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nandan-logo.webp" width={956} height={426} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -539,10 +539,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-venkatesh">
               <div className="project-card__media">
-                <img alt="Shree Venkatesh Park — Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-venkatesh.webp" width={700} height={653} />
+                <img decoding="async" alt="Shree Venkatesh Park — Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-venkatesh.webp" width={700} height={653} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Venkatesh Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-venkatesh-logo.webp" width={921} height={492} />
+                  <img decoding="async" loading="lazy" alt="Shree Venkatesh Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-venkatesh-logo.webp" width={921} height={492} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -585,10 +585,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-malhar">
               <div className="project-card__media">
-                <img alt="Shree Malhar — Luxurious Living by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-malhar.webp" width={700} height={653} />
+                <img decoding="async" alt="Shree Malhar — Luxurious Living by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-malhar.webp" width={700} height={653} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Malhar Logo" className="project-card__logo-img" src="/images/projects/logos/shree-malhar-logo.webp" width={867} height={482} />
+                  <img decoding="async" loading="lazy" alt="Shree Malhar Logo" className="project-card__logo-img" src="/images/projects/logos/shree-malhar-logo.webp" width={867} height={482} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -635,10 +635,10 @@ function ProjectsContent() {
           <div className="projects-grid">
             <article className="project-card" data-project-id="shree-vishwa">
               <div className="project-card__media">
-                <img alt="Shree Vishwa — Premium Residency by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vishwa.jpg" width={1125} height={900} />
+                <img decoding="async" alt="Shree Vishwa — Premium Residency by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vishwa.jpg" width={1125} height={900} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Vishwa Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vishwa-logo.webp" width={988} height={488} />
+                  <img decoding="async" loading="lazy" alt="Shree Vishwa Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vishwa-logo.webp" width={988} height={488} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -681,10 +681,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-samruddhi-park">
               <div className="project-card__media">
-                <img alt="Shree Samruddhi Park — Premium Homes by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-samruddhi-park.webp" width={1200} height={900} />
+                <img decoding="async" alt="Shree Samruddhi Park — Premium Homes by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-samruddhi-park.webp" width={1200} height={900} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Samruddhi Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-samruddhi-park-logo.webp" width={799} height={360} />
+                  <img decoding="async" loading="lazy" alt="Shree Samruddhi Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-samruddhi-park-logo.webp" width={799} height={360} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -727,10 +727,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-neelkanth">
               <div className="project-card__media">
-                <img alt="Shree Neelkanth — Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-neelkanth.webp" width={700} height={653} />
+                <img decoding="async" alt="Shree Neelkanth — Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-neelkanth.webp" width={700} height={653} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Neelkanth Logo" className="project-card__logo-img" src="/images/projects/logos/shree-neelkanth-logo.webp" width={821} height={319} />
+                  <img decoding="async" loading="lazy" alt="Shree Neelkanth Logo" className="project-card__logo-img" src="/images/projects/logos/shree-neelkanth-logo.webp" width={821} height={319} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -773,10 +773,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-padma">
               <div className="project-card__media">
-                <img alt="Shree Padma — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-padma.jpg?v=2" />
+                <img decoding="async" alt="Shree Padma — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-padma.jpg?v=2" />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Padma Logo" className="project-card__logo-img" src="/images/projects/logos/shree-padma-logo.webp?v=2" />
+                  <img decoding="async" loading="lazy" alt="Shree Padma Logo" className="project-card__logo-img" src="/images/projects/logos/shree-padma-logo.webp?v=2" width={1380} height={740} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -819,10 +819,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-anant">
               <div className="project-card__media">
-                <img alt="Shree Anant — Residential Living by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-anant.jpg" width={2440} height={1912} />
+                <img decoding="async" alt="Shree Anant — Residential Living by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-anant.jpg" width={2440} height={1912} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Anant Logo" className="project-card__logo-img" src="/images/projects/logos/shree-anant-logo.webp" width={932} height={509} />
+                  <img decoding="async" loading="lazy" alt="Shree Anant Logo" className="project-card__logo-img" src="/images/projects/logos/shree-anant-logo.webp" width={932} height={509} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -865,10 +865,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-niwas">
               <div className="project-card__media">
-                <img alt="Shree Niwas — Premium Residences by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-niwas.jpg" width={1057} height={920} />
+                <img decoding="async" alt="Shree Niwas — Premium Residences by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-niwas.jpg" width={1057} height={920} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Niwas Logo" className="project-card__logo-img" src="/images/projects/logos/shree-niwas-logo.webp" width={831} height={383} />
+                  <img decoding="async" loading="lazy" alt="Shree Niwas Logo" className="project-card__logo-img" src="/images/projects/logos/shree-niwas-logo.webp" width={831} height={383} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -911,10 +911,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-nath-enclave">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Nath Enclave — Completed Commercial Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nath-enclave.jpg" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 48% !important", padding: "0 !important", display: "block !important" }} width={787} height={656} />
+                <img decoding="async" alt="Shree Nath Enclave — Completed Commercial Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nath-enclave.jpg" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 48% !important", padding: "0 !important", display: "block !important" }} width={787} height={656} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Nath Enclave Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nath-enclave-logo.webp" width={180} height={128} />
+                  <img decoding="async" loading="lazy" alt="Shree Nath Enclave Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nath-enclave-logo.webp" width={180} height={128} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -957,10 +957,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-navshakti">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Navashakti — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-navshakti.jpg" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={711} height={493} />
+                <img decoding="async" alt="Shree Navashakti — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-navshakti.jpg" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={711} height={493} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Navashakti Logo" className="project-card__logo-img" src="/images/projects/logos/shree-navshakti-logo.webp" width={1271} height={679} />
+                  <img decoding="async" loading="lazy" alt="Shree Navashakti Logo" className="project-card__logo-img" src="/images/projects/logos/shree-navshakti-logo.webp" width={1271} height={679} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1003,9 +1003,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-kala">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Kala Apartment — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-kala.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={2880} height={1625} />
+                <img decoding="async" alt="Shree Kala Apartment — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-kala.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={2880} height={1625} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Kala Logo" className="project-card__logo-img" src="/images/projects/logos/shree-kala-logo.webp" width={694} height={535} />
+                  <img decoding="async" loading="lazy" alt="Shree Kala Logo" className="project-card__logo-img" src="/images/projects/logos/shree-kala-logo.webp" width={694} height={535} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1048,9 +1048,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-nakshatra">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Nakshatra Apartment — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nakshatra.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={999} height={636} />
+                <img decoding="async" alt="Shree Nakshatra Apartment — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nakshatra.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={999} height={636} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Nakshatra Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nakshatra-logo.webp" width={843} height={318} />
+                  <img decoding="async" loading="lazy" alt="Shree Nakshatra Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nakshatra-logo.webp" width={843} height={318} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1093,9 +1093,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-vrundavan">
               <div className="project-card__media" style={{ background: "#1A1F26 !important", padding: "0 !important" }}>
-                <img alt="Shree Vrundavan — Completed 2 & 3 BHK Premium Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vrundavan.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={1024} height={592} />
+                <img decoding="async" alt="Shree Vrundavan — Completed 2 & 3 BHK Premium Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vrundavan.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={1024} height={592} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Vrundavan Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vrundavan-logo.webp" width={707} height={455} />
+                  <img decoding="async" loading="lazy" alt="Shree Vrundavan Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vrundavan-logo.webp" width={707} height={455} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1138,9 +1138,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-vithal-park">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Vithal Park — Completed 2 & 3 BHK Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vithal-park.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={1024} height={575} />
+                <img decoding="async" alt="Shree Vithal Park — Completed 2 & 3 BHK Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vithal-park.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={1024} height={575} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Vithal Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vithal-park-logo.webp" width={942} height={314} />
+                  <img decoding="async" loading="lazy" alt="Shree Vithal Park Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vithal-park-logo.webp" width={942} height={314} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1183,9 +1183,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-shakuntal">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Shakuntal — Completed 1 & 2 BHK Premium Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-shakuntal.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={868} height={647} />
+                <img decoding="async" alt="Shree Shakuntal — Completed 1 & 2 BHK Premium Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-shakuntal.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={868} height={647} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Shakuntal Logo" className="project-card__logo-img" src="/images/projects/logos/shree-shakuntal-logo.webp" width={985} height={655} />
+                  <img decoding="async" loading="lazy" alt="Shree Shakuntal Logo" className="project-card__logo-img" src="/images/projects/logos/shree-shakuntal-logo.webp" width={985} height={655} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1228,9 +1228,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-niketan">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Niketan — Completed 2 BHK Luxury Homes & Shops by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-niketan.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={1024} height={611} />
+                <img decoding="async" alt="Shree Niketan — Completed 2 BHK Luxury Homes & Shops by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-niketan.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 25% !important", padding: "0 !important", display: "block !important" }} width={1024} height={611} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Niketan Logo" className="project-card__logo-img" src="/images/projects/logos/shree-niketan-logo.webp" width={770} height={321} />
+                  <img decoding="async" loading="lazy" alt="Shree Niketan Logo" className="project-card__logo-img" src="/images/projects/logos/shree-niketan-logo.webp" width={770} height={321} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1273,9 +1273,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-chintamani">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Chintamani — Completed 2 & 3 BHK Apartments by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-chintamani.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={1024} height={714} />
+                <img decoding="async" alt="Shree Chintamani — Completed 2 & 3 BHK Apartments by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-chintamani.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={1024} height={714} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Chintamani Logo" className="project-card__logo-img" src="/images/projects/logos/shree-chintamani-logo.webp" width={865} height={325} />
+                  <img decoding="async" loading="lazy" alt="Shree Chintamani Logo" className="project-card__logo-img" src="/images/projects/logos/shree-chintamani-logo.webp" width={865} height={325} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1318,9 +1318,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-samarth">
               <div className="project-card__media" style={{ background: "#EDE7DC !important", padding: "0 !important" }}>
-                <img alt="Shree Samarth — Completed 2 & 3 BHK Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-samarth.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={1024} height={462} />
+                <img decoding="async" alt="Shree Samarth — Completed 2 & 3 BHK Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-samarth.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={1024} height={462} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Samarth Logo" className="project-card__logo-img" src="/images/projects/logos/shree-samarth-logo.webp" width={876} height={458} />
+                  <img decoding="async" loading="lazy" alt="Shree Samarth Logo" className="project-card__logo-img" src="/images/projects/logos/shree-samarth-logo.webp" width={876} height={458} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1363,9 +1363,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-vinayak">
               <div className="project-card__media" style={{ background: "#E8EBE4 !important", padding: "0 !important" }}>
-                <img alt="Shree Vinayak — Completed 2 & 3 BHK Premium Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vinayak.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={2880} height={1627} />
+                <img decoding="async" alt="Shree Vinayak — Completed 2 & 3 BHK Premium Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-vinayak.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={2880} height={1627} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Vinayak Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vinayak-logo.webp" width={868} height={469} />
+                  <img decoding="async" loading="lazy" alt="Shree Vinayak Logo" className="project-card__logo-img" src="/images/projects/logos/shree-vinayak-logo.webp" width={868} height={469} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1408,9 +1408,9 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-nisarg">
               <div className="project-card__media" style={{ background: "#E8EBE4 !important", padding: "0 !important" }}>
-                <img alt="Shree Nisarg — Completed 2 & 3 BHK Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nisarg.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={2880} height={1615} />
+                <img decoding="async" alt="Shree Nisarg — Completed 2 & 3 BHK Luxurious Flats by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-nisarg.webp" style={{ width: "100% !important", height: "100% !important", objectFit: "cover !important", objectPosition: "center 30% !important", padding: "0 !important", display: "block !important" }} width={2880} height={1615} />
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Nisarg Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nisarg-logo.webp" width={964} height={466} />
+                  <img decoding="async" loading="lazy" alt="Shree Nisarg Logo" className="project-card__logo-img" src="/images/projects/logos/shree-nisarg-logo.webp" width={964} height={466} />
                 </div>
               </div>
               <div className="project-card__body">
@@ -1453,10 +1453,10 @@ function ProjectsContent() {
             </article>
             <article className="project-card" data-project-id="shree-swarup">
               <div className="project-card__media">
-                <img alt="Shree Swarup — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-swarup.webp" width={1200} height={900} />
+                <img decoding="async" alt="Shree Swarup — Completed Residential Landmark by Shreeyog Builders" className="project-card__img" loading="lazy" src="/images/projects/shree-swarup.webp" width={1200} height={900} />
                 <div aria-hidden="true" className="project-card__logo-scrim"></div>
                 <div className="project-card__logo-badge">
-                  <img alt="Shree Swarup Logo" className="project-card__logo-img" src="/images/projects/logos/shree-swarup-logo.svg" />
+                  <img decoding="async" loading="lazy" alt="Shree Swarup Logo" className="project-card__logo-img" src="/images/projects/logos/shree-swarup-logo.svg" />
                 </div>
               </div>
               <div className="project-card__body">

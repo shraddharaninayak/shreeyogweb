@@ -14,7 +14,7 @@ function ShreeChintamaniContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-chintamani/assets/logo-light.webp" alt="Shree Chintamani Logo" className="sidebar-logo-img" width={865} height={325} />
+            <img decoding="async" loading="lazy" src="/projects/shree-chintamani/assets/logo-light.webp" alt="Shree Chintamani Logo" className="sidebar-logo-img" width={865} height={325} />
           </div>
           <div className="sidebar-location-sub">Near Nirmala Convent, Gangapur Rd, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -796,7 +796,7 @@ function ShreeChintamaniContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-chintamani/assets/images/page-1.webp" data-zoom-alt="Shree Chintamani Brochure Spread 01 - Front Cover">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-chintamani/assets/images/page-1.webp" alt="Shree Chintamani Official Front Cover Spread" loading="lazy" width={2400} height={880} />
+                  <img decoding="async" src="/projects/shree-chintamani/assets/images/page-1.webp" alt="Shree Chintamani Official Front Cover Spread" loading="lazy" width={2400} height={880} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -816,7 +816,7 @@ function ShreeChintamaniContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-chintamani/assets/images/page-2.webp" data-zoom-alt={"Shree Chintamani Brochure Spread 02 - Elevation & Floor Plan"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-chintamani/assets/images/page-2.webp" alt="Shree Chintamani Architectural Elevation Spread" loading="lazy" width={2400} height={880} />
+                  <img decoding="async" src="/projects/shree-chintamani/assets/images/page-2.webp" alt="Shree Chintamani Architectural Elevation Spread" loading="lazy" width={2400} height={880} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -836,7 +836,7 @@ function ShreeChintamaniContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-chintamani/assets/images/page-3.jpg" data-zoom-alt={"Shree Chintamani Brochure Spread 03 - Amenities & Specs"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-chintamani/assets/images/page-3.jpg" alt="Shree Chintamani Amenities and Specifications Spread" loading="lazy" width={2400} height={880} />
+                  <img decoding="async" src="/projects/shree-chintamani/assets/images/page-3.jpg" alt="Shree Chintamani Amenities and Specifications Spread" loading="lazy" width={2400} height={880} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -856,7 +856,7 @@ function ShreeChintamaniContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-chintamani/assets/images/page-4.jpg" data-zoom-alt={"Shree Chintamani Brochure Spread 04 - Stilt Parking & Nature"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-chintamani/assets/images/page-4.jpg" alt="Shree Chintamani Stilt Parking and Nature Corridor Spread" loading="lazy" width={2400} height={880} />
+                  <img decoding="async" src="/projects/shree-chintamani/assets/images/page-4.jpg" alt="Shree Chintamani Stilt Parking and Nature Corridor Spread" loading="lazy" width={2400} height={880} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -876,7 +876,7 @@ function ShreeChintamaniContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-chintamani/assets/images/elevation.webp" data-zoom-alt="Shree Chintamani Architectural Elevation">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-chintamani/assets/images/elevation.webp" alt="Shree Chintamani Architectural Elevation" loading="lazy" width={1024} height={714} />
+                  <img decoding="async" src="/projects/shree-chintamani/assets/images/elevation.webp" alt="Shree Chintamani Architectural Elevation" loading="lazy" width={1024} height={714} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -896,7 +896,7 @@ function ShreeChintamaniContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-chintamani/assets/images/godapark-nature.jpg" data-zoom-alt="Godapark Riverfront Nature Corridor">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-chintamani/assets/images/godapark-nature.jpg" alt="Godapark Riverfront Nature Corridor" loading="lazy" width={2880} height={2112} />
+                  <img decoding="async" src="/projects/shree-chintamani/assets/images/godapark-nature.jpg" alt="Godapark Riverfront Nature Corridor" loading="lazy" width={2880} height={2112} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1170,7 +1170,7 @@ function ShreeChintamaniContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-chintamani/assets/logo-light.webp" alt="Shree Chintamani Logo" className="footer-logo-img" width={865} height={325} />
+                <img decoding="async" loading="lazy" src="/projects/shree-chintamani/assets/logo-light.webp" alt="Shree Chintamani Logo" className="footer-logo-img" width={865} height={325} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 & 3 BHK Luxurious Residences by Shreeyog Builders & Land Developers at Datta Chowk, Near Nirmala Convent, Gangapur Road, Nashik."}{' '}</p>
               </div>
               <div className="footer-nav-col">

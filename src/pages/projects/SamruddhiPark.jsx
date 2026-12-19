@@ -19,7 +19,7 @@ function SamruddhiParkContent() {
         </button>
         <div className="sidebar-branding">
           <div className="sidebar-logo-card">
-            <img src="/projects/samruddhi-park/assets/samruddhi-park-logo.webp" alt={"Shree Samruddhi Park — 2 & 3 BHK Premium Homes"} className="sidebar-logo-img" width={799} height={360} />
+            <img decoding="async" loading="lazy" src="/projects/samruddhi-park/assets/samruddhi-park-logo.webp" alt={"Shree Samruddhi Park — 2 & 3 BHK Premium Homes"} className="sidebar-logo-img" width={799} height={360} />
           </div>
           <div className="sidebar-location">Karmyogi Nagar, Nashik</div>
           <div className="sidebar-developer">{"Kale B. M. Builders & Land Developers"}</div>
@@ -143,7 +143,7 @@ function SamruddhiParkContent() {
             <span>Menu</span>
           </button>
           <div className="mobile-header-brand">
-            <img src="/projects/samruddhi-park/assets/samruddhi-park-logo.webp" alt="Shree Samruddhi Park" className="mobile-header-logo-img" width={799} height={360} />
+            <img decoding="async" loading="lazy" src="/projects/samruddhi-park/assets/samruddhi-park-logo.webp" alt="Shree Samruddhi Park" className="mobile-header-logo-img" width={799} height={360} />
           </div>
           <div className="mobile-header-actions">
             <a href="/projects/samruddhi-park/brochure.pdf" download="Shree-Samruddhi-Park-Brochure.pdf" className="mobile-header-btn-pdf">PDF</a>
@@ -367,42 +367,42 @@ function SamruddhiParkContent() {
             </div>
             <div className="special-features-grid">
               <div className="special-feature-card">
-                <img src="/projects/samruddhi-park/assets/images/amenities/green-gym.webp" alt="Outdoor Green Gym at Shree Samruddhi Park" className="special-feature-img" loading="lazy" width={613} height={470} />
+                <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/green-gym.webp" alt="Outdoor Green Gym at Shree Samruddhi Park" className="special-feature-img" loading="lazy" width={613} height={470} />
                 <div className="special-feature-info">
                   <h3 className="special-feature-title">Green Gym</h3>
                   <p>Outdoor fitness equipment set amidst natural breezes for refreshing morning workouts.</p>
                 </div>
               </div>
               <div className="special-feature-card">
-                <img src="/projects/samruddhi-park/assets/images/amenities/sitting-space.webp" alt="Senior citizen sitting space" className="special-feature-img" loading="lazy" width={615} height={471} />
+                <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/sitting-space.webp" alt="Senior citizen sitting space" className="special-feature-img" loading="lazy" width={615} height={471} />
                 <div className="special-feature-info">
                   <h3 className="special-feature-title">Sitting Space</h3>
                   <p>Tranquil shaded benches designed for senior citizens and peaceful community conversations.</p>
                 </div>
               </div>
               <div className="special-feature-card">
-                <img src="/projects/samruddhi-park/assets/images/amenities/basketball-ring.webp" alt="Basketball ring recreation area" className="special-feature-img" loading="lazy" width={614} height={473} />
+                <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/basketball-ring.webp" alt="Basketball ring recreation area" className="special-feature-img" loading="lazy" width={614} height={473} />
                 <div className="special-feature-info">
                   <h3 className="special-feature-title">Basketball Ring</h3>
                   <p>Dedicated sports installation offering recreational play and active outdoor recreation.</p>
                 </div>
               </div>
               <div className="special-feature-card">
-                <img src="/projects/samruddhi-park/assets/images/amenities/gazebo.webp" alt="Sheltered rooftop gazebo pavilion" className="special-feature-img" loading="lazy" width={613} height={438} />
+                <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/gazebo.webp" alt="Sheltered rooftop gazebo pavilion" className="special-feature-img" loading="lazy" width={613} height={438} />
                 <div className="special-feature-info">
                   <h3 className="special-feature-title">Gazebo Pavilion</h3>
                   <p>Sheltered architectural pavilion providing shaded leisure and small family gatherings.</p>
                 </div>
               </div>
               <div className="special-feature-card">
-                <img src="/projects/samruddhi-park/assets/images/amenities/green-lawn.webp" alt="Landscaped green lawn" className="special-feature-img" loading="lazy" width={617} height={471} />
+                <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/green-lawn.webp" alt="Landscaped green lawn" className="special-feature-img" loading="lazy" width={617} height={471} />
                 <div className="special-feature-info">
                   <h3 className="special-feature-title">Green Lawn</h3>
                   <p>Lush green carpet grass spaces creating a serene, natural environment around the estate.</p>
                 </div>
               </div>
               <div className="special-feature-card">
-                <img src="/projects/samruddhi-park/assets/images/amenities/flower-bed.webp" alt="Ornamental flower beds and flora" className="special-feature-img" loading="lazy" width={614} height={471} />
+                <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/flower-bed.webp" alt="Ornamental flower beds and flora" className="special-feature-img" loading="lazy" width={614} height={471} />
                 <div className="special-feature-info">
                   <h3 className="special-feature-title">Flower Bed</h3>
                   <p>Artfully curated seasonal flowering shrubs and perennial botanical borders.</p>
@@ -815,25 +815,25 @@ function SamruddhiParkContent() {
             <div className="specs-highlights-grid">
               <div className="spec-highlight-card">
                 <div className="spec-highlight-media">
-                  <img src="/projects/samruddhi-park/assets/images/amenities/tata-sky.webp" alt="Common TATA Sky" className="spec-highlight-img" loading="lazy" width={452} height={324} />
+                  <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/tata-sky.webp" alt="Common TATA Sky" className="spec-highlight-img" loading="lazy" width={452} height={324} />
                 </div>
                 <div className="spec-highlight-label">Common TATA Sky</div>
               </div>
               <div className="spec-highlight-card">
                 <div className="spec-highlight-media">
-                  <img src="/projects/samruddhi-park/assets/images/amenities/parking.webp" alt="Dedicated Parking for each flat" className="spec-highlight-img" loading="lazy" width={452} height={324} />
+                  <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/parking.webp" alt="Dedicated Parking for each flat" className="spec-highlight-img" loading="lazy" width={452} height={324} />
                 </div>
                 <div className="spec-highlight-label">Dedicated Parking</div>
               </div>
               <div className="spec-highlight-card">
                 <div className="spec-highlight-media">
-                  <img src="/projects/samruddhi-park/assets/images/amenities/cctv.webp" alt={"CCTV Surveillance in Parking & Common Area"} className="spec-highlight-img" loading="lazy" width={452} height={324} />
+                  <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/cctv.webp" alt={"CCTV Surveillance in Parking & Common Area"} className="spec-highlight-img" loading="lazy" width={452} height={324} />
                 </div>
                 <div className="spec-highlight-label">CCTV Surveillance</div>
               </div>
               <div className="spec-highlight-card">
                 <div className="spec-highlight-media">
-                  <img src="/projects/samruddhi-park/assets/images/amenities/solar-meter.webp" alt="Solar Net Metering System" className="spec-highlight-img" loading="lazy" width={452} height={324} />
+                  <img decoding="async" src="/projects/samruddhi-park/assets/images/amenities/solar-meter.webp" alt="Solar Net Metering System" className="spec-highlight-img" loading="lazy" width={452} height={324} />
                 </div>
                 <div className="spec-highlight-label">Solar Net-Meter</div>
               </div>

@@ -25,15 +25,17 @@ export default function usePageSetup({ title, description, bodyClass, stylesheet
       added.push(meta);
     }
 
-    let pending = stylesheets.length;
+    // Google Fonts use display=swap and must never block first paint.
+    const blocking = stylesheets.filter((h) => !h.startsWith('https://fonts.googleapis.com'));
+    let pending = blocking.length;
+    if (pending === 0) setReady(true);
     let cancelled = false;
     const done = () => { pending -= 1; if (pending <= 0 && !cancelled) setReady(true); };
     stylesheets.forEach((href) => {
       const link = document.createElement('link');
       link.rel = 'stylesheet';
       link.href = href;
-      link.onload = done;
-      link.onerror = done;
+      if (blocking.includes(href)) { link.onload = done; link.onerror = done; }
       document.head.appendChild(link);
       added.push(link);
     });

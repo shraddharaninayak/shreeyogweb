@@ -128,7 +128,7 @@ function AboutContent() {
           <div className="about-story__arch-wrapper">
             <div className="about-story__arch-echo"></div>
             <div className="about-story__arch-frame">
-              <img alt="Shreeyog residential architectural craft" className="about-story__arch-img" loading="lazy" src="/images/about-story-frame.webp" width={540} height={720} />
+              <img decoding="async" alt="Shreeyog residential architectural craft" className="about-story__arch-img" loading="lazy" src="/images/about-story-frame.webp" width={540} height={720} />
             </div>
           </div>
         </div>
@@ -150,7 +150,7 @@ function AboutContent() {
         <div className="about-journey__visual">
           <div className="about-journey__arch-wrapper">
             <div className="about-journey__arch-frame">
-              <img alt="Serene luxury terrace overlooking sunny green landscapes" className="about-journey__arch-img" loading="lazy" src="/images/about-journey-frame.webp" width={560} height={720} />
+              <img decoding="async" alt="Serene luxury terrace overlooking sunny green landscapes" className="about-journey__arch-img" loading="lazy" src="/images/about-journey-frame.webp" width={560} height={720} />
             </div>
             <div aria-hidden="true" className="about-journey__arch-echo"></div>
           </div>
@@ -239,7 +239,7 @@ function AboutContent() {
           <div className="about-portfolio__frame-wrapper">
             <div className="about-portfolio__frame-echo"></div>
             <div className="about-portfolio__frame">
-              <img alt="Shreeyog luxury residential projects" className="about-portfolio__img" loading="lazy" src="/images/about-portfolio-frame.webp" width={1280} height={720} />
+              <img decoding="async" alt="Shreeyog luxury residential projects" className="about-portfolio__img" loading="lazy" src="/images/about-portfolio-frame.webp" width={1280} height={720} />
             </div>
           </div>
         </div>

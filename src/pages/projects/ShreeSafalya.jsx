@@ -19,7 +19,7 @@ function ShreeSafalyaContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Safalya • Return to Overview">
-            <img src="/projects/safalya-brochure/assets/safalya-logo.webp" alt="SHREE Safalya - Live Ultra, Live Opulent" className="sidebar-logo-img" width={755} height={463} />
+            <img decoding="async" loading="lazy" src="/projects/safalya-brochure/assets/safalya-logo.webp" alt="SHREE Safalya - Live Ultra, Live Opulent" className="sidebar-logo-img" width={755} height={463} />
           </a>
           <div className="sidebar-location">Karmyogi Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>
@@ -137,7 +137,7 @@ function ShreeSafalyaContent() {
       <div className="sidebar-backdrop" id="sidebarBackdrop"></div>
       <div className="mobile-brochure-bar">
         <div className="mobile-bar-brand">
-          <img src="/projects/safalya-brochure/assets/safalya-logo-transparent.webp" alt="Shree Safalya" className="mobile-bar-logo" width={755} height={463} />
+          <img decoding="async" loading="lazy" src="/projects/safalya-brochure/assets/safalya-logo-transparent.webp" alt="Shree Safalya" className="mobile-bar-logo" width={755} height={463} />
           <div className="mobile-bar-title">
             {' '}Shree Safalya{' '}
             <span>Live Ultra, Live Opulent</span>

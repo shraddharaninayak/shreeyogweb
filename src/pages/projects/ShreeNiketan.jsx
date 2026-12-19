@@ -14,7 +14,7 @@ function ShreeNiketanContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-niketan/assets/logo-light.webp" alt="Shree Niketan Logo" className="sidebar-logo-img" width={770} height={321} />
+            <img decoding="async" loading="lazy" src="/projects/shree-niketan/assets/logo-light.webp" alt="Shree Niketan Logo" className="sidebar-logo-img" width={770} height={321} />
           </div>
           <div className="sidebar-location-sub">Gulmohar Colony, DGP Nagar Rd, Kamatwada, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -814,7 +814,7 @@ function ShreeNiketanContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-niketan/assets/images/page-1.webp" data-zoom-alt="Shree Niketan Brochure Spread 01 - Front Cover">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-niketan/assets/images/page-1.webp" alt="Shree Niketan Official Front Cover Spread" loading="lazy" width={2400} height={1700} />
+                  <img decoding="async" src="/projects/shree-niketan/assets/images/page-1.webp" alt="Shree Niketan Official Front Cover Spread" loading="lazy" width={2400} height={1700} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -834,7 +834,7 @@ function ShreeNiketanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-niketan/assets/images/page-2.webp" data-zoom-alt={"Shree Niketan Brochure Spread 02 - Elevation & Specifications"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-niketan/assets/images/page-2.webp" alt="Shree Niketan Elevation and Specifications Spread" loading="lazy" width={2880} height={1020} />
+                  <img decoding="async" src="/projects/shree-niketan/assets/images/page-2.webp" alt="Shree Niketan Elevation and Specifications Spread" loading="lazy" width={2880} height={1020} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -854,7 +854,7 @@ function ShreeNiketanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-niketan/assets/images/page-3.webp" data-zoom-alt={"Shree Niketan Brochure Spread 03 - Layout & Wing A Plan"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-niketan/assets/images/page-3.webp" alt="Shree Niketan Ground Layout and Wing A Floor Plan" loading="lazy" width={2880} height={1020} />
+                  <img decoding="async" src="/projects/shree-niketan/assets/images/page-3.webp" alt="Shree Niketan Ground Layout and Wing A Floor Plan" loading="lazy" width={2880} height={1020} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -874,7 +874,7 @@ function ShreeNiketanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-niketan/assets/images/page-4.webp" data-zoom-alt={"Shree Niketan Brochure Spread 04 - Wing B & Location Map"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-niketan/assets/images/page-4.webp" alt="Shree Niketan Wing B Plan and Location Roadmap" loading="lazy" width={2880} height={1020} />
+                  <img decoding="async" src="/projects/shree-niketan/assets/images/page-4.webp" alt="Shree Niketan Wing B Plan and Location Roadmap" loading="lazy" width={2880} height={1020} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -894,7 +894,7 @@ function ShreeNiketanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-niketan/assets/images/page-5.webp" data-zoom-alt={"Shree Niketan Brochure Spread 05 - Team & Credentials"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-niketan/assets/images/page-5.webp" alt="Shree Niketan Professional Team and Developers" loading="lazy" width={2400} height={1700} />
+                  <img decoding="async" src="/projects/shree-niketan/assets/images/page-5.webp" alt="Shree Niketan Professional Team and Developers" loading="lazy" width={2400} height={1700} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -914,7 +914,7 @@ function ShreeNiketanContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-niketan/assets/images/elevation.webp" data-zoom-alt="Shree Niketan Architectural 3D Elevation">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-niketan/assets/images/elevation.webp" alt="Shree Niketan Architectural 3D Elevation" loading="lazy" width={1024} height={611} />
+                  <img decoding="async" src="/projects/shree-niketan/assets/images/elevation.webp" alt="Shree Niketan Architectural 3D Elevation" loading="lazy" width={1024} height={611} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1126,7 +1126,7 @@ function ShreeNiketanContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-niketan/assets/logo-light.webp" alt="Shree Niketan Logo" className="footer-logo-img" width={770} height={321} />
+                <img decoding="async" loading="lazy" src="/projects/shree-niketan/assets/logo-light.webp" alt="Shree Niketan Logo" className="footer-logo-img" width={770} height={321} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 BHK Luxury Homes & Shops by Shreeyog Builders & Land Developers at Gulmohar Colony, DGP Nagar Rd, Kamatwada, Nashik."}{' '}</p>
               </div>
               <div className="footer-nav-col">

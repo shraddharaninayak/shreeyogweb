@@ -19,7 +19,7 @@ function ShreeNavashaktiContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Navashakti — Return to Overview">
-            <img src="/projects/shree-navashakti/assets/logo.webp" alt={"Shree Navashakti 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={1271} height={679} />
+            <img decoding="async" loading="lazy" src="/projects/shree-navashakti/assets/logo.webp" alt={"Shree Navashakti 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={1271} height={679} />
           </a>
           <div className="sidebar-location">Bhabha Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>

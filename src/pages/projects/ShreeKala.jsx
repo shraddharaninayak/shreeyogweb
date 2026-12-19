@@ -19,7 +19,7 @@ function ShreeKalaContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Kala Apartment — Return to Overview">
-            <img src="/projects/shree-kala/assets/logo.webp" alt="Shree Kala Apartment 2 BHK Luxurious Flats" className="sidebar-logo-img" width={694} height={535} />
+            <img decoding="async" loading="lazy" src="/projects/shree-kala/assets/logo.webp" alt="Shree Kala Apartment 2 BHK Luxurious Flats" className="sidebar-logo-img" width={694} height={535} />
           </a>
           <div className="sidebar-location">Rane Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -933,7 +933,7 @@ function ShreeKalaContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-kala/assets/logo.webp" alt="Shree Kala Apartment" className="footer-logo-img" width={694} height={535} />
+                <img decoding="async" loading="lazy" src="/projects/shree-kala/assets/logo.webp" alt="Shree Kala Apartment" className="footer-logo-img" width={694} height={535} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 BHK Luxurious Residences by Shreeyog Builders & Land Developers at Shree Ram Chowk, Ekta Colony, Rane Nagar, Nashik."}{' '}</p>
               </div>
               <div className="footer-nav-col">

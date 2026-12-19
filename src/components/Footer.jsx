@@ -6,7 +6,7 @@ export default function Footer({ id }) {
     <div className="footer__inner">
       <div className="footer__brand">
         <Link to="/#home" className="footer__logo-link" aria-label="Shreeyog Builders — Home">
-          <img src="/images/shreeyog-logo-light.webp" alt="Shreeyog Builders" className="footer__logo" width="165" loading="lazy" />
+          <img decoding="async" src="/images/shreeyog-logo-light.webp" alt="Shreeyog Builders" className="footer__logo" width="165" loading="lazy" />
         </Link>
         <p className="footer__tagline">
           Thoughtfully Designed. Beautifully Built.

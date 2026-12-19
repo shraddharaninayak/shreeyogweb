@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
+import Preloader from './components/Preloader.jsx';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 
 const Home = lazy(() => import('./pages/Home.jsx'));
@@ -51,6 +52,7 @@ function ScrollManager() {
 export default function App() {
   return (
     <>
+      <Preloader />
       <ScrollManager />
       <Suspense fallback={null}>
         <Routes>

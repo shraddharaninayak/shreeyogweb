@@ -141,7 +141,7 @@ function GalleryContent() {
                   }}
                 >
                   <div className="gallery-item__media">
-                    <img src={item.image} alt={item.title || 'Shreeyog Builders Photograph'} className="gallery-item__img" loading="lazy" />
+                    <img decoding="async" src={item.image} alt={item.title || 'Shreeyog Builders Photograph'} className="gallery-item__img" loading="lazy" />
                   </div>
                   <div className="gallery-item__content">
                     <span className="gallery-item__badge">{(item.category || '').toUpperCase()}</span>

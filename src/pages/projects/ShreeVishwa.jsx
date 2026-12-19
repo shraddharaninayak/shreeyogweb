@@ -39,7 +39,7 @@ function ShreeVishwaContent() {
           </button>
           <div className="sidebar-branding">
             <a href="#overview" className="sidebar-logo-card" title="Shree Vishwa — Return to Overview">
-              <img src="/projects/vishwa-brochure/assets/shree-vishwa-logo.webp" alt={"Shree Vishwa 2 & 3 BHK Premium Residency"} className="sidebar-logo-img" width={988} height={488} />
+              <img decoding="async" loading="lazy" src="/projects/vishwa-brochure/assets/shree-vishwa-logo.webp" alt={"Shree Vishwa 2 & 3 BHK Premium Residency"} className="sidebar-logo-img" width={988} height={488} />
             </a>
             <div className="sidebar-location">Bodhale Nagar, Nashik</div>
             <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>
@@ -264,7 +264,7 @@ function ShreeVishwaContent() {
                   </div>
                 </div>
                 <div className="legacy-image-frame">
-                  <img src="/projects/vishwa-brochure/assets/images/godaghat-sunset.webp" alt="Nashik Godaghat Cultural Heritage Sunset" loading="lazy" width={2682} height={1728} />
+                  <img decoding="async" src="/projects/vishwa-brochure/assets/images/godaghat-sunset.webp" alt="Nashik Godaghat Cultural Heritage Sunset" loading="lazy" width={2682} height={1728} />
                   <div className="legacy-image-caption">Nashik Godaghat • Cultural Heart of the City</div>
                 </div>
               </div>
@@ -279,7 +279,7 @@ function ShreeVishwaContent() {
               </div>
               <div className="arch-grid">
                 <div className="arch-card">
-                  <img src="/projects/vishwa-brochure/assets/images/aerial-elevation.webp" alt="Shree Vishwa Aerial 3D Render" loading="lazy" width={2610} height={1728} />
+                  <img decoding="async" src="/projects/vishwa-brochure/assets/images/aerial-elevation.webp" alt="Shree Vishwa Aerial 3D Render" loading="lazy" width={2610} height={1728} />
                 </div>
                 <div className="arch-content">
                   <p style={{ fontSize: "1.05rem", lineHeight: "1.8", color: "var(--nk-slate)", marginBottom: "1.5rem" }}>
@@ -314,7 +314,7 @@ function ShreeVishwaContent() {
             <div className="brochure-section-inner">
               <div className="interior-showcase">
                 <div className="interior-media">
-                  <img src="/projects/vishwa-brochure/assets/images/living-interior.webp" alt="Shree Vishwa Luxurious Living Room Interior" loading="lazy" width={2752} height={1728} />
+                  <img decoding="async" src="/projects/vishwa-brochure/assets/images/living-interior.webp" alt="Shree Vishwa Luxurious Living Room Interior" loading="lazy" width={2752} height={1728} />
                 </div>
                 <div className="interior-details">
                   <div className="section-label">Refined Living Environments</div>
@@ -368,19 +368,19 @@ function ShreeVishwaContent() {
               </div>
               <div className="amenities-master-grid">
                 <div className="amenities-large-card">
-                  <img src="/projects/vishwa-brochure/assets/images/garden-campus.webp" alt={"Shree Vishwa Garden Campus & Play Courts"} loading="lazy" width={2681} height={1728} />
+                  <img decoding="async" src="/projects/vishwa-brochure/assets/images/garden-campus.webp" alt={"Shree Vishwa Garden Campus & Play Courts"} loading="lazy" width={2681} height={1728} />
                 </div>
                 <div className="amenities-photo-strip">
                   <div className="amenity-photo-card">
-                    <img src="/projects/vishwa-brochure/assets/images/amenities/sitting-space.webp" alt="Illuminated Garden Sitting Space" loading="lazy" width={635} height={328} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/amenities/sitting-space.webp" alt="Illuminated Garden Sitting Space" loading="lazy" width={635} height={328} />
                     <div className="amenity-photo-title">Sitting Space</div>
                   </div>
                   <div className="amenity-photo-card">
-                    <img src="/projects/vishwa-brochure/assets/images/amenities/lawn.webp" alt="Manicured Green Lawn" loading="lazy" width={635} height={311} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/amenities/lawn.webp" alt="Manicured Green Lawn" loading="lazy" width={635} height={311} />
                     <div className="amenity-photo-title">Manicured Lawn</div>
                   </div>
                   <div className="amenity-photo-card">
-                    <img src="/projects/vishwa-brochure/assets/images/amenities/stage.webp" alt={"Amphitheater & Cultural Stage"} loading="lazy" width={635} height={311} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/amenities/stage.webp" alt={"Amphitheater & Cultural Stage"} loading="lazy" width={635} height={311} />
                     <div className="amenity-photo-title">Amphitheater Stage</div>
                   </div>
                 </div>
@@ -471,20 +471,20 @@ function ShreeVishwaContent() {
               <div className="ground-plan-wrapper">
                 <div className="ground-photos-col">
                   <div className="ground-photo-item">
-                    <img src="/projects/vishwa-brochure/assets/images/amenities/children-play.webp" alt="Children's Play Area" loading="lazy" width={635} height={328} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/amenities/children-play.webp" alt="Children's Play Area" loading="lazy" width={635} height={328} />
                     <div className="amenity-photo-title">Children's Play Area</div>
                   </div>
                   <div className="ground-photo-item">
-                    <img src="/projects/vishwa-brochure/assets/images/amenities/multipurpose-court.webp" alt="Multipurpose Court" loading="lazy" width={635} height={311} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/amenities/multipurpose-court.webp" alt="Multipurpose Court" loading="lazy" width={635} height={311} />
                     <div className="amenity-photo-title">Multipurpose Sports Court</div>
                   </div>
                   <div className="ground-photo-item">
-                    <img src="/projects/vishwa-brochure/assets/images/amenities/net-cricket.webp" alt="Net Cricket Facility" loading="lazy" width={635} height={311} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/amenities/net-cricket.webp" alt="Net Cricket Facility" loading="lazy" width={635} height={311} />
                     <div className="amenity-photo-title">Net Cricket Enclosure</div>
                   </div>
                 </div>
                 <div className="ground-blueprint-card">
-                  <img src="/projects/vishwa-brochure/assets/images/ground-floorplan.webp" alt="Shree Vishwa Ground Floor Master Plan" data-zoom-img="/projects/vishwa-brochure/assets/images/ground-floorplan.webp" data-zoom-caption={"Ground Floor Layout Plan • 18.00m Wide Road Access, Dual Lobbies & Amenities • Shree Vishwa"} loading="lazy" width={2399} height={1589} />
+                  <img decoding="async" src="/projects/vishwa-brochure/assets/images/ground-floorplan.webp" alt="Shree Vishwa Ground Floor Master Plan" data-zoom-img="/projects/vishwa-brochure/assets/images/ground-floorplan.webp" data-zoom-caption={"Ground Floor Layout Plan • 18.00m Wide Road Access, Dual Lobbies & Amenities • Shree Vishwa"} loading="lazy" width={2399} height={1589} />
                   <div className="blueprint-zoom-hint" data-zoom-img="/projects/vishwa-brochure/assets/images/ground-floorplan.webp" data-zoom-caption="Ground Floor Layout Plan • Shree Vishwa">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -508,7 +508,7 @@ function ShreeVishwaContent() {
               </div>
               <div className="specs-two-col">
                 <div className="specs-media-frame">
-                  <img src="/projects/vishwa-brochure/assets/images/street-elevation.webp" alt="Shree Vishwa Street Level View" loading="lazy" width={2540} height={1728} />
+                  <img decoding="async" src="/projects/vishwa-brochure/assets/images/street-elevation.webp" alt="Shree Vishwa Street Level View" loading="lazy" width={2540} height={1728} />
                 </div>
                 <div className="specs-list">
                   <div className="spec-item">
@@ -646,7 +646,7 @@ function ShreeVishwaContent() {
                 <p className="section-lead">{' '}A masterfully engineered 11-storey floor plate comprising dual residential wings (A' Wing and B' Wing), twin high-speed passenger elevators (1.90m × 1.90m), central stairways, integrated garbage chutes, electrical and fire duct shafts.{' '}</p>
               </div>
               <div className="blueprint-master-card">
-                <img src="/projects/vishwa-brochure/assets/images/typical-floorplan.webp" alt="Shree Vishwa Typical Floor Plan (1st to 11th Floor)" data-zoom-img="/projects/vishwa-brochure/assets/images/typical-floorplan.webp" data-zoom-caption={"Typical Floor Plan (1st to 11th Floor) • Wing A & Wing B • Shree Vishwa"} loading="lazy" width={2880} height={1145} />
+                <img decoding="async" src="/projects/vishwa-brochure/assets/images/typical-floorplan.webp" alt="Shree Vishwa Typical Floor Plan (1st to 11th Floor)" data-zoom-img="/projects/vishwa-brochure/assets/images/typical-floorplan.webp" data-zoom-caption={"Typical Floor Plan (1st to 11th Floor) • Wing A & Wing B • Shree Vishwa"} loading="lazy" width={2880} height={1145} />
                 <div className="blueprint-zoom-hint" data-zoom-img="/projects/vishwa-brochure/assets/images/typical-floorplan.webp" data-zoom-caption="Typical Floor Plan (1st to 11th Floor) • Shree Vishwa">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                     <circle cx="11" cy="11" r="8" />
@@ -694,11 +694,11 @@ function ShreeVishwaContent() {
                 <div className="unit-showcase-grid">
                   <div className="unit-card">
                     <h4>3D Axonometric View — 2 BHK</h4>
-                    <img src="/projects/vishwa-brochure/assets/images/axonometric-2bhk.webp" alt="3D Axonometric Model 2 BHK Flat" data-zoom-img="/projects/vishwa-brochure/assets/images/axonometric-2bhk.webp" data-zoom-caption="3D Axonometric Cutaway Model • 2 BHK Residence • Shree Vishwa" loading="lazy" width={1659} height={985} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/axonometric-2bhk.webp" alt="3D Axonometric Model 2 BHK Flat" data-zoom-img="/projects/vishwa-brochure/assets/images/axonometric-2bhk.webp" data-zoom-caption="3D Axonometric Cutaway Model • 2 BHK Residence • Shree Vishwa" loading="lazy" width={1659} height={985} />
                   </div>
                   <div className="unit-card">
                     <h4>Unit Architectural Plan — Flat A-104 to 1104</h4>
-                    <img src="/projects/vishwa-brochure/assets/images/unitplan-2bhk.webp" alt="2 BHK Unit Architectural Plan" data-zoom-img="/projects/vishwa-brochure/assets/images/unitplan-2bhk.webp" data-zoom-caption="2 BHK Unit Plan • Flat A-104 to 1104 • Shree Vishwa" loading="lazy" width={706} height={570} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/unitplan-2bhk.webp" alt="2 BHK Unit Architectural Plan" data-zoom-img="/projects/vishwa-brochure/assets/images/unitplan-2bhk.webp" data-zoom-caption="2 BHK Unit Plan • Flat A-104 to 1104 • Shree Vishwa" loading="lazy" width={706} height={570} />
                     <table className="unit-specs-table">
                       <thead>
                         <tr>
@@ -744,11 +744,11 @@ function ShreeVishwaContent() {
                 <div className="unit-showcase-grid">
                   <div className="unit-card">
                     <h4>3D Axonometric View — 3 BHK</h4>
-                    <img src="/projects/vishwa-brochure/assets/images/axonometric-3bhk.webp" alt="3D Axonometric Model 3 BHK Flat" data-zoom-img="/projects/vishwa-brochure/assets/images/axonometric-3bhk.webp" data-zoom-caption="3D Axonometric Cutaway Model • 3 BHK Residence • Shree Vishwa" loading="lazy" width={1517} height={898} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/axonometric-3bhk.webp" alt="3D Axonometric Model 3 BHK Flat" data-zoom-img="/projects/vishwa-brochure/assets/images/axonometric-3bhk.webp" data-zoom-caption="3D Axonometric Cutaway Model • 3 BHK Residence • Shree Vishwa" loading="lazy" width={1517} height={898} />
                   </div>
                   <div className="unit-card">
                     <h4>Unit Architectural Plan — Flat A-101 to 1101</h4>
-                    <img src="/projects/vishwa-brochure/assets/images/unitplan-3bhk.webp" alt="3 BHK Unit Architectural Plan" data-zoom-img="/projects/vishwa-brochure/assets/images/unitplan-3bhk.webp" data-zoom-caption="3 BHK Unit Plan • Flat A-101 to 1101 • Shree Vishwa" loading="lazy" width={846} height={570} />
+                    <img decoding="async" src="/projects/vishwa-brochure/assets/images/unitplan-3bhk.webp" alt="3 BHK Unit Architectural Plan" data-zoom-img="/projects/vishwa-brochure/assets/images/unitplan-3bhk.webp" data-zoom-caption="3 BHK Unit Plan • Flat A-101 to 1101 • Shree Vishwa" loading="lazy" width={846} height={570} />
                     <table className="unit-specs-table">
                       <thead>
                         <tr>
@@ -805,7 +805,7 @@ function ShreeVishwaContent() {
               </div>
               <div className="location-grid">
                 <div className="location-map-card">
-                  <img src="/projects/vishwa-brochure/assets/images/location-map.webp" alt="Shree Vishwa Strategic Location Plan Map" data-zoom-img="/projects/vishwa-brochure/assets/images/location-map.webp" data-zoom-caption="Location Plan Map • Bodhale Nagar, Tapovan Road • Shree Vishwa" loading="lazy" width={1658} height={1555} />
+                  <img decoding="async" src="/projects/vishwa-brochure/assets/images/location-map.webp" alt="Shree Vishwa Strategic Location Plan Map" data-zoom-img="/projects/vishwa-brochure/assets/images/location-map.webp" data-zoom-caption="Location Plan Map • Bodhale Nagar, Tapovan Road • Shree Vishwa" loading="lazy" width={1658} height={1555} />
                   <div className="blueprint-zoom-hint" data-zoom-img="/projects/vishwa-brochure/assets/images/location-map.webp" data-zoom-caption="Location Plan Map • Shree Vishwa">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -964,7 +964,7 @@ function ShreeVishwaContent() {
             </svg>
           </button>
           <div className="enquiry-modal__header">
-            <img src="/projects/vishwa-brochure/assets/shree-vishwa-logo.webp" alt="Shree Vishwa" className="enquiry-modal__logo" width={988} height={488} />
+            <img decoding="async" loading="lazy" src="/projects/vishwa-brochure/assets/shree-vishwa-logo.webp" alt="Shree Vishwa" className="enquiry-modal__logo" width={988} height={488} />
             <h3 className="enquiry-modal__title">Shree Vishwa</h3>
             <p className="enquiry-modal__subtitle">{"2 & 3 BHK Premium Residency • Bodhale Nagar, Nashik"}</p>
           </div>

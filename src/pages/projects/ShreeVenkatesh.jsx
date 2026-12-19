@@ -19,7 +19,7 @@ function ShreeVenkateshContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Venkatesh Park • Return to Overview">
-            <img src="/projects/venkatesh-brochure/assets/venkatesh-logo.webp" alt={"SHREE Venkatesh PARK - 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={924} height={496} />
+            <img decoding="async" loading="lazy" src="/projects/venkatesh-brochure/assets/venkatesh-logo.webp" alt={"SHREE Venkatesh PARK - 2 & 3 BHK Luxurious Flats"} className="sidebar-logo-img" width={924} height={496} />
           </a>
           <div className="sidebar-location">Khode Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>
@@ -123,7 +123,7 @@ function ShreeVenkateshContent() {
       <div className="sidebar-backdrop" id="sidebarBackdrop"></div>
       <div className="mobile-brochure-bar">
         <div className="mobile-bar-brand">
-          <img src="/projects/venkatesh-brochure/assets/venkatesh-logo.webp" alt="Shree Venkatesh Park" className="mobile-bar-logo" width={924} height={496} />
+          <img decoding="async" loading="lazy" src="/projects/venkatesh-brochure/assets/venkatesh-logo.webp" alt="Shree Venkatesh Park" className="mobile-bar-logo" width={924} height={496} />
           <div className="mobile-bar-title">
             {' '}Venkatesh Park{' '}
             <span>{"2 & 3 BHK Luxurious Flats"}</span>

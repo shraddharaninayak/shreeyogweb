@@ -14,7 +14,7 @@ function ShreePadmaContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-padma/assets/logo-light.webp" alt="Shree Padma Logo" className="sidebar-logo-img" width={1380} height={740} />
+            <img decoding="async" loading="lazy" src="/projects/shree-padma/assets/logo-light.webp" alt="Shree Padma Logo" className="sidebar-logo-img" width={1380} height={740} />
           </div>
           <div className="sidebar-location-sub">Indira Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -959,7 +959,7 @@ function ShreePadmaContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-padma/assets/images/page-1.jpg" data-zoom-alt={"Shree Padma Cover, MahaRERA & Project Team"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-padma/assets/images/page-1.jpg" alt="Shree Padma Official Cover and Team Credits" loading="lazy" width={2880} height={1027} />
+                  <img decoding="async" src="/projects/shree-padma/assets/images/page-1.jpg" alt="Shree Padma Official Cover and Team Credits" loading="lazy" width={2880} height={1027} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution spread">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -979,7 +979,7 @@ function ShreePadmaContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-padma/assets/images/page-2.webp" data-zoom-alt={"Shree Padma Legacy & Family Lifestyle"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-padma/assets/images/page-2.webp" alt="Shree Padma Builder Legacy and Garden Sitting" loading="lazy" width={2880} height={1027} />
+                  <img decoding="async" src="/projects/shree-padma/assets/images/page-2.webp" alt="Shree Padma Builder Legacy and Garden Sitting" loading="lazy" width={2880} height={1027} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution spread">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -999,7 +999,7 @@ function ShreePadmaContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-padma/assets/images/page-3.webp" data-zoom-alt="Shree Padma 3D Elevation Perspective">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-padma/assets/images/page-3.webp" alt="Shree Padma 3D Architectural Elevation Spread" loading="lazy" width={2880} height={1027} />
+                  <img decoding="async" src="/projects/shree-padma/assets/images/page-3.webp" alt="Shree Padma 3D Architectural Elevation Spread" loading="lazy" width={2880} height={1027} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution spread">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1019,7 +1019,7 @@ function ShreePadmaContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-padma/assets/images/page-4.webp" data-zoom-alt={"Shree Padma Ground Floor Parking & Garden Plan"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-padma/assets/images/page-4.webp" alt="Shree Padma Ground Floor Plan Spread" loading="lazy" width={2880} height={1027} />
+                  <img decoding="async" src="/projects/shree-padma/assets/images/page-4.webp" alt="Shree Padma Ground Floor Plan Spread" loading="lazy" width={2880} height={1027} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution spread">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1039,7 +1039,7 @@ function ShreePadmaContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-padma/assets/images/page-5.webp" data-zoom-alt="Shree Padma Typical Floor Plan (1st to 4th Floor)">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-padma/assets/images/page-5.webp" alt="Shree Padma Typical Floor Plan Spread" loading="lazy" width={2880} height={1027} />
+                  <img decoding="async" src="/projects/shree-padma/assets/images/page-5.webp" alt="Shree Padma Typical Floor Plan Spread" loading="lazy" width={2880} height={1027} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution spread">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1059,7 +1059,7 @@ function ShreePadmaContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-padma/assets/images/page-6.webp" data-zoom-alt={"Shree Padma Amenities, Specifications & Location Map"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-padma/assets/images/page-6.webp" alt="Shree Padma Specifications and Location Plan Spread" loading="lazy" width={2880} height={1027} />
+                  <img decoding="async" src="/projects/shree-padma/assets/images/page-6.webp" alt="Shree Padma Specifications and Location Plan Spread" loading="lazy" width={2880} height={1027} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution spread">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1316,7 +1316,7 @@ function ShreePadmaContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-padma/assets/logo-light.webp" alt="Shree Padma Logo" className="footer-logo-img" width={1380} height={740} />
+                <img decoding="async" loading="lazy" src="/projects/shree-padma/assets/logo-light.webp" alt="Shree Padma Logo" className="footer-logo-img" width={1380} height={740} />
                 <p className="footer-brand-desc">{' '}{"Completed 2 & 3 BHK Premium Flats by Shreeyog Builders & Land Developers opposite Cambridge School, Indira Nagar, Nashik. MahaRERA Reg. No.: P51600019778."}{' '}</p>
               </div>
               <div className="footer-nav-col">

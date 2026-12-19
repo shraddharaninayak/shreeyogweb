@@ -14,7 +14,7 @@ function ShreeShakuntalContent() {
       <aside className="brochure-sidebar" id="brochureSidebar">
         <div className="sidebar-branding">
           <div className="sidebar-logo-wrap">
-            <img src="/projects/shree-shakuntal/assets/logo-light.webp" alt="Shree Shakuntal Logo" className="sidebar-logo-img" width={985} height={655} />
+            <img decoding="async" loading="lazy" src="/projects/shree-shakuntal/assets/logo-light.webp" alt="Shree Shakuntal Logo" className="sidebar-logo-img" width={985} height={655} />
           </div>
           <div className="sidebar-location-sub">Near Saraf Lawn, Indira Nagar, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Land Developers"}</div>
@@ -769,7 +769,7 @@ function ShreeShakuntalContent() {
             <div className="gallery-grid">
               <div className="gallery-item" data-zoom-img="/projects/shree-shakuntal/assets/images/page-1.webp" data-zoom-alt="Shree Shakuntal Brochure Spread 01 - Front Cover">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-shakuntal/assets/images/page-1.webp" alt="Shree Shakuntal Official Front Cover Spread" loading="lazy" width={2880} height={1217} />
+                  <img decoding="async" src="/projects/shree-shakuntal/assets/images/page-1.webp" alt="Shree Shakuntal Official Front Cover Spread" loading="lazy" width={2880} height={1217} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -789,7 +789,7 @@ function ShreeShakuntalContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-shakuntal/assets/images/page-2.webp" data-zoom-alt={"Shree Shakuntal Brochure Spread 02 - Elevation & Overview"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-shakuntal/assets/images/page-2.webp" alt="Shree Shakuntal Architectural Elevation Spread" loading="lazy" width={2880} height={1217} />
+                  <img decoding="async" src="/projects/shree-shakuntal/assets/images/page-2.webp" alt="Shree Shakuntal Architectural Elevation Spread" loading="lazy" width={2880} height={1217} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -809,7 +809,7 @@ function ShreeShakuntalContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-shakuntal/assets/images/page-3.webp" data-zoom-alt={"Shree Shakuntal Brochure Spread 03 - Parking & Floor Plans"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-shakuntal/assets/images/page-3.webp" alt="Shree Shakuntal Parking and Floor Plans Spread" loading="lazy" width={2880} height={1217} />
+                  <img decoding="async" src="/projects/shree-shakuntal/assets/images/page-3.webp" alt="Shree Shakuntal Parking and Floor Plans Spread" loading="lazy" width={2880} height={1217} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -829,7 +829,7 @@ function ShreeShakuntalContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-shakuntal/assets/images/page-4.webp" data-zoom-alt={"Shree Shakuntal Brochure Spread 04 - Amenities & Location"}>
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-shakuntal/assets/images/page-4.webp" alt="Shree Shakuntal Amenities, Specs and Location Spread" loading="lazy" width={2880} height={1217} />
+                  <img decoding="async" src="/projects/shree-shakuntal/assets/images/page-4.webp" alt="Shree Shakuntal Amenities, Specs and Location Spread" loading="lazy" width={2880} height={1217} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -849,7 +849,7 @@ function ShreeShakuntalContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-shakuntal/assets/images/elevation.webp" data-zoom-alt="Shree Shakuntal Architectural Elevation">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-shakuntal/assets/images/elevation.webp" alt="Shree Shakuntal Architectural Elevation" loading="lazy" width={868} height={647} />
+                  <img decoding="async" src="/projects/shree-shakuntal/assets/images/elevation.webp" alt="Shree Shakuntal Architectural Elevation" loading="lazy" width={868} height={647} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -869,7 +869,7 @@ function ShreeShakuntalContent() {
               </div>
               <div className="gallery-item" data-zoom-img="/projects/shree-shakuntal/assets/images/front-cover.webp" data-zoom-alt="Shree Shakuntal Official Front Cover">
                 <div className="gallery-item-media">
-                  <img src="/projects/shree-shakuntal/assets/images/front-cover.webp" alt="Shree Shakuntal Official Front Cover" loading="lazy" width={1746} height={1476} />
+                  <img decoding="async" src="/projects/shree-shakuntal/assets/images/front-cover.webp" alt="Shree Shakuntal Official Front Cover" loading="lazy" width={1746} height={1476} />
                   <div className="gallery-zoom-badge" title="Click to view high-resolution scan">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                       <circle cx="11" cy="11" r="8" />
@@ -1139,7 +1139,7 @@ function ShreeShakuntalContent() {
           <div className="section-container">
             <div className="footer-content">
               <div className="footer-brand-wrap">
-                <img src="/projects/shree-shakuntal/assets/logo-light.webp" alt="Shree Shakuntal Logo" className="footer-logo-img" width={985} height={655} />
+                <img decoding="async" loading="lazy" src="/projects/shree-shakuntal/assets/logo-light.webp" alt="Shree Shakuntal Logo" className="footer-logo-img" width={985} height={655} />
                 <p className="footer-brand-desc">{' '}{"Completed 1 & 2 BHK Premium Residences by Shreeyog Builders & Land Developers at Near Saraf Lawn, Indira Nagar, Nashik."}{' '}</p>
               </div>
               <div className="footer-nav-col">

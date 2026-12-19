@@ -19,7 +19,7 @@ function ShreeMalharContent() {
         </button>
         <div className="sidebar-branding">
           <a href="#overview" className="sidebar-logo-card" title="Shree Malhar • Return to Overview">
-            <img src="/projects/malhar-brochure/assets/malhar-logo.webp" alt="SHREE Malhar - 3 BHK Luxurious Flats" className="sidebar-logo-img" width={867} height={482} />
+            <img decoding="async" loading="lazy" src="/projects/malhar-brochure/assets/malhar-logo.webp" alt="SHREE Malhar - 3 BHK Luxurious Flats" className="sidebar-logo-img" width={867} height={482} />
           </a>
           <div className="sidebar-location">Gangapur Road, Nashik</div>
           <div className="sidebar-developer">{"Shreeyog Builders & Developers"}</div>
@@ -116,7 +116,7 @@ function ShreeMalharContent() {
       <div className="sidebar-backdrop" id="sidebarBackdrop"></div>
       <div className="mobile-brochure-bar">
         <div className="mobile-bar-brand">
-          <img src="/projects/malhar-brochure/assets/malhar-logo-transparent.webp" alt="Shree Malhar" className="mobile-bar-logo" width={867} height={482} />
+          <img decoding="async" loading="lazy" src="/projects/malhar-brochure/assets/malhar-logo-transparent.webp" alt="Shree Malhar" className="mobile-bar-logo" width={867} height={482} />
           <div className="mobile-bar-title">
             {' '}Shree Malhar{' '}
             <span>3 BHK Luxurious Flats</span>

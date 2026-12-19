@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
+import ProjectTopLinks from '../../components/ProjectTopLinks.jsx';
 import css from '../../styles/projects/shree-neelkanth.css?url';
 import usePageSetup from '../../hooks/usePageSetup.js';
 import useBrochureBehavior from '../../hooks/useBrochureBehavior.js';
 import legacyInit from './behavior/shree-neelkanth.js';
 
-const FONTS = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600;700&display=swap";
+const FONTS = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..800;1,400..600&family=Manrope:wght@300..700&display=swap";
 
 function ShreeNeelkanthContent() {
   const ref = useBrochureBehavior(legacyInit);
@@ -85,8 +86,11 @@ function ShreeNeelkanthContent() {
           </ul>
         </nav>
         <div className="sidebar-footer">
+          <Link to="/" className="sidebar-btn-return">
+            <span>Home</span>
+          </Link>
           <Link to="/projects" className="sidebar-btn-return" id="sidebarReturnBtn" title="Return to Shreeyog Builders Projects">
-            <span>← Return to Website</span>
+            <span>← All Projects</span>
           </Link>
           <div className="sidebar-action-buttons">
             <a href="/projects/neelkanth-brochure/brochure.pdf" download="Shri-Neelkanth-Project-Brochure.pdf" className="sidebar-btn-pdf" title="Download original high-resolution PDF brochure">
@@ -134,12 +138,14 @@ function ShreeNeelkanthContent() {
             <span>Menu</span>
           </button>
           <img decoding="async" loading="lazy" src="/projects/neelkanth-brochure/assets/images/neelkanth-logo.webp" alt="Shree Neelkanth" className="mobile-header-logo-img" width={821} height={319} />
+          <ProjectTopLinks />
           <div className="mobile-header-actions">
             <a href="/projects/neelkanth-brochure/brochure.pdf" download="Shri-Neelkanth-Project-Brochure.pdf" className="mobile-header-btn-pdf">{' '}PDF{' '}</a>
           </div>
         </header>
         <header className="brochure-desktop-header">
           <div className="desktop-header-left">
+            <ProjectTopLinks />
             <div className="desktop-header-brand-tag">
               {' '}Shree{' '}
               <span>Neelkanth</span>

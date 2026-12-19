@@ -1,5 +1,7 @@
 import { lazy, Suspense, useEffect } from 'react';
 import Preloader from './components/Preloader.jsx';
+import MotionRoot from './motion/useGsapMotion.js';
+import BackToTop from './components/BackToTop.jsx';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 
 const Home = lazy(() => import('./pages/Home.jsx'));
@@ -53,7 +55,9 @@ export default function App() {
   return (
     <>
       <Preloader />
+      <BackToTop />
       <ScrollManager />
+      <MotionRoot />
       <Suspense fallback={null}>
         <Routes>
           <Route path="/" element={<Home />} />

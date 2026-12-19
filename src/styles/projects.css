@@ -20,8 +20,8 @@
   --proj-text-muted: #4A4541;
   --proj-text-subtle: #6B645E;
   --proj-border: rgba(163, 20, 26, 0.22);
-  --serif: 'Fraunces', Georgia, serif;
-  --sans: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Manrope', system-ui, sans-serif;
   --container-width: 92vw;
 }
 
@@ -32,7 +32,7 @@
 body.projects-page {
   background-color: var(--proj-bg);
   color: var(--proj-text-dark);
-  font-family: var(--sans);
+  font-family: 'Manrope', system-ui, sans-serif;
   margin: 0;
   padding: 0;
   overflow-x: hidden;
@@ -125,7 +125,7 @@ body.projects-page {
 }
 
 .projects-page .nav__menu-label {
-  font-family: var(--sans, 'Outfit', sans-serif) !important;
+  font-family: 'Manrope', system-ui, sans-serif !important;
   font-size: 0.72rem !important;
   font-weight: 500 !important;
   letter-spacing: 0.18em !important;
@@ -178,7 +178,7 @@ body.projects-page {
   display: inline-flex !important;
   align-items: center !important;
   gap: 0.55rem !important;
-  font-family: var(--sans, 'Outfit', sans-serif) !important;
+  font-family: 'Manrope', system-ui, sans-serif !important;
   font-size: 0.74rem !important;
   font-weight: 500 !important;
   letter-spacing: 0.12em !important;
@@ -286,7 +286,7 @@ body.projects-page {
   display: inline-flex;
   align-items: center;
   gap: 1rem;
-  font-family: var(--sans);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.28em;
@@ -305,7 +305,7 @@ body.projects-page {
 }
 
 .projects-hero__heading {
-  font-family: var(--serif);
+  font-family: 'Playfair Display', Georgia, serif;
   font-size: clamp(2.85rem, 4.5vw, 4.35rem);
   font-weight: 300;
   line-height: 1.08;
@@ -322,7 +322,7 @@ body.projects-page {
 }
 
 .projects-hero__subtext {
-  font-family: var(--sans);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: clamp(0.94rem, 1.08vw, 1.05rem);
   font-weight: 300;
   line-height: 1.72;
@@ -409,7 +409,7 @@ body.projects-page {
   gap: 0.65rem;
   background: transparent;
   border: 1px solid transparent;
-  font-family: var(--sans);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -693,7 +693,7 @@ body.projects-page {
 
 /* Project Configuration Heading */
 .project-card__config {
-  font-family: var(--serif, 'Fraunces', Georgia, serif);
+  font-family: 'Playfair Display', Georgia, serif;
   font-size: 1.05rem;
   font-weight: 700;
   color: #1C1917;
@@ -714,7 +714,7 @@ body.projects-page {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.8rem;
   color: #4A4541;
   font-weight: 500;
@@ -739,7 +739,7 @@ body.projects-page {
   border: 1.2px solid #A3141A;
   background: rgba(163, 20, 26, 0.12);
   color: #7E0F14;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.64rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -769,7 +769,7 @@ body.projects-page {
   color: #FFFDF8;
   padding: 0.62rem 0.85rem;
   border-radius: 999px;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -809,7 +809,7 @@ body.projects-page {
   color: #1C1917;
   padding: 0.62rem 0.85rem;
   border-radius: 999px;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -1336,7 +1336,7 @@ body.projects-page {
 
 .enquiry-modal__eyebrow {
   display: block;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -1346,7 +1346,7 @@ body.projects-page {
 }
 
 .enquiry-modal__title {
-  font-family: var(--serif, 'Fraunces', Georgia, serif);
+  font-family: 'Playfair Display', Georgia, serif;
   font-size: 2.15rem;
   font-weight: 500;
   line-height: 1.18;
@@ -1356,7 +1356,7 @@ body.projects-page {
 }
 
 .enquiry-modal__subtitle {
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.86rem;
   color: #4A4541;
   line-height: 1.45;
@@ -1375,7 +1375,7 @@ body.projects-page {
   background: transparent;
   border: none;
   padding: 0.65rem 0 0.75rem;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -1409,7 +1409,7 @@ body.projects-page {
 
 .enquiry-modal__form label {
   display: block;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.64rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -1428,7 +1428,7 @@ body.projects-page {
 .enquiry-modal__form textarea {
   width: 100%;
   box-sizing: border-box;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.86rem;
   color: #1C1917;
   background: #FFFFFF;
@@ -1474,7 +1474,7 @@ body.projects-page {
 
 .enquiry-modal__form .form-error {
   display: block;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.65rem;
   color: #A3141A;
   margin-top: 0.3rem;
@@ -1496,7 +1496,7 @@ body.projects-page {
   border: none;
   border-radius: 5px;
   padding: 0.95rem 1.5rem;
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -1545,7 +1545,7 @@ body.projects-page {
 }
 
 .enquiry-modal__success h4 {
-  font-family: var(--serif, 'Fraunces', Georgia, serif);
+  font-family: 'Playfair Display', Georgia, serif;
   font-size: 1.35rem;
   color: #1C1917;
   margin: 0 0 0.35rem;
@@ -1553,7 +1553,7 @@ body.projects-page {
 }
 
 .enquiry-modal__success p {
-  font-family: var(--sans, 'Outfit', sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.84rem;
   color: #4A4541;
   line-height: 1.45;
@@ -1894,7 +1894,7 @@ body.projects-page {
 }
 
 .projects-page .about-final-cta__heading {
-  font-family: var(--serif, 'Fraunces', Georgia, serif);
+  font-family: 'Playfair Display', Georgia, serif;
   font-size: clamp(2.6rem, 4.6vw, 4.2rem);
   font-weight: 300;
   line-height: 1.14;
@@ -1903,7 +1903,7 @@ body.projects-page {
 }
 
 .projects-page .about-final-cta__subtext {
-  font-family: var(--sans, 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: clamp(0.95rem, 1.2vw, 1.15rem);
   line-height: 1.75;
   color: rgba(255, 253, 248, 0.84);
@@ -1923,7 +1923,7 @@ body.projects-page {
   text-decoration: none;
   padding: 1.15rem 3rem;
   border-radius: 4px;
-  font-family: var(--sans, 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif);
+  font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -2079,28 +2079,72 @@ body.projects-page {
 }
 
 /* ==========================================================
-   CRIMSON / MARIGOLD / WARM-WHITE QA RETUNE
+   BOLD EDITORIAL LAYER — Playfair Display / Manrope
    ========================================================== */
-.projects-hero__heading { letter-spacing: -0.022em; line-height: 1.06; font-weight: 400; }
-.projects-hero__heading em { letter-spacing: -0.015em; }
-.projects-hero__subtext { font-weight: 400; color: rgba(255, 253, 248, 0.92); }
+:root { --paper: #FFFDF8; --paper-2: #F6EFE3; --crimson: #A3141A; --crimson-deep: #7E0F14; --marigold: #F5B400; --ink: #1C1917; }
 
-/* Filter tabs: stronger ink text, marigold icon on active pill */
-.projects-filter-tab { font-weight: 600; letter-spacing: 0.12em; color: var(--ink, #1C1917); }
-.projects-filter-tab:hover { color: var(--crimson, #A3141A); }
-.projects-filter-tab--active:hover { color: #FFFFFF !important; }
+.projects-hero__heading {
+  font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
+  font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.05; letter-spacing: -0.02em;
+}
+.projects-hero__heading em { font-style: italic; font-weight: 500; color: var(--marigold); letter-spacing: -0.01em; }
+.projects-hero__subtext { font-weight: 500; color: rgba(255, 253, 248, 0.92); }
+.projects-hero__eyebrow {
+  font-family: 'Manrope', system-ui, sans-serif; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.18em; font-size: 0.76rem;
+}
+.projects-hero__eyebrow-line { height: 3px; background: linear-gradient(90deg, var(--crimson) 0 70%, var(--marigold) 70% 100%); }
+
+/* Section rhythm */
+.projects-filter-section { background: var(--paper-2); border-bottom: 3px solid var(--crimson); }
+.projects-catalog-section, .projects-catalog { background: var(--paper); }
+
+/* Filter pills */
+.projects-filter-tab {
+  font-family: 'Manrope', system-ui, sans-serif; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.14em; color: var(--ink); border-radius: 999px;
+  transition: background .25s ease, color .25s ease;
+}
+.projects-filter-tab:hover { color: var(--crimson); }
+.projects-filter-tab--active, .projects-filter-tab--active:hover {
+  background: var(--crimson); color: #FFFDF8 !important; box-shadow: none;
+}
+.projects-filter-tab--active .projects-filter-tab__icon { color: var(--marigold); }
 .projects-filter-divider { background: rgba(28, 25, 23, 0.22); }
 
 /* Cards */
-.project-card__config { font-weight: 600; letter-spacing: -0.012em; font-size: 1.1rem; }
-.project-card__location { color: #3A3532; letter-spacing: 0.04em; font-size: 0.82rem; }
+.project-card {
+  background: #fff; border: 1px solid rgba(28, 25, 23, 0.14); border-top: 4px solid var(--crimson);
+  border-radius: 4px; box-shadow: none;
+  transition: transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s ease, border-top-color .25s ease;
+}
+.project-card:hover {
+  transform: translateY(-8px); border-top-color: var(--marigold);
+  box-shadow: 0 22px 40px -18px rgba(126, 15, 20, 0.35);
+}
+.project-card__config {
+  font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 1.3rem;
+  letter-spacing: -0.01em; color: var(--ink);
+}
+.project-card__location { color: #3A3532; font-weight: 500; letter-spacing: 0.04em; font-size: 0.84rem; }
 .project-card__meta-divider { color: rgba(28, 25, 23, 0.3); }
-.project-card__status-pill { font-size: 0.66rem; }
+.project-card__status-pill {
+  font-family: 'Manrope', system-ui, sans-serif; font-size: 0.66rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.14em;
+}
+.project-card__btn-explore, .project-card__btn-enquire {
+  font-family: 'Manrope', system-ui, sans-serif; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.14em; transition: background .25s ease, color .25s ease, transform .25s ease;
+}
+.project-card__btn-explore { background: var(--crimson); color: #FFFDF8; border: 1px solid var(--crimson); }
+.project-card__btn-explore:hover { background: var(--crimson-deep); transform: translateY(-1px); }
+.project-card__btn-enquire { background: transparent; color: var(--crimson); border: 1px solid var(--crimson); }
+.project-card__btn-enquire:hover { background: var(--marigold); border-color: var(--marigold); color: var(--ink); }
 
-/* Final CTA band */
-.projects-page .about-final-cta { background: linear-gradient(100deg, #7E0F14 0%, #8F1218 55%, #A3141A 100%); }
-.projects-page .about-final-cta__mountain-layer { mix-blend-mode: soft-light; opacity: 0.55 !important; filter: grayscale(1) contrast(1.1); }
-.projects-page .about-final-cta__heading { letter-spacing: -0.02em; font-weight: 400; line-height: 1.08; }
-.projects-page .about-final-cta__subtext { color: rgba(255, 253, 248, 0.92); }
-.projects-page .about-final-cta__btn { background: var(--marigold, #F5B400); color: var(--ink, #1C1917); font-weight: 700; letter-spacing: 0.18em; }
+/* Final CTA crimson band */
+.projects-page .about-final-cta { background: var(--crimson-deep); border-top: 4px solid var(--marigold); }
+.projects-page .about-final-cta__mountain-layer { mix-blend-mode: soft-light; opacity: 0.4 !important; filter: grayscale(1) contrast(1.1); }
+.projects-page .about-final-cta__heading { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; font-size: clamp(2.4rem, 5vw, 4.2rem); }
+.projects-page .about-final-cta__subtext { color: rgba(255, 253, 248, 0.92); font-weight: 500; }
+.projects-page .about-final-cta__btn { background: var(--marigold); color: var(--ink); font-weight: 800; text-transform: uppercase; letter-spacing: 0.18em; }
 .projects-page .about-final-cta__btn:hover { background: #FFC933; }

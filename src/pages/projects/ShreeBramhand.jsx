@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
+import ProjectTopLinks from '../../components/ProjectTopLinks.jsx';
 import css from '../../styles/projects/shree-bramhand.css?url';
 import usePageSetup from '../../hooks/usePageSetup.js';
 import useBrochureBehavior from '../../hooks/useBrochureBehavior.js';
 import legacyInit from './behavior/shree-bramhand.js';
 
-const FONTS = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600;700&display=swap";
+const FONTS = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..800;1,400..600&family=Manrope:wght@300..700&display=swap";
 
 function ShreeBramhandContent() {
   const ref = useBrochureBehavior(legacyInit);
@@ -92,12 +93,15 @@ function ShreeBramhandContent() {
           </ul>
         </nav>
         <div className="sidebar-footer">
+          <Link to="/" className="sidebar-btn-return">
+            <span>Home</span>
+          </Link>
           <Link to="/projects" className="sidebar-btn-return" title="Return to Projects Catalog">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
               <path d="M19 12H5M12 19l-7-7 7-7" />
             </svg>
             {' '}
-            <span>← Return to Projects</span>
+            <span>← All Projects</span>
           </Link>
           <div className="sidebar-actions">
             <a href="/projects/bramhand-brochure/brochure.pdf" download="Shree-Bramhand-Brochure.pdf" className="sidebar-action-btn sidebar-action-btn--outline" title="Download Original PDF Brochure">
@@ -126,6 +130,7 @@ function ShreeBramhandContent() {
       <main className="brochure-main-area">
         <header className="brochure-topbar">
           <img decoding="async" loading="lazy" src="/projects/bramhand-brochure/assets/logo.webp" alt="Shree Bramhand" className="brochure-topbar__logo" width={991} height={479} />
+          <ProjectTopLinks />
           <button type="button" className="brochure-topbar__toggle" id="sidebarToggle" aria-label="Open Navigation">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <line x1="3" y1="12" x2="21" y2="12" />

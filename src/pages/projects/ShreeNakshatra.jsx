@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
+import ProjectTopLinks from '../../components/ProjectTopLinks.jsx';
 import css from '../../styles/projects/shree-nakshatra.css?url';
 import usePageSetup from '../../hooks/usePageSetup.js';
 import useBrochureBehavior from '../../hooks/useBrochureBehavior.js';
 import legacyInit from './behavior/shree-nakshatra.js';
 
-const FONTS = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600;700&display=swap";
+const FONTS = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..800;1,400..600&family=Manrope:wght@300..700&display=swap";
 
 function ShreeNakshatraContent() {
   const ref = useBrochureBehavior(legacyInit);
@@ -100,12 +101,15 @@ function ShreeNakshatraContent() {
           </ul>
         </nav>
         <div className="sidebar-footer">
+          <Link to="/" className="sidebar-btn-return">
+            <span>Home</span>
+          </Link>
           <Link to="/projects" className="sidebar-btn-return">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
               <path d="M19 12H5M12 19l-7-7 7-7" />
             </svg>
             {' '}
-            <span>Back to Projects</span>
+            <span>All Projects</span>
           </Link>
           <div className="sidebar-actions">
             <a href="/projects/shree-nakshatra/brochure.pdf" target="_blank" rel="noopener" className="sidebar-action-btn sidebar-action-btn--outline" title="Open official brochure PDF in browser">
@@ -136,6 +140,7 @@ function ShreeNakshatraContent() {
           </svg>
         </button>
         <div className="mobile-header-brand">Shree Nakshatra</div>
+        <ProjectTopLinks />
         <div className="mobile-header-actions">
           <a href="/projects/shree-nakshatra/brochure.pdf" target="_blank" rel="noopener" className="mobile-header-btn" title="Download official PDF brochure">PDF</a>
           <button type="button" className="mobile-header-btn" data-open-enquiry="" data-enquiry-type="general" data-project-name="Shree Nakshatra">Enquire</button>
@@ -151,6 +156,7 @@ function ShreeNakshatraContent() {
               {' '}
               <span>All Projects</span>
             </Link>
+            <ProjectTopLinks />
             <div className="header-project-title">Shree Nakshatra — 2 BHK Apartment</div>
           </div>
           <div className="header-meta-right">

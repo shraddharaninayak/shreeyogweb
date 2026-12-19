@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom';
+import ProjectTopLinks from '../../components/ProjectTopLinks.jsx';
 import css from '../../styles/projects/shree-anant.css?url';
 import usePageSetup from '../../hooks/usePageSetup.js';
 import useBrochureBehavior from '../../hooks/useBrochureBehavior.js';
 
-const FONTS = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap";
+const FONTS = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..800;1,400..600&family=Manrope:wght@300..700&display=swap";
 
 function ShreeAnantContent() {
   const ref = useBrochureBehavior();
@@ -85,12 +86,15 @@ function ShreeAnantContent() {
           </ul>
         </nav>
         <div className="sidebar-footer">
-          <Link to="/projects" className="sidebar-btn-return" title="Return to Projects Catalog">
+          <Link to="/" className="sidebar-btn-return">
+            <span>Home</span>
+          </Link>
+          <Link to="/projects" className="sidebar-btn-return" title="All Projects Catalog">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
               <path d="M19 12H5M12 19l-7-7 7-7" />
             </svg>
             {' '}
-            <span>← Return to Website</span>
+            <span>← All Projects</span>
           </Link>
           <div className="sidebar-actions">
             <a href="/projects/anant-brochure/brochure.pdf" download="Shree-Anant-Brochure.pdf" className="sidebar-action-btn sidebar-action-btn--outline" title="Download Original PDF Brochure">
@@ -125,6 +129,7 @@ function ShreeAnantContent() {
             </svg>
           </button>
           <div className="mobile-header-brand">Shree Anant</div>
+          <ProjectTopLinks />
           <div className="mobile-header-actions">
             <a href="/projects/anant-brochure/brochure.pdf" download="Shree-Anant-Brochure.pdf" className="mobile-header-btn" title="Download Brochure">
               <span>PDF</span>
@@ -143,6 +148,7 @@ function ShreeAnantContent() {
               {' '}
               <span>All Projects</span>
             </Link>
+            <ProjectTopLinks />
             <div className="header-project-title">{"Shree Anant — 2 & 3 BHK Luxurious Flats"}</div>
           </div>
           <div className="header-meta-right">

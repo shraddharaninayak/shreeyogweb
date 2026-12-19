@@ -629,7 +629,7 @@ html, body {
 
 .samruddhi-hero__title {
   font-family: var(--serif);
-  font-size: clamp(3rem, 5.5vw, 5rem);
+  font-size: clamp(2.2rem, 5.5vw, 5rem);
   font-weight: 300;
   line-height: 1.05;
   color: var(--nk-white);
@@ -840,7 +840,7 @@ html, body {
 
 .brochure-title {
   font-family: var(--serif);
-  font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+  font-size: clamp(1.8rem, 5vw, 3.2rem);
   font-weight: 400;
   line-height: 1.15;
   color: var(--nk-text-dark);
@@ -2711,4 +2711,99 @@ html, body {
   .location-address-box {
     padding: 1.1rem 1.2rem;
   }
+}
+
+/* ==========================================================
+   RESPONSIVE HARDENING (appended; wins cascade over legacy rules)
+   ========================================================== */
+html { overflow-x: hidden; }
+body { overflow-x: clip; max-width: 100%; }  /* clip (not hidden) keeps position:sticky working */
+
+img, svg, video, iframe, canvas { max-width: 100%; }
+img { height: auto; }
+table { max-width: 100%; }
+h1, h2, h3, h4, p, li, a, address { overflow-wrap: anywhere; }
+.sidebar-nav__link, .brochure-cta-primary, .plan-tab-btn { overflow-wrap: normal; }
+
+/* flex/grid children must be allowed to shrink (1fr tracks otherwise grow to content) */
+.brochure-main-area { min-width: 0; max-width: 100%; }
+.brochure-main-area > * { min-width: 0; max-width: 100%; }
+.samruddhi-hero__content > *, .samruddhi-overview__grid > *, .samruddhi-legacy__grid > *,
+.samruddhi-location__grid > *, .samruddhi-credentials__grid > *, .unit-showcase-grid > *,
+.specs-grid > *, .specs-categories-grid > *, .specs-highlights-grid > *, .special-features-grid > *,
+.plan-card > *, .plan-highlights-bar > *, .terrace-amenities-grid > *, .brochure-footer__top > *,
+.location-layout-grid > *, .samruddhi-hero__stats-grid > *, .samruddhi-overview__feature-list > *,
+.samruddhi-legacy__pillars > * { min-width: 0; }
+
+.brochure-lightbox { padding: clamp(0.75rem, 3vw, 2rem); }
+.lightbox-close-btn { top: -2.8rem; width: 44px; height: 44px; }
+
+/* Desktop header: wrap instead of overflowing between 1025px and ~1300px */
+.brochure-desktop-header { flex-wrap: wrap; gap: 0.6rem 1rem; }
+.desktop-header-left { flex-wrap: wrap; gap: 0.6rem 1.25rem; min-width: 0; }
+.desktop-header-actions { flex-wrap: wrap; gap: 0.6rem 1rem; }
+@media (max-width: 1280px) {
+  .brochure-desktop-header { padding-left: 2rem; padding-right: 2rem; }
+  .desktop-header-location { display: none; }
+}
+
+@media (max-width: 1024px) {
+  /* off-canvas drawer */
+  .brochure-sidebar {
+    width: min(290px, 86vw);
+    z-index: 1050;
+    height: 100%;
+    max-height: 100dvh;
+    overscroll-behavior: contain;
+  }
+  .sidebar-backdrop { z-index: 1040; }
+  .brochure-mobile-header { z-index: 900; flex-wrap: wrap; gap: 0.4rem 0.75rem; }
+  .brochure-lightbox { z-index: 1100; }
+  .sidebar-close-btn { width: 44px; height: 44px; top: 0.75rem; right: 0.75rem; z-index: 2; }
+  .brochure-main-area { margin-left: 0; width: 100%; }
+  .brochure-section { padding-left: 2rem; padding-right: 2rem; }
+  .brochure-footer { padding-left: 2rem; padding-right: 2rem; }
+  .samruddhi-hero { min-height: 0; }
+  .mobile-header-toggle, .mobile-header-btn-pdf, .mobile-header-actions .sidebar-btn-visit {
+    min-height: 44px; display: inline-flex; align-items: center; justify-content: center;
+  }
+  .mobile-header-toggle { min-width: 44px; padding: 0 0.25rem; }
+  .mobile-header-actions { margin-left: auto; }
+  .brochure-mobile-header .pj-links { margin: 0; }
+  .brochure-mobile-header .pj-links__link { color: var(--nk-text-light); }
+  .brochure-mobile-header .pj-links__link--about,
+  .brochure-mobile-header .pj-links__logo { display: none; }
+  .brochure-mobile-header .pj-links__icon { display: inline-block; }
+}
+
+@media (max-width: 768px) {
+  .brochure-section { padding: 3.5rem 1.15rem; }
+  .brochure-footer { padding: 3rem 1.15rem 2rem; }
+  .samruddhi-hero { padding: 2.5rem 1.15rem 3.5rem; }
+  .samruddhi-hero__watermark { display: none; }
+  .brochure-footer__top { grid-template-columns: 1fr; gap: 2rem; }
+  .samruddhi-overview__grid, .samruddhi-legacy__grid, .samruddhi-location__grid,
+  .samruddhi-credentials__grid, .unit-showcase-grid, .samruddhi-hero__content { grid-template-columns: 1fr; }
+  .plan-tab-btn, .plan-zoom-trigger, .brochure-cta-primary { min-height: 44px; }
+  .sidebar-nav__link { min-height: 44px; }
+  .location-landmark-row { flex-wrap: wrap; }
+  .location-landmark-time { white-space: normal; text-align: left; }
+}
+
+@media (max-width: 600px) {
+  .samruddhi-overview__feature-list { grid-template-columns: 1fr; }
+  .plan-highlights-bar { grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+  .terrace-amenities-grid, .specs-grid, .specs-categories-grid, .samruddhi-legacy__pillars { grid-template-columns: 1fr; }
+  .hero-stat__value { font-size: clamp(1.6rem, 8vw, 2.2rem); }
+  .samruddhi-hero__card-title { font-size: clamp(1.3rem, 6vw, 1.65rem); }
+  .mobile-header-toggle span { display: none; }
+  .mobile-header-btn-pdf { padding: 0.4rem 0.7rem; }
+}
+
+@media (max-width: 400px) {
+  .brochure-mobile-header { padding: 0.5rem 0.75rem; }
+  .mobile-header-logo-img { height: 26px; }
+  .specs-highlights-grid { gap: 0.6rem; }
+  .spec-highlight-label { padding: 0.65rem 0.5rem; font-size: 0.78rem; }
+  .brochure-mobile-header .pj-links__link { padding: 0 0.4rem; }
 }

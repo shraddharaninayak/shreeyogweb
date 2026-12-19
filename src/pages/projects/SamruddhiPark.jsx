@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
+import ProjectTopLinks from '../../components/ProjectTopLinks.jsx';
 import css from '../../styles/projects/samruddhi-park.css?url';
 import usePageSetup from '../../hooks/usePageSetup.js';
 import useBrochureBehavior from '../../hooks/useBrochureBehavior.js';
 import legacyInit from './behavior/samruddhi-park.js';
 
-const FONTS = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600;700&display=swap";
+const FONTS = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..800;1,400..600&family=Manrope:wght@300..700&display=swap";
 
 function SamruddhiParkContent() {
   const ref = useBrochureBehavior(legacyInit);
@@ -92,8 +93,11 @@ function SamruddhiParkContent() {
           </ul>
         </nav>
         <div className="sidebar-footer">
+          <Link to="/" className="sidebar-btn-return">
+            <span>Home</span>
+          </Link>
           <Link to="/projects" className="sidebar-btn-return" id="sidebarReturnBtn" title="Return to Shreeyog Builders Projects">
-            <span>← Return to Website</span>
+            <span>← All Projects</span>
           </Link>
           <div className="sidebar-action-buttons">
             <a href="/projects/samruddhi-park/brochure.pdf" download="Shree-Samruddhi-Park-Brochure.pdf" className="sidebar-btn-pdf" title="Download original high-resolution PDF brochure">
@@ -145,6 +149,7 @@ function SamruddhiParkContent() {
           <div className="mobile-header-brand">
             <img decoding="async" loading="lazy" src="/projects/samruddhi-park/assets/samruddhi-park-logo.webp" alt="Shree Samruddhi Park" className="mobile-header-logo-img" width={799} height={360} />
           </div>
+          <ProjectTopLinks />
           <div className="mobile-header-actions">
             <a href="/projects/samruddhi-park/brochure.pdf" download="Shree-Samruddhi-Park-Brochure.pdf" className="mobile-header-btn-pdf">PDF</a>
             <button type="button" className="sidebar-btn-visit" style={{ padding: "0.4rem 0.8rem", fontSize: "0.68rem" }} data-open-enquiry="" data-enquiry-type="visit" data-project-name="ShreeSamruddhi Park">
@@ -157,6 +162,7 @@ function SamruddhiParkContent() {
             <Link to="/projects" className="sidebar-btn-return" style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", padding: "0.5rem 1rem", margin: "0", fontSize: "0.72rem" }}>
               <span>← Back to Projects</span>
             </Link>
+            <ProjectTopLinks />
             <div className="desktop-header-brand-tag">
               {' '}Shree{' '}
               <span>Samruddhi Park</span>

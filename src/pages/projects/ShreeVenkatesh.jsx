@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
+import ProjectTopLinks from '../../components/ProjectTopLinks';
 import css from '../../styles/projects/shree-venkatesh.css?url';
 import usePageSetup from '../../hooks/usePageSetup.js';
 import useBrochureBehavior from '../../hooks/useBrochureBehavior.js';
 import legacyInit from './behavior/shree-venkatesh.js';
 
-const FONTS = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600;700&display=swap";
+const FONTS = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..800;1,400..600&family=Manrope:wght@300..700&display=swap";
 
 function ShreeVenkateshContent() {
   const ref = useBrochureBehavior(legacyInit);
@@ -111,12 +112,19 @@ function ShreeVenkateshContent() {
             {' '}
             <span>Book Site Visit</span>
           </button>
+          <Link to="/" className="sidebar-back-home">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+              <path d="M3 11l9-8 9 8M5 10v10h14V10" />
+            </svg>
+            {' '}
+            <span>Home</span>
+          </Link>
           <Link to="/projects" className="sidebar-back-home">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <polyline points="15 18 9 12 15 6" />
             </svg>
             {' '}
-            <span>Back to All Projects</span>
+            <span>All Projects</span>
           </Link>
         </div>
       </aside>
@@ -139,6 +147,7 @@ function ShreeVenkateshContent() {
           <span>Menu</span>
         </button>
       </div>
+      <ProjectTopLinks />
       <main className="brochure-main-area">
         <section className="brochure-section" id="overview">
           <div className="hero-showcase">

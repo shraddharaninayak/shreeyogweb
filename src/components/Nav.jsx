@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 
 export default function Nav({ className, onMenu, onContact }) {
   return (
@@ -17,13 +17,13 @@ export default function Nav({ className, onMenu, onContact }) {
       </div>
       <div className="nav__center">
         <Link to="/#home" className="nav__logo" aria-label="Shreeyog Builders — Home">
-          <img src={className?.includes('nav--over-light') ? '/images/shreeyog-logo.webp' : '/images/shreeyog-logo-light.webp'} alt="Shreeyog Builders" className="nav__logo-img" width="145" />
+          <img src="/images/shreeyog-logo.webp" alt="Shreeyog Builders" className="nav__logo-img" width="145" />
         </Link>
       </div>
       <ul className="nav__desktop-menu" aria-label="Website navigation">
         <li><Link to="/#home" className="nav__desktop-link">Home</Link></li>
-        <li><Link to="/about" className="nav__desktop-link">About</Link></li>
-        <li><Link to="/projects" className="nav__desktop-link">Projects</Link></li>
+        <li><NavLink to="/about" className={({ isActive }) => `nav__desktop-link${isActive ? ' nav__desktop-link--active' : ''}`}>About</NavLink></li>
+        <li><NavLink to="/projects" className={({ isActive }) => `nav__desktop-link${isActive ? ' nav__desktop-link--active' : ''}`}>Projects</NavLink></li>
       </ul>
       <div className="nav__right">
         <button type="button" className="nav__contact-btn" data-open-enquiry="enquiry" aria-label="Contact Us" onClick={onContact}>

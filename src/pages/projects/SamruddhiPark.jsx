@@ -286,7 +286,7 @@ function SamruddhiParkContent() {
             </div>
             <div className="about-grid">
               <div className="about-card-text">
-                <span className="brochure-label" style={{ color: "var(--sp-amber)" }}>28+ YEARS REPUTATION</span>
+                <span className="brochure-label" style={{ color: "#6E5038" }}>28+ YEARS REPUTATION</span>
                 <h3 style={{ fontFamily: "var(--serif)", fontSize: "2.1rem", color: "var(--nk-text-dark)", margin: "0.5rem 0 1rem", fontWeight: "400", lineHeight: "1.2" }}>{' '}The Vision Behind Shreeyog Builders{' '}</h3>
                 <p style={{ fontFamily: "var(--sans)", fontSize: "0.95rem", lineHeight: "1.75", color: "var(--nk-text-muted)", marginBottom: "1.1rem" }}>{' '}{"The SHREEYOG BUILDERS & DEVELOPERS was formed with a vision to change the face of property development in Nashik. The firm has built a solid reputation with rock-solid experience of more than 28 years in building luxurious residential & commercial projects at Mumbai Naka, Bhabha Nagar, Gangapur Road, Govind Nagar, Indira Nagar, Deepali Nagar, Kamathwada, Bodhale Nagar, Rane Nagar & Rajiv Nagar in Nashik."}{' '}</p>
                 <p style={{ fontFamily: "var(--sans)", fontSize: "0.95rem", lineHeight: "1.75", color: "var(--nk-text-muted)", marginBottom: "1.8rem" }}>{' '}{"Our constant commitment to meticulous planning, superior design, amenities, excellence in quality, and timely completion have made Shreeyog synonymous with quality construction & reliability."}{' '}</p>
@@ -364,7 +364,7 @@ function SamruddhiParkContent() {
         <section className="brochure-section brochure-section--alt" id="features">
           <div className="brochure-container">
             <div className="brochure-section__header">
-              <span className="brochure-label" style={{ color: "var(--sp-amber)" }}>{"COMMUNITY & HEALTH"}</span>
+              <span className="brochure-label" style={{ color: "#6E5038" }}>{"COMMUNITY & HEALTH"}</span>
               <h2 className="brochure-title">
                 {' '}{"Special Features &"}{' '}
                 <em>Lifestyle Amenities</em>

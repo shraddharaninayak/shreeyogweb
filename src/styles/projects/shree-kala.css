@@ -2,7 +2,7 @@
    SHREEYOG BUILDERS — SHREE KALA INTERACTIVE DIGITAL BROCHURE
    Architectural Presentation & Left-Side Navigation System
    Color Palette: Deep Slate Charcoal (#553D2B, #553D2B),
-                  Royal Saffron Orange (#6E5038, #553D2B, #F5B400),
+                  Royal Saffron Orange (#6E5038, #553D2B, #D4B48A),
                   Warm Architectural Ivory (#FFFDF8),
                   and Crisp Alabaster White (#FFFFFF)
    ========================================================== */
@@ -31,7 +31,7 @@
   --sk-saffron-light:     rgba(110, 80, 56, 0.07);
 
   /* Gold / Amber Secondary Accent */
-  --sk-amber:             #F5B400;
+  --sk-amber:             #D4B48A;
   --sk-amber-hover:       #553D2B;
   --sk-amber-glow:        rgba(110, 80, 56, 0.22);
 
@@ -148,7 +148,7 @@ body.brochure-page-body {
 .sidebar-developer {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
-  color: #F5B400;
+  color: #D4B48A;
   font-weight: 600;
   text-transform: uppercase;
 }
@@ -200,25 +200,25 @@ body.brochure-page-body {
 .sidebar-nav__link:hover {
   color: #FFFFFF;
   background-color: rgba(255, 255, 255, 0.06);
-  border-left-color: #F5B400;
+  border-left-color: #D4B48A;
   border-radius: 0 6px 6px 0;
 }
 
 .sidebar-nav__link:hover .sidebar-nav__num {
-  color: #F5B400;
+  color: #D4B48A;
   opacity: 1;
 }
 
 .sidebar-nav__link.active {
   color: #FFFFFF;
-  background: linear-gradient(90deg, rgba(245, 180, 0, 0.22) 0%, rgba(245, 180, 0, 0.04) 100%);
-  border-left-color: #F5B400;
+  background: linear-gradient(90deg, rgba(212, 180, 138, 0.22) 0%, rgba(212, 180, 138, 0.04) 100%);
+  border-left-color: #D4B48A;
   border-radius: 0 6px 6px 0;
   font-weight: 600;
 }
 
 .sidebar-nav__link.active .sidebar-nav__num {
-  color: #F5B400;
+  color: #E6CDB0;
   opacity: 1;
 }
 
@@ -1381,7 +1381,7 @@ body.brochure-page-body {
   font-size: 0.75rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--sk-saffron, #F5B400);
+  color: #E6CDB0;
   margin-bottom: 1.25rem;
   font-weight: 600;
 }

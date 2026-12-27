@@ -14,7 +14,7 @@
   --proj-dark-brown: #553D2B;
   --proj-deep-cocoa: #1C1917;
   --proj-gold: #6E5038;
-  --proj-gold-light: #F5B400;
+  --proj-gold-light: #D4B48A;
   --proj-gold-dim: #553D2B;
   --proj-text-dark: #1C1917;
   --proj-text-muted: #4A4541;
@@ -291,7 +291,7 @@ body.projects-page {
   font-weight: 500;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: #F5C542;
+  color: #D4B48A;
   margin-bottom: 1.15rem;
   text-shadow: 0 1px 10px rgba(20, 12, 10, 0.55);
 }
@@ -300,7 +300,7 @@ body.projects-page {
   display: inline-block;
   width: 48px;
   height: 1px;
-  background: #F5B400;
+  background: #D4B48A;
   opacity: 0.85;
 }
 
@@ -805,7 +805,7 @@ body.projects-page {
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  background: var(--marigold, #F5B400);
+  background: var(--marigold, #D4B48A);
   color: #1C1917;
   padding: 0.62rem 0.85rem;
   border-radius: 999px;
@@ -830,7 +830,7 @@ body.projects-page {
 .project-card__btn-enquire:hover {
   filter: brightness(1.08);
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(245, 180, 0, 0.35);
+  box-shadow: 0 4px 14px rgba(212, 180, 138, 0.35);
 }
 
 
@@ -1169,7 +1169,7 @@ body.projects-page {
   }
 
   .project-card__btn-enquire {
-    background: var(--marigold, #F5B400);
+    background: var(--marigold, #D4B48A);
     color: #1C1917;
     border: none;
     gap: 0.4rem;
@@ -1537,7 +1537,7 @@ body.projects-page {
   height: 48px;
   border-radius: 50%;
   background: #6E5038;
-  color: #F5B400;
+  color: #D4B48A;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1775,7 +1775,7 @@ body.projects-page {
 
 /* Shree Padma Project Card Customizations */
 .project-card[data-project-id="shree-padma"] .project-card__media {
-  background: linear-gradient(180deg, #F6EFE3 0%, #F0E2C8 55%, #F5D79A 100%) !important;
+  background: linear-gradient(180deg, #F6EFE3 0%, #F0E2C8 55%, #E6CDB0 100%) !important;
   align-items: flex-end !important;
   justify-content: center !important;
   padding: 0 !important;
@@ -2081,7 +2081,7 @@ body.projects-page {
 /* ==========================================================
    BOLD EDITORIAL LAYER — Playfair Display / Manrope
    ========================================================== */
-:root { --paper: #FFFDF8; --paper-2: #F6EFE3; --crimson: #6E5038; --crimson-deep: #553D2B; --marigold: #F5B400; --ink: #1C1917; }
+:root { --paper: #FFFDF8; --paper-2: #F6EFE3; --crimson: #6E5038; --crimson-deep: #553D2B; --marigold: #D4B48A; --ink: #1C1917; }
 
 .projects-hero__heading {
   font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
@@ -2147,4 +2147,4 @@ body.projects-page {
 .projects-page .about-final-cta__heading { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; font-size: clamp(2.4rem, 5vw, 4.2rem); }
 .projects-page .about-final-cta__subtext { color: rgba(255, 253, 248, 0.92); font-weight: 500; }
 .projects-page .about-final-cta__btn { background: var(--marigold); color: var(--ink); font-weight: 800; text-transform: uppercase; letter-spacing: 0.18em; }
-.projects-page .about-final-cta__btn:hover { background: #FFC933; }
+.projects-page .about-final-cta__btn:hover { background: #D4B48A; }

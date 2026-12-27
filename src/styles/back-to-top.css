@@ -26,7 +26,7 @@
   transition-delay: 0s;
 }
 .back-to-top:hover { background: #553D2B; transform: translateY(-3px); }
-.back-to-top:focus-visible { outline: 2px solid #F5B400; outline-offset: 3px; }
+.back-to-top:focus-visible { outline: 2px solid #D4B48A; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
   .back-to-top { transition: opacity 0.01s, visibility 0s; transform: none; }
   .back-to-top:hover { transform: none; }

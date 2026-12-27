@@ -36,7 +36,7 @@
   --sk-maroon-glow:       rgba(110, 80, 56, 0.22);
 
   /* Gold / Amber Secondary Accent */
-  --sk-amber:             #F5B400;
+  --sk-amber:             #D4B48A;
   --sk-amber-hover:       #553D2B;
   --sk-amber-glow:        rgba(110, 80, 56, 0.22);
 
@@ -153,7 +153,7 @@ body.brochure-page-body {
 .sidebar-developer {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
-  color: #F5B400;
+  color: #D4B48A;
   font-weight: 600;
   text-transform: uppercase;
 }
@@ -205,25 +205,25 @@ body.brochure-page-body {
 .sidebar-nav__link:hover {
   color: #FFFFFF;
   background-color: rgba(255, 255, 255, 0.06);
-  border-left-color: #F5B400;
+  border-left-color: #D4B48A;
   border-radius: 0 6px 6px 0;
 }
 
 .sidebar-nav__link:hover .sidebar-nav__num {
-  color: #F5B400;
+  color: #D4B48A;
   opacity: 1;
 }
 
 .sidebar-nav__link.active {
   color: #FFFFFF;
-  background: linear-gradient(90deg, rgba(245, 180, 0, 0.22) 0%, rgba(245, 180, 0, 0.04) 100%);
-  border-left-color: #F5B400;
+  background: linear-gradient(90deg, rgba(212, 180, 138, 0.22) 0%, rgba(212, 180, 138, 0.04) 100%);
+  border-left-color: #D4B48A;
   border-radius: 0 6px 6px 0;
   font-weight: 600;
 }
 
 .sidebar-nav__link.active .sidebar-nav__num {
-  color: #F5B400;
+  color: #E6CDB0;
   opacity: 1;
 }
 
@@ -1151,7 +1151,7 @@ body.brochure-page-body {
   font-size: 0.76rem;
   padding: 0.35rem 0.55rem;
   border-radius: 6px;
-  border: 1px solid rgba(245, 180, 0, 0.2);
+  border: 1px solid rgba(212, 180, 138, 0.2);
   white-space: nowrap;
   flex-shrink: 0;
   line-height: 1.2;
@@ -1367,7 +1367,7 @@ body.brochure-page-body {
 
 .gallery-action-bar {
   margin-top: 2rem;
-  background: linear-gradient(135deg, rgba(245, 180, 0, 0.08) 0%, rgba(255, 253, 248, 0.9) 100%);
+  background: linear-gradient(135deg, rgba(212, 180, 138, 0.08) 0%, rgba(255, 253, 248, 0.9) 100%);
   border: 1px solid var(--sk-charcoal-border-light);
   border-radius: 10px;
   padding: 1.4rem 2rem;
@@ -1557,7 +1557,7 @@ body.brochure-page-body {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--sk-saffron);
+  color: #E6CDB0;
   margin-bottom: 0.6rem;
   display: block;
 }
@@ -1750,7 +1750,7 @@ body.brochure-page-body {
 
 .enquiry-sidebar-footer svg,
 .enquiry-badge-note svg {
-  color: #F5B400;
+  color: #D4B48A;
   flex-shrink: 0;
 }
 
@@ -2051,7 +2051,7 @@ body.brochure-page-body {
   font-size: 0.75rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--sk-saffron, #F5B400);
+  color: #E6CDB0;
   margin-bottom: 1.25rem;
   font-weight: 600;
 }
@@ -2111,7 +2111,7 @@ body.brochure-page-body {
   border-color: var(--sk-saffron);
   color: #FFFFFF;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(245, 180, 0, 0.35);
+  box-shadow: 0 4px 12px rgba(212, 180, 138, 0.35);
 }
 
 .footer-bottom {
@@ -2422,7 +2422,7 @@ body.brochure-page-body {
 .amenity-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
-  border-color: rgba(245, 180, 0, 0.35);
+  border-color: rgba(212, 180, 138, 0.35);
 }
 
 .amenity-card:hover::before {
@@ -2434,7 +2434,7 @@ body.brochure-page-body {
   height: 48px;
   border-radius: 10px;
   background: #FFFDF8;
-  border: 1px solid rgba(245, 180, 0, 0.2);
+  border: 1px solid rgba(212, 180, 138, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2655,7 +2655,7 @@ body.brochure-page-body {
 .arch-stat-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
-  border-color: rgba(245, 180, 0, 0.35);
+  border-color: rgba(212, 180, 138, 0.35);
 }
 
 .arch-stat-top {

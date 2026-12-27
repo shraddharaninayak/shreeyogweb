@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 const PROJECTS = [
@@ -17,6 +18,9 @@ const SOCIAL = [
   ['YouTube', 'https://www.youtube.com/@Shreeyogbuilders', <g key="y"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" /><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" /></g>],
 ];
 
+// Collapsed list ends at Shree Niketan.
+const PREVIEW_COUNT = PROJECTS.findIndex(([slug]) => slug === 'shree-niketan') + 1;
+
 function Icon({ children }) {
   return (
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{children}</svg>
@@ -24,6 +28,7 @@ function Icon({ children }) {
 }
 
 export default function Footer({ id }) {
+  const [showAll, setShowAll] = useState(false);
   return (
     <footer className="footer" id={id}>
       <div className="footer__cta">
@@ -63,11 +68,14 @@ export default function Footer({ id }) {
 
         <nav className="footer__nav footer__nav--projects" aria-label="Our projects">
           <h3 className="footer__heading">Our Projects</h3>
-          <div className="footer__projects">
-            {PROJECTS.map(([slug, name]) => (
+          <div className="footer__projects" id="footer-projects">
+            {(showAll ? PROJECTS : PROJECTS.slice(0, PREVIEW_COUNT)).map(([slug, name]) => (
               <Link key={slug} to={`/projects/${slug}`}>{name}</Link>
             ))}
           </div>
+          <button type="button" className="footer__more" aria-expanded={showAll} aria-controls="footer-projects" onClick={() => setShowAll(!showAll)}>
+            {showAll ? 'See less' : 'See more'}
+          </button>
         </nav>
 
         <div className="footer__contact" aria-label="Contact details">
@@ -90,7 +98,7 @@ export default function Footer({ id }) {
       <div className="footer__mark" aria-hidden="true">Shreeyog</div>
 
       <div className="footer__bottom">
-        <p className="footer__copy">© 2026 Shreeyog Builders Pvt. Ltd. All rights reserved.</p>
+        <p className="footer__copy">© 2026 Shreeyog Builders Pvt. Ltd. All rights reserved. <span aria-hidden="true">|</span> Designed &amp; Developed by <a className="footer__credit" href="https://www.thebootstack.io/" target="_blank" rel="noopener noreferrer">Bootstack</a></p>
         <a href="#top" className="footer__top" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}>Back to top ↑</a>
       </div>
     </footer>

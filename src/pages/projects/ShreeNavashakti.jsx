@@ -648,7 +648,7 @@ function ShreeNavashaktiContent() {
             <div className="compliance-banner">
               <div className="compliance-grid">
                 <div>
-                  <span className="section-eyebrow" style={{ color: "var(--nk-saffron)" }}>Official Verification</span>
+                  <span className="section-eyebrow" style={{ color: "#E6CDB0" }}>Official Verification</span>
                   <h2 className="compliance-title">MahaRERA Registered Landmark</h2>
                   <p className="compliance-text">{' '}Shree Navashakti is registered under the Maharashtra Real Estate Regulatory Authority. All project approvals, building sanctions, layout plans, and legal clearances are verified and fully compliant with statutory norms.{' '}</p>
                 </div>

@@ -6,7 +6,7 @@
      - Signature Sage Green:      #8FA693, #7D9681, #A3B7A7
      - Royal Burgundy Wine Red:   #5F4531, #6E5038, #48341F
      - Soft Cream & Mist:         #F5F8F6, #F9FAF9, #FFFFFF
-     - Warm Champagne Bronze:     #C5A572, #D7BC8E, #A0804D
+     - Warm Champagne Bronze:     #C5A572, #E6CDB0, #A0804D
    ========================================================== */
 
 :root {
@@ -28,7 +28,7 @@
   --ml-burgundy-light:  rgba(110, 80, 56, 0.07);
 
   --ml-gold:            #6E5038;
-  --ml-gold-light:      #F5B400;
+  --ml-gold-light:      #D4B48A;
   
   --ml-charcoal:        #1C1917;
   --ml-slate:           #3A332E;
@@ -175,7 +175,7 @@ button {
   font-size: 0.82rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--ml-sage-light);
+  color: #E6CDB0;
   font-weight: 500;
   margin-top: 4px;
 }
@@ -215,7 +215,7 @@ button {
 .sidebar-nav__num {
   font-family: var(--serif);
   font-size: 0.92rem;
-  color: var(--ml-sage-light);
+  color: #E6CDB0;
   opacity: 0.75;
   min-width: 20px;
 }
@@ -230,7 +230,7 @@ button {
   color: #FFFFFF;
   font-weight: 600;
   background: linear-gradient(90deg, rgba(110, 80, 56, 0.35) 0%, rgba(110, 80, 56, 0.05) 100%);
-  border-left-color: #F5B400;
+  border-left-color: #D4B48A;
 }
 .sidebar-nav__link.active .sidebar-nav__num {
   color: #FFFFFF;
@@ -344,7 +344,7 @@ button {
   display: block;
   font-family: var(--sans);
   font-size: 0.68rem;
-  color: var(--ml-sage-light);
+  color: #E6CDB0;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -506,7 +506,7 @@ button {
 }
 .hero-title span {
   display: block;
-  color: var(--ml-sage-light);
+  color: #E6CDB0;
   font-style: italic;
   font-size: 2.2rem;
   font-weight: 300;
@@ -698,7 +698,7 @@ button {
 }
 .award-year {
   font-size: 0.8rem;
-  color: var(--ml-gold);
+  color: #E6CDB0;
   font-weight: 600;
   letter-spacing: 0.06em;
 }
@@ -1157,7 +1157,7 @@ button {
   font-size: 1.15rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: var(--ml-gold);
+  color: #E6CDB0;
 }
 
 /* ----------------------------------------------------------
@@ -1165,7 +1165,7 @@ button {
    ---------------------------------------------------------- */
 .brochure-footer {
   background: var(--ml-pine-darkest);
-  color: rgba(255, 255, 255, 0.7);
+  color: #E6CDB0;
   padding: 50px 60px 40px;
   font-size: 0.88rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);

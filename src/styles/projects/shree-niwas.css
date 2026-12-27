@@ -1,7 +1,7 @@
 /* ==========================================================
    SHREEYOG BUILDERS — SHREE NIWAS INTERACTIVE DIGITAL BROCHURE
    Architectural Presentation & Left-Side Navigation System
-   Color Palette: Antique Bronze Gold (#B38743, #966E2E, #CF9F51),
+   Color Palette: Antique Bronze Gold (#D4B48A, #8C6D4C, #D4B48A),
                   Deep Espresso Charcoal (#1C1E1D, #252927),
                   Warm Alabaster Cream (#FAF8F3, #F2EFE8),
                   and Crisp Architectural White (#FFFFFF)
@@ -138,7 +138,7 @@ body.brochure-page-body {
 .sidebar-developer {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
-  color: #F5B400;
+  color: #D4B48A;
   font-weight: 600;
   text-transform: uppercase;
 }
@@ -182,22 +182,22 @@ body.brochure-page-body {
 .sidebar-nav__link:hover {
   color: #FFFFFF;
   background-color: rgba(255, 255, 255, 0.05);
-  border-left-color: #F5B400;
+  border-left-color: #D4B48A;
 }
 
 .sidebar-nav__link:hover .sidebar-nav__num {
-  color: #F5B400;
+  color: #D4B48A;
 }
 
 .sidebar-nav__link.active {
   color: #FFFFFF;
   background: linear-gradient(90deg, rgba(110,80,56, 0.18) 0%, rgba(110,80,56, 0.02) 100%);
-  border-left-color: #F5B400;
+  border-left-color: #D4B48A;
   font-weight: 600;
 }
 
 .sidebar-nav__link.active .sidebar-nav__num {
-  color: #F5B400;
+  color: #D4B48A;
 }
 
 /* Sidebar Footer Actions */
@@ -258,13 +258,13 @@ body.brochure-page-body {
 }
 
 .sidebar-action-btn--primary {
-  background-color: #F5B400;
+  background-color: #D4B48A;
   color: #1C1917;
-  box-shadow: 0 4px 14px rgba(245,180,0,0.3);
+  box-shadow: 0 4px 14px rgba(212,180,138,0.3);
 }
 
 .sidebar-action-btn--primary:hover {
-  background-color: #FFC933;
+  background-color: #D4B48A;
   transform: translateY(-2px);
   box-shadow: 0 6px 18px rgba(110,80,56, 0.4);
 }
@@ -1007,7 +1007,7 @@ body.brochure-page-body {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--nk-gold);
+  color: #E6CDB0;
   font-weight: 600;
   margin-bottom: 0.5rem;
 }
@@ -1504,3 +1504,6 @@ body.brochure-page-body {
   }
 }
 
+
+/* Eyebrows on dark backgrounds */
+.compliance-banner .section-eyebrow { color: #E6CDB0; }

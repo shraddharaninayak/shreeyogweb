@@ -6,7 +6,7 @@
      - Authentic Pale Taupe:          #C4BCBA, #D0C9C7, #B5ABA9
      - Deep Charcoal & Espresso:      #1F1C1C, #282424, #332E2E
      - Soft Warm Taupe Mist:          #F7F4F3, #EFEAE8, #FFFFFF
-     - Subtle Champagne Accent:       #C8A97E, #D8BD97
+     - Subtle Champagne Accent:       #C8A97E, #E6CDB0
    ========================================================== */
 
 :root {
@@ -23,8 +23,8 @@
   --vk-charcoal-side: #553D2B;
   --vk-charcoal-card: #5F4531;
   --vk-charcoal-border: rgba(255,255,255,0.18);
-  --vk-gold: #F5B400;
-  --vk-gold-light: rgba(245,180,0,0.15);
+  --vk-gold: #D4B48A;
+  --vk-gold-light: rgba(212,180,138,0.15);
   --vk-slate: #2B2623;
   --vk-muted: #5E554E;
   --vk-white: #FFFFFF;
@@ -215,7 +215,7 @@ button {
   color: #FFFFFF;
   font-weight: 600;
   background: linear-gradient(90deg, rgba(110,80,56, 0.4) 0%, rgba(110,80,56, 0.06) 100%);
-  border-left-color: #F5B400;
+  border-left-color: #D4B48A;
 }
 .sidebar-nav__link.active .sidebar-nav__num {
   color: #FFFFFF;
@@ -238,19 +238,19 @@ button {
   justify-content: center;
   gap: 8px;
   padding: 11px 16px;
-  background: #F5B400;
+  background: #D4B48A;
   color: #FFFFFF;
   font-size: 0.84rem;
   font-weight: 600;
   border-radius: 6px;
   letter-spacing: 0.03em;
-  box-shadow: 0 4px 12px rgba(245,180,0,0.3);
+  box-shadow: 0 4px 12px rgba(212,180,138,0.3);
   transition: all 0.25s ease;
 }
 .sidebar-btn-download:hover {
-  background: #FFC933;
+  background: #D4B48A;
   transform: translateY(-1px);
-  box-shadow: 0 6px 16px rgba(245,180,0,0.3);
+  box-shadow: 0 6px 16px rgba(212,180,138,0.3);
 }
 
 .sidebar-btn-secondary {
@@ -1119,7 +1119,7 @@ button {
   font-size: 1.15rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: var(--vk-taupe);
+  color: #E6CDB0;
 }
 
 /* ----------------------------------------------------------

@@ -6,7 +6,7 @@
      - Authentic Warm Beige:          #C7BEB0, #D2C9BD, #B8AEA0
      - Deep Charcoal & Espresso:      #1E1A19, #25201F, #2E2827
      - Warm Linen & Soft Sand:        #F6F3EB, #EDE8DE, #FFFFFF
-     - Subtle Warm Gold Accent:       #C5A572, #D4B886
+     - Subtle Warm Gold Accent:       #C5A572, #D4B48A
    ========================================================== */
 
 :root {
@@ -29,7 +29,7 @@
   --nd-charcoal-border: rgba(28, 25, 23, 0.18);
 
   --nd-gold:            #6E5038;
-  --nd-gold-light:      #F5B400;
+  --nd-gold-light:      #D4B48A;
 
   --nd-slate:           #3A332E;
   --nd-muted:           #5F564F;
@@ -535,7 +535,7 @@ button {
   color: #FFFFFF;
 }
 .hero-meta-val.highlight {
-  color: var(--nd-gold);
+  color: #E6CDB0;
 }
 
 .hero-cta-group {

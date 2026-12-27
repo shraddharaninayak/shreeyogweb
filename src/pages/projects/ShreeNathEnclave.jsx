@@ -619,7 +619,7 @@ function ShreeNathEnclaveContent() {
             <div className="compliance-banner">
               <div className="compliance-grid">
                 <div>
-                  <span className="section-eyebrow" style={{ color: "var(--nk-saffron)" }}>Delivered Landmark</span>
+                  <span className="section-eyebrow" style={{ color: "#E6CDB0" }}>Delivered Landmark</span>
                   <h2 className="compliance-title">{"Shreeyog Builders & Developers"}</h2>
                   <p className="compliance-text">{' '}Shree Nath Enclave is a successfully completed commercial milestone by Shreeyog Builders. Fully compliant with all municipal approvals, structural safety certificates, and legal clearances.{' '}</p>
                 </div>

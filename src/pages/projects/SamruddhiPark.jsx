@@ -315,7 +315,7 @@ function SamruddhiParkContent() {
               <div className="about-card-image" style={{ position: "relative" }}>
                 <img src="/projects/samruddhi-park/assets/images/family-concept.webp" alt="Charming retreat with an air of exclusivity" style={{ width: "100%", height: "100%", minHeight: "400px", objectFit: "cover", borderRadius: "8px" }} width={1875} height={1875} loading="lazy" decoding="async" />
                 <div style={{ position: "absolute", bottom: "1.5rem", left: "1.5rem", right: "1.5rem", background: "rgba(17, 33, 26, 0.88)", backdropFilter: "blur(8px)", padding: "1.25rem", borderRadius: "6px", color: "#fff" }}>
-                  <div style={{ fontFamily: "var(--serif)", fontSize: "1.35rem", fontStyle: "italic", color: "#FFA3A8", marginBottom: "0.3rem" }}>{' '}“Charming retreat with an air of exclusivity”{' '}</div>
+                  <div style={{ fontFamily: "var(--serif)", fontSize: "1.35rem", fontStyle: "italic", color: "#E6CDB0", marginBottom: "0.3rem" }}>{' '}“Charming retreat with an air of exclusivity”{' '}</div>
                   <div style={{ fontSize: "0.76rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "rgba(255, 255, 255, 0.7)" }}>{' '}Shree Samruddhi Park • Karmyogi Nagar{' '}</div>
                 </div>
               </div>
@@ -543,7 +543,7 @@ function SamruddhiParkContent() {
         <section className="brochure-section brochure-section--dark" id="terrace">
           <div className="brochure-container">
             <div className="brochure-section__header">
-              <span className="brochure-label" style={{ color: "#FFA3A8" }}>ROOFTOP RECREATION DECK</span>
+              <span className="brochure-label" style={{ color: "#E6CDB0" }}>ROOFTOP RECREATION DECK</span>
               <h2 className="brochure-title">
                 {' '}{"Terrace Living &"}{' '}
                 <em>Skyline Retreat</em>
@@ -956,7 +956,7 @@ function SamruddhiParkContent() {
             <div className="samruddhi-credentials__grid">
               <div className="rera-crisil-card">
                 <div>
-                  <span className="brochure-label" style={{ color: "#FFA3A8" }}>MAHARERA VERIFICATION</span>
+                  <span className="brochure-label" style={{ color: "#E6CDB0" }}>MAHARERA VERIFICATION</span>
                   <h3 style={{ fontFamily: "var(--serif)", fontSize: "2rem", color: "var(--nk-white)", fontWeight: "400", marginTop: "0.3rem" }}>{' '}{"Fully Approved & Registered"}{' '}</h3>
                   <p style={{ fontFamily: "var(--sans)", fontSize: "0.88rem", color: "rgba(255, 255, 255, 0.78)", lineHeight: "1.6", marginTop: "0.6rem" }}>{' '}The project Shree Samruddhi Park is registered under MahaRERA as per the Real Estate (Regulation and Development) Act. Detailed plans and approvals are publicly verifiable on the official portal.{' '}</p>
                 </div>

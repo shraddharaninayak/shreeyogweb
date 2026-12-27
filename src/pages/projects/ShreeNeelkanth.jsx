@@ -365,7 +365,7 @@ function ShreeNeelkanthContent() {
               </div>
               <div className="neelkanth-legacy__advisory">
                 <div className="advisory-header">
-                  <span className="brochure-label" style={{ color: "#FFA3A8" }}>{"ADVISORY & CONSULTING TEAM"}</span>
+                  <span className="brochure-label" style={{ color: "#E6CDB0" }}>{"ADVISORY & CONSULTING TEAM"}</span>
                   <h3 style={{ fontFamily: "var(--serif)", fontSize: "1.6rem", color: "var(--nk-white)", fontWeight: "400", marginTop: "0.3rem" }}>{' '}Distinguished Professional Council{' '}</h3>
                 </div>
                 <div className="advisory-list">
@@ -1130,7 +1130,7 @@ function ShreeNeelkanthContent() {
             <div className="neelkanth-credentials__grid">
               <div className="rera-crisil-card">
                 <div>
-                  <span className="brochure-label" style={{ color: "#FFA3A8" }}>MAHARERA VERIFICATION</span>
+                  <span className="brochure-label" style={{ color: "#E6CDB0" }}>MAHARERA VERIFICATION</span>
                   <h3 style={{ fontFamily: "var(--serif)", fontSize: "2rem", color: "var(--nk-white)", fontWeight: "400", marginTop: "0.3rem" }}>{' '}{"Fully Approved & Registered"}{' '}</h3>
                   <p style={{ fontFamily: "var(--sans)", fontSize: "0.86rem", color: "var(--nk-text-light-muted)", lineHeight: "1.6", marginTop: "0.75rem" }}>{' '}The project Shree Neelkanth is registered under MahaRERA as per the Real Estate (Regulation and Development) Act. Detailed plans and approvals are publicly verifiable on the official portal.{' '}</p>
                   <div className="rera-badge-box">

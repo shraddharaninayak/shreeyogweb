@@ -10,10 +10,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #A3141A;
+  background: #6E5038;
   color: #FFFDF8;
   cursor: pointer;
-  box-shadow: 0 10px 24px rgba(126, 15, 20, 0.35);
+  box-shadow: 0 10px 24px rgba(85, 61, 43, 0.35);
   opacity: 0;
   visibility: hidden;
   transform: translateY(16px) scale(0.9);
@@ -25,7 +25,7 @@
   transform: none;
   transition-delay: 0s;
 }
-.back-to-top:hover { background: #7E0F14; transform: translateY(-3px); }
+.back-to-top:hover { background: #553D2B; transform: translateY(-3px); }
 .back-to-top:focus-visible { outline: 2px solid #F5B400; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
   .back-to-top { transition: opacity 0.01s, visibility 0s; transform: none; }

@@ -11,22 +11,22 @@
    DESIGN TOKENS (PDF SOURCE-OF-TRUTH PALETTE)
    ---------------------------------------------------------- */
 :root {
-  --nk-charcoal-darkest: #5E0B0F;
-  --nk-charcoal-sidebar: #7E0F14;
-  --nk-charcoal-deep: #8C1218;
-  --nk-charcoal-primary: #A3141A;
+  --nk-charcoal-darkest: #3D2C1F;
+  --nk-charcoal-sidebar: #553D2B;
+  --nk-charcoal-deep: #5F4531;
+  --nk-charcoal-primary: #6E5038;
   --nk-charcoal-medium: #4A413B;
   --nk-charcoal-soft: #6B625B;
   --nk-charcoal-mist: #F6EFE3;
   --nk-charcoal-surface: #EFE5D4;
   --nk-charcoal-border: rgba(28,25,23,0.22);
   --nk-charcoal-border-light: rgba(28,25,23,0.12);
-  --nk-gold: #A3141A;
-  --nk-gold-hover: #7E0F14;
-  --nk-gold-dark: #5E0B0F;
-  --nk-gold-glow: rgba(163,20,26,0.28);
-  --nk-gold-light: rgba(163,20,26,0.08);
-  --nk-gold-border: rgba(163,20,26,0.22);
+  --nk-gold: #6E5038;
+  --nk-gold-hover: #553D2B;
+  --nk-gold-dark: #3D2C1F;
+  --nk-gold-glow: rgba(110,80,56,0.28);
+  --nk-gold-light: rgba(110,80,56,0.08);
+  --nk-gold-border: rgba(110,80,56,0.22);
   --nk-charcoal: #1C1917;
   --nk-slate: #2B2623;
   --nk-muted: #5E554E;
@@ -191,7 +191,7 @@ body.brochure-page-body {
 
 .sidebar-nav__link.active {
   color: #FFFFFF;
-  background: linear-gradient(90deg, rgba(163,20,26, 0.18) 0%, rgba(163,20,26, 0.02) 100%);
+  background: linear-gradient(90deg, rgba(110,80,56, 0.18) 0%, rgba(110,80,56, 0.02) 100%);
   border-left-color: #F5B400;
   font-weight: 600;
 }
@@ -266,7 +266,7 @@ body.brochure-page-body {
 .sidebar-action-btn--primary:hover {
   background-color: #FFC933;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(163,20,26, 0.4);
+  box-shadow: 0 6px 18px rgba(110,80,56, 0.4);
 }
 
 .sidebar-action-btn--outline {

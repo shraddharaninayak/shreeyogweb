@@ -1,8 +1,8 @@
 /* ==========================================================
    SHREEYOG BUILDERS — SHREE NATH ENCLAVE INTERACTIVE DIGITAL BROCHURE
    Architectural Presentation & Left-Side Navigation System
-   Color Palette: Deep Slate Charcoal (#7E0F14, #7E0F14),
-                  Royal Saffron Orange (#A3141A, #7E0F14, #F5B400),
+   Color Palette: Deep Slate Charcoal (#553D2B, #553D2B),
+                  Royal Saffron Orange (#6E5038, #553D2B, #F5B400),
                   Warm Architectural Ivory (#FFFDF8),
                   and Crisp Alabaster White (#FFFFFF)
    ========================================================== */
@@ -12,28 +12,28 @@
    ---------------------------------------------------------- */
 :root {
   /* Signature Anant Slate Charcoal Palette */
-  --nk-charcoal-darkest:  #5E0A0E;
-  --nk-charcoal-sidebar:  #7E0F14;
-  --nk-charcoal-deep:     #8E1319;
-  --nk-charcoal-primary:  #8F4A3F;
-  --nk-charcoal-medium:   #8F4A3F;
-  --nk-charcoal-soft:     #8F4A3F;
+  --nk-charcoal-darkest:  #3D2C1F;
+  --nk-charcoal-sidebar:  #553D2B;
+  --nk-charcoal-deep:     #5F4531;
+  --nk-charcoal-primary:  #7A5C43;
+  --nk-charcoal-medium:   #7A5C43;
+  --nk-charcoal-soft:     #7A5C43;
   --nk-charcoal-mist:     #FFFDF8;
   --nk-charcoal-surface:  #F6EFE3;
   --nk-charcoal-border:   rgba(28, 25, 23, 0.18);
   --nk-charcoal-border-light: rgba(28, 25, 23, 0.10);
 
   /* Signature Royal Saffron Orange (Logo Accent) */
-  --nk-saffron:           #A3141A;
-  --nk-saffron-hover:     #7E0F14;
-  --nk-saffron-dark:      #7E0F14;
-  --nk-saffron-glow:      rgba(163, 20, 26, 0.22);
-  --nk-saffron-light:     rgba(163, 20, 26, 0.07);
+  --nk-saffron:           #6E5038;
+  --nk-saffron-hover:     #553D2B;
+  --nk-saffron-dark:      #553D2B;
+  --nk-saffron-glow:      rgba(110, 80, 56, 0.22);
+  --nk-saffron-light:     rgba(110, 80, 56, 0.07);
 
   /* Gold / Amber Secondary Accent */
   --nk-amber:             #F5B400;
-  --nk-amber-hover:       #7E0F14;
-  --nk-amber-glow:        rgba(163, 20, 26, 0.22);
+  --nk-amber-hover:       #553D2B;
+  --nk-amber-glow:        rgba(110, 80, 56, 0.22);
 
   /* High-Contrast Neutrals */
   --nk-charcoal:          #1C1917;
@@ -201,7 +201,7 @@ body.brochure-page-body {
 
 .sidebar-nav__link.active {
   color: #FFFFFF;
-  background: linear-gradient(90deg, rgba(163, 20, 26, 0.18) 0%, rgba(163, 20, 26, 0.02) 100%);
+  background: linear-gradient(90deg, rgba(110, 80, 56, 0.18) 0%, rgba(110, 80, 56, 0.02) 100%);
   border-left-color: #F5B400;
   font-weight: 600;
 }
@@ -276,7 +276,7 @@ body.brochure-page-body {
 .sidebar-action-btn--primary:hover {
   background-color: var(--nk-saffron-hover);
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(163, 20, 26, 0.4);
+  box-shadow: 0 6px 18px rgba(110, 80, 56, 0.4);
 }
 
 .sidebar-action-btn--outline {

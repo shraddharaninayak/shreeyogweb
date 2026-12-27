@@ -11,15 +11,15 @@
   --proj-cream: #F6EFE3;
   --proj-card-bg: #FFFDF8;
   --proj-mahogany: #1C1917;
-  --proj-dark-brown: #7E0F14;
+  --proj-dark-brown: #553D2B;
   --proj-deep-cocoa: #1C1917;
-  --proj-gold: #A3141A;
+  --proj-gold: #6E5038;
   --proj-gold-light: #F5B400;
-  --proj-gold-dim: #7E0F14;
+  --proj-gold-dim: #553D2B;
   --proj-text-dark: #1C1917;
   --proj-text-muted: #4A4541;
   --proj-text-subtle: #6B645E;
-  --proj-border: rgba(163, 20, 26, 0.22);
+  --proj-border: rgba(110, 80, 56, 0.22);
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'Manrope', system-ui, sans-serif;
   --container-width: 92vw;
@@ -94,11 +94,11 @@ body.projects-page {
 }
 
 .projects-page .nav__menu-btn:hover {
-  color: var(--proj-gold, #A3141A) !important;
+  color: var(--proj-gold, #6E5038) !important;
 }
 
 .projects-page .nav__menu-btn:hover .nav__menu-icon span {
-  background: var(--proj-gold, #A3141A) !important;
+  background: var(--proj-gold, #6E5038) !important;
 }
 
 .projects-page .nav__menu-icon {
@@ -195,7 +195,7 @@ body.projects-page {
 }
 
 .projects-page .nav__contact:hover {
-  color: var(--proj-gold, #A3141A) !important;
+  color: var(--proj-gold, #6E5038) !important;
 }
 
 .projects-page .nav__contact svg {
@@ -222,7 +222,7 @@ body.projects-page {
 }
 
 .projects-page .nav__search:hover {
-  color: var(--proj-gold, #A3141A) !important;
+  color: var(--proj-gold, #6E5038) !important;
 }
 
 /* ----------------------------------------------------------
@@ -448,10 +448,10 @@ body.projects-page {
 
 /* Active Filter Tab: Dark Chocolate Pill with Gold Border */
 .projects-filter-tab--active {
-  background: var(--crimson, #A3141A);
+  background: var(--crimson, #6E5038);
   color: #FFFFFF !important;
-  border-color: rgba(163, 20, 26, 0.55);
-  box-shadow: 0 6px 18px rgba(163, 20, 26, 0.22);
+  border-color: rgba(110, 80, 56, 0.55);
+  box-shadow: 0 6px 18px rgba(110, 80, 56, 0.22);
 }
 
 .projects-filter-tab--active .projects-filter-tab__icon {
@@ -461,7 +461,7 @@ body.projects-page {
 .projects-filter-divider {
   width: 1px;
   height: 20px;
-  background: rgba(163, 20, 26, 0.35);
+  background: rgba(110, 80, 56, 0.35);
   display: inline-block;
 }
 
@@ -499,7 +499,7 @@ body.projects-page {
 .project-card {
   position: relative;
   background: #FFFDF8;
-  border: 1px solid rgba(163, 20, 26, 0.35);
+  border: 1px solid rgba(110, 80, 56, 0.35);
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 8px 24px rgba(28, 25, 23, 0.06);
@@ -513,7 +513,7 @@ body.projects-page {
 .project-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 16px 36px rgba(28, 25, 23, 0.12);
-  border-color: rgba(163, 20, 26, 0.65);
+  border-color: rgba(110, 80, 56, 0.65);
 }
 
 /* Upper Section: Full-Width Building Image Container (Strictly bounded) */
@@ -681,7 +681,7 @@ body.projects-page {
   justify-content: space-between;
   flex-grow: 1;
   gap: 0.85rem;
-  border-top: 1px solid rgba(163, 20, 26, 0.18);
+  border-top: 1px solid rgba(110, 80, 56, 0.18);
   box-sizing: border-box;
 }
 
@@ -721,7 +721,7 @@ body.projects-page {
 }
 
 .project-card__location svg {
-  color: #A3141A;
+  color: #6E5038;
   flex-shrink: 0;
 }
 
@@ -736,9 +736,9 @@ body.projects-page {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1.2px solid #A3141A;
-  background: rgba(163, 20, 26, 0.12);
-  color: #7E0F14;
+  border: 1.2px solid #6E5038;
+  background: rgba(110, 80, 56, 0.12);
+  color: #553D2B;
   font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.64rem;
   font-weight: 700;
@@ -765,7 +765,7 @@ body.projects-page {
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  background: #A3141A;
+  background: #6E5038;
   color: #FFFDF8;
   padding: 0.62rem 0.85rem;
   border-radius: 999px;
@@ -775,7 +775,7 @@ body.projects-page {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
-  border: 1px solid #A3141A;
+  border: 1px solid #6E5038;
   cursor: pointer;
   white-space: nowrap;
   box-sizing: border-box;
@@ -788,9 +788,9 @@ body.projects-page {
 }
 
 .project-card__btn-explore:hover {
-  background: #7E0F14;
+  background: #553D2B;
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(163, 20, 26, 0.2);
+  box-shadow: 0 4px 12px rgba(110, 80, 56, 0.2);
 }
 
 .project-card__btn-explore:hover .btn-arrow {
@@ -1079,7 +1079,7 @@ body.projects-page {
     flex-direction: column;
     border-radius: 16px;
     background: #FFFDF8;
-    border: 1px solid rgba(163, 20, 26, 0.35);
+    border: 1px solid rgba(110, 80, 56, 0.35);
     box-shadow: 0 6px 20px rgba(28, 25, 23, 0.08);
   }
 
@@ -1157,9 +1157,9 @@ body.projects-page {
   }
 
   .project-card__btn-explore {
-    background: #A3141A;
+    background: #6E5038;
     color: #FFFDF8;
-    border: 1px solid #A3141A;
+    border: 1px solid #6E5038;
     gap: 0.35rem;
   }
 
@@ -1341,7 +1341,7 @@ body.projects-page {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #A3141A;
+  color: #6E5038;
   margin-bottom: 0.45rem;
 }
 
@@ -1394,7 +1394,7 @@ body.projects-page {
 .enquiry-modal__tab--active {
   color: #1C1917;
   font-weight: 700;
-  border-bottom: 2px solid #A3141A;
+  border-bottom: 2px solid #6E5038;
 }
 
 .enquiry-modal__form .form-row {
@@ -1419,7 +1419,7 @@ body.projects-page {
 }
 
 .enquiry-modal__form label .required {
-  color: #A3141A;
+  color: #6E5038;
   font-weight: 700;
 }
 
@@ -1448,8 +1448,8 @@ body.projects-page {
 .enquiry-modal__form input:focus,
 .enquiry-modal__form select:focus,
 .enquiry-modal__form textarea:focus {
-  border-color: #A3141A;
-  box-shadow: 0 0 0 3px rgba(163, 20, 26, 0.18);
+  border-color: #6E5038;
+  box-shadow: 0 0 0 3px rgba(110, 80, 56, 0.18);
 }
 
 .enquiry-modal__form .select-wrap {
@@ -1476,7 +1476,7 @@ body.projects-page {
   display: block;
   font-family: 'Manrope', system-ui, sans-serif;
   font-size: 0.65rem;
-  color: #A3141A;
+  color: #6E5038;
   margin-top: 0.3rem;
   min-height: 14px;
 }
@@ -1491,7 +1491,7 @@ body.projects-page {
   align-items: center;
   justify-content: center;
   gap: 0.6rem;
-  background: #A3141A;
+  background: #6E5038;
   color: #FFFDF8;
   border: none;
   border-radius: 5px;
@@ -1506,9 +1506,9 @@ body.projects-page {
 }
 
 .enquiry-modal__submit-btn:hover {
-  background: #7E0F14;
+  background: #553D2B;
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(163, 20, 26, 0.28);
+  box-shadow: 0 4px 14px rgba(110, 80, 56, 0.28);
 }
 
 .enquiry-modal__submit-btn .submit-arrow {
@@ -1526,7 +1526,7 @@ body.projects-page {
 .enquiry-modal__success {
   text-align: center;
   padding: 1.6rem 1.25rem;
-  background: rgba(163, 20, 26, 0.1);
+  background: rgba(110, 80, 56, 0.1);
   border: 1px solid rgba(28,25,23,.2);
   border-radius: 6px;
   margin-top: 1rem;
@@ -1536,7 +1536,7 @@ body.projects-page {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: #A3141A;
+  background: #6E5038;
   color: #F5B400;
   display: inline-flex;
   align-items: center;
@@ -1836,7 +1836,7 @@ body.projects-page {
 .projects-page .about-final-cta {
   position: relative;
   width: 100%;
-  background: var(--crimson-deep, #7E0F14);
+  background: var(--crimson-deep, #553D2B);
   padding: 8.5rem 0 9rem;
   overflow: hidden;
   color: #FFFDF8;
@@ -1919,7 +1919,7 @@ body.projects-page {
   align-items: center;
   gap: 0.95rem;
   background: #FFFDF8;
-  color: #7E0F14;
+  color: #553D2B;
   text-decoration: none;
   padding: 1.15rem 3rem;
   border-radius: 4px;
@@ -1972,7 +1972,7 @@ body.projects-page {
 @media (max-width: 768px) {
   .projects-page .about-final-cta {
     padding: 4.5rem 1.25rem 5rem !important;
-    background: var(--crimson-deep, #7E0F14) !important;
+    background: var(--crimson-deep, #553D2B) !important;
     position: relative !important;
     overflow: hidden !important;
     text-align: center !important;
@@ -2062,7 +2062,7 @@ body.projects-page {
 
   .projects-page .about-final-cta__btn {
     background: #FFFDF8 !important;
-    color: #7E0F14 !important;
+    color: #553D2B !important;
     padding: 0.75rem 2.2rem !important;
     border-radius: 2px !important;
     font-size: 0.72rem !important;
@@ -2081,7 +2081,7 @@ body.projects-page {
 /* ==========================================================
    BOLD EDITORIAL LAYER — Playfair Display / Manrope
    ========================================================== */
-:root { --paper: #FFFDF8; --paper-2: #F6EFE3; --crimson: #A3141A; --crimson-deep: #7E0F14; --marigold: #F5B400; --ink: #1C1917; }
+:root { --paper: #FFFDF8; --paper-2: #F6EFE3; --crimson: #6E5038; --crimson-deep: #553D2B; --marigold: #F5B400; --ink: #1C1917; }
 
 .projects-hero__heading {
   font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
@@ -2120,7 +2120,7 @@ body.projects-page {
 }
 .project-card:hover {
   transform: translateY(-8px); border-top-color: var(--marigold);
-  box-shadow: 0 22px 40px -18px rgba(126, 15, 20, 0.35);
+  box-shadow: 0 22px 40px -18px rgba(85, 61, 43, 0.35);
 }
 .project-card__config {
   font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 1.3rem;

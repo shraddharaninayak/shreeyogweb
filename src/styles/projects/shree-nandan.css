@@ -2,7 +2,7 @@
    SHREEYOG BUILDERS • SHREE NANDAN INTERACTIVE BROCHURE
    Architectural Presentation & Stationary Sidebar System
    Authentic Color Palette (From Shree Nandan PDF & Official Logo):
-     - Signature Maroon / Crimson:    #9B1B22, #A81E26, #7A1218
+     - Signature Maroon / Crimson:    #6E5038, #75563C, #513A28
      - Authentic Warm Beige:          #C7BEB0, #D2C9BD, #B8AEA0
      - Deep Charcoal & Espresso:      #1E1A19, #25201F, #2E2827
      - Warm Linen & Soft Sand:        #F6F3EB, #EDE8DE, #FFFFFF
@@ -11,11 +11,11 @@
 
 :root {
   /* Signature Nandan Color Palette */
-  --nd-maroon:          #A3141A;
-  --nd-maroon-hover:    #7E0F14;
-  --nd-maroon-dark:     #7E0F14;
-  --nd-maroon-glow:     rgba(163, 20, 26, 0.22);
-  --nd-maroon-light:    rgba(163, 20, 26, 0.07);
+  --nd-maroon:          #6E5038;
+  --nd-maroon-hover:    #553D2B;
+  --nd-maroon-dark:     #553D2B;
+  --nd-maroon-glow:     rgba(110, 80, 56, 0.22);
+  --nd-maroon-light:    rgba(110, 80, 56, 0.07);
 
   --nd-beige:           #E4D8C3;
   --nd-beige-light:     #F1E9DA;
@@ -23,12 +23,12 @@
   --nd-beige-surface:   #F6EFE3;
   --nd-white:           #FFFFFF;
 
-  --nd-charcoal-dark:   #7E0F14;
-  --nd-charcoal-side:   #7E0F14;
-  --nd-charcoal-card:   #8E1319;
+  --nd-charcoal-dark:   #553D2B;
+  --nd-charcoal-side:   #553D2B;
+  --nd-charcoal-card:   #5F4531;
   --nd-charcoal-border: rgba(28, 25, 23, 0.18);
 
-  --nd-gold:            #A3141A;
+  --nd-gold:            #6E5038;
   --nd-gold-light:      #F5B400;
 
   --nd-slate:           #3A332E;
@@ -471,7 +471,7 @@ button {
   align-items: center;
   gap: 8px;
   padding: 6px 14px;
-  background: rgba(163, 20, 26, 0.85);
+  background: rgba(110, 80, 56, 0.85);
   backdrop-filter: blur(8px);
   color: #FFFFFF;
   font-size: 0.8rem;
@@ -674,7 +674,7 @@ button {
 .legacy-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-  border-color: rgba(163, 20, 26, 0.2);
+  border-color: rgba(110, 80, 56, 0.2);
 }
 .legacy-icon {
   width: 48px;

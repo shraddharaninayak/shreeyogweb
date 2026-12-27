@@ -2,7 +2,7 @@
    SHREEYOG BUILDERS • SHREE VENKATESH PARK INTERACTIVE BROCHURE
    Architectural Presentation & Stationary Sidebar System
    Authentic Color Palette (From Shree Venkatesh Park PDF & Logo):
-     - Signature Maroon / Crimson:    #8C1518, #9B1A1E, #721013
+     - Signature Maroon / Crimson:    #5F4531, #6E5038, #4A3526
      - Authentic Pale Taupe:          #C4BCBA, #D0C9C7, #B5ABA9
      - Deep Charcoal & Espresso:      #1F1C1C, #282424, #332E2E
      - Soft Warm Taupe Mist:          #F7F4F3, #EFEAE8, #FFFFFF
@@ -10,18 +10,18 @@
    ========================================================== */
 
 :root {
-  --vk-maroon: #A3141A;
-  --vk-maroon-hover: #7E0F14;
-  --vk-maroon-dark: #5E0B0F;
-  --vk-maroon-glow: rgba(163,20,26,0.28);
-  --vk-maroon-light: rgba(163,20,26,0.08);
+  --vk-maroon: #6E5038;
+  --vk-maroon-hover: #553D2B;
+  --vk-maroon-dark: #3D2C1F;
+  --vk-maroon-glow: rgba(110,80,56,0.28);
+  --vk-maroon-light: rgba(110,80,56,0.08);
   --vk-taupe: #D9CDB8;
   --vk-taupe-light: #EFE5D4;
   --vk-taupe-mist: #F6EFE3;
   --vk-taupe-surface: #F1E8D8;
-  --vk-charcoal-dark: #5E0B0F;
-  --vk-charcoal-side: #7E0F14;
-  --vk-charcoal-card: #8C1218;
+  --vk-charcoal-dark: #3D2C1F;
+  --vk-charcoal-side: #553D2B;
+  --vk-charcoal-card: #5F4531;
   --vk-charcoal-border: rgba(255,255,255,0.18);
   --vk-gold: #F5B400;
   --vk-gold-light: rgba(245,180,0,0.15);
@@ -214,7 +214,7 @@ button {
 .sidebar-nav__link.active {
   color: #FFFFFF;
   font-weight: 600;
-  background: linear-gradient(90deg, rgba(163,20,26, 0.4) 0%, rgba(163,20,26, 0.06) 100%);
+  background: linear-gradient(90deg, rgba(110,80,56, 0.4) 0%, rgba(110,80,56, 0.06) 100%);
   border-left-color: #F5B400;
 }
 .sidebar-nav__link.active .sidebar-nav__num {
@@ -474,7 +474,7 @@ button {
   align-items: center;
   gap: 10px;
   padding: 7px 18px;
-  background: rgba(163,20,26, 0.88);
+  background: rgba(110,80,56, 0.88);
   color: #FFFFFF;
   border-radius: 30px;
   font-size: 0.8rem;
@@ -720,7 +720,7 @@ button {
   transition: all 0.2s ease;
 }
 .plan-tab-btn:hover {
-  background: rgba(163,20,26, 0.1);
+  background: rgba(110,80,56, 0.1);
   color: var(--vk-maroon);
 }
 .plan-tab-btn.active {

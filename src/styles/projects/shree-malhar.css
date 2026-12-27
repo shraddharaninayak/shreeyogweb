@@ -4,30 +4,30 @@
    Authentic Color Palette (From Shree Malhar Identity & PDF):
      - Deep Forest Slate & Pine: #131E17, #1A2820, #22352B
      - Signature Sage Green:      #8FA693, #7D9681, #A3B7A7
-     - Royal Burgundy Wine Red:   #8B1E2B, #9E1B28, #6F1520
+     - Royal Burgundy Wine Red:   #5F4531, #6E5038, #48341F
      - Soft Cream & Mist:         #F5F8F6, #F9FAF9, #FFFFFF
      - Warm Champagne Bronze:     #C5A572, #D7BC8E, #A0804D
    ========================================================== */
 
 :root {
   /* Signature Malhar Color Palette */
-  --ml-pine-darkest:    #5E0A0E;
-  --ml-pine-sidebar:    #7E0F14;
-  --ml-pine-card:       #8E1319;
+  --ml-pine-darkest:    #3D2C1F;
+  --ml-pine-sidebar:    #553D2B;
+  --ml-pine-card:       #5F4531;
   --ml-pine-border:     rgba(28, 25, 23, 0.18);
   
-  --ml-sage-primary:    #8F4A3F;
-  --ml-sage-light:      #8F4A3F;
+  --ml-sage-primary:    #7A5C43;
+  --ml-sage-light:      #7A5C43;
   --ml-sage-mist:       #FFFDF8;
   --ml-sage-surface:    #F6EFE3;
   
-  --ml-burgundy:        #A3141A;
-  --ml-burgundy-hover:  #7E0F14;
-  --ml-burgundy-dark:   #7E0F14;
-  --ml-burgundy-glow:   rgba(163, 20, 26, 0.22);
-  --ml-burgundy-light:  rgba(163, 20, 26, 0.07);
+  --ml-burgundy:        #6E5038;
+  --ml-burgundy-hover:  #553D2B;
+  --ml-burgundy-dark:   #553D2B;
+  --ml-burgundy-glow:   rgba(110, 80, 56, 0.22);
+  --ml-burgundy-light:  rgba(110, 80, 56, 0.07);
 
-  --ml-gold:            #A3141A;
+  --ml-gold:            #6E5038;
   --ml-gold-light:      #F5B400;
   
   --ml-charcoal:        #1C1917;
@@ -229,7 +229,7 @@ button {
 .sidebar-nav__link.active {
   color: #FFFFFF;
   font-weight: 600;
-  background: linear-gradient(90deg, rgba(163, 20, 26, 0.35) 0%, rgba(163, 20, 26, 0.05) 100%);
+  background: linear-gradient(90deg, rgba(110, 80, 56, 0.35) 0%, rgba(110, 80, 56, 0.05) 100%);
   border-left-color: #F5B400;
 }
 .sidebar-nav__link.active .sidebar-nav__num {
@@ -484,7 +484,7 @@ button {
   align-items: center;
   gap: 10px;
   padding: 7px 18px;
-  background: rgba(163, 20, 26, 0.85);
+  background: rgba(110, 80, 56, 0.85);
   color: #FFFFFF;
   border-radius: 30px;
   font-size: 0.8rem;
@@ -890,7 +890,7 @@ button {
   transition: all 0.2s ease;
 }
 .plan-tab-btn:hover {
-  background: rgba(163, 20, 26, 0.1);
+  background: rgba(110, 80, 56, 0.1);
   color: var(--ml-burgundy);
 }
 .plan-tab-btn.active {

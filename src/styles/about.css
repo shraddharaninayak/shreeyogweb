@@ -9,11 +9,11 @@
   --about-mahogany:        #1C1917;
   --about-mahogany-muted:  rgba(28, 25, 23, 0.78);
   --about-mahogany-light:  rgba(28, 25, 23, 0.54);
-  --about-bronze:          #A3141A;
-  --about-bronze-light:    rgba(163, 20, 26, 0.35);
+  --about-bronze:          #6E5038;
+  --about-bronze-light:    rgba(110, 80, 56, 0.35);
   --about-gold:            #F5B400;
-  --about-warm-brown:      #7E0F14;
-  --about-warm-brown-dark: #7E0F14;
+  --about-warm-brown:      #553D2B;
+  --about-warm-brown-dark: #553D2B;
   --about-serif: 'Playfair Display', Georgia, serif;
   --about-sans: 'Manrope', system-ui, sans-serif;
   --about-ease:            cubic-bezier(0.16, 1, 0.3, 1);
@@ -123,7 +123,7 @@ body.about-page {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: #A3141A;
+  background: #6E5038;
   color: var(--about-cream);
   display: flex;
   align-items: center;
@@ -150,7 +150,7 @@ body.about-page {
 .editorial-arrow-btn:hover .editorial-arrow-btn__circle {
   background-color: var(--about-bronze);
   transform: translateX(5px);
-  box-shadow: 0 6px 20px rgba(163, 20, 26, 0.32);
+  box-shadow: 0 6px 20px rgba(110, 80, 56, 0.32);
 }
 
 .editorial-arrow-btn:hover .editorial-arrow-btn__circle svg {
@@ -592,7 +592,7 @@ body.js-reveal .reveal.active {
   left: -10px;
   right: -10px;
   bottom: -10px;
-  border: 1px solid rgba(163, 20, 26, 0.42);
+  border: 1px solid rgba(110, 80, 56, 0.42);
   border-radius: 150px 150px 0 0;
   pointer-events: none;
   z-index: 1;
@@ -671,14 +671,14 @@ body.js-reveal .reveal.active {
 }
 
 .about-journey__year--active {
-  color: #7E0F14;
+  color: #553D2B;
 }
 
 .about-journey__divider {
   width: 85%;
   max-width: 180px;
   height: 1px;
-  background: rgba(163, 20, 26, 0.24);
+  background: rgba(110, 80, 56, 0.24);
   margin: 0 0 1rem;
 }
 
@@ -798,7 +798,7 @@ body.js-reveal .reveal.active {
    ========================================================== */
 .about-final-cta {
   position: relative;
-  background: var(--crimson-deep, #7E0F14);
+  background: var(--crimson-deep, #553D2B);
   padding: 8.5rem 0 9rem;
   overflow: hidden;
   color: var(--about-cream);
@@ -879,7 +879,7 @@ body.js-reveal .reveal.active {
   align-items: center;
   gap: 0.95rem;
   background: var(--about-cream);
-  color: #7E0F14;
+  color: #553D2B;
   text-decoration: none;
   padding: 1.15rem 3rem;
   border-radius: 4px;
@@ -1499,7 +1499,7 @@ body.js-reveal .reveal.active {
     left: -9px !important;
     right: -9px !important;
     bottom: -9px !important;
-    border: 1px solid rgba(163, 20, 26, 0.42) !important;
+    border: 1px solid rgba(110, 80, 56, 0.42) !important;
     border-radius: 149px 149px 0 0 !important;
     pointer-events: none !important;
     z-index: 1 !important;
@@ -1633,7 +1633,7 @@ body.js-reveal .reveal.active {
     left: -9px !important;
     right: -9px !important;
     bottom: -9px !important;
-    border: 1px solid rgba(163, 20, 26, 0.42) !important;
+    border: 1px solid rgba(110, 80, 56, 0.42) !important;
     border-radius: 139px 139px 0 0 !important;
     pointer-events: none !important;
     z-index: 1 !important;
@@ -1681,11 +1681,11 @@ body.js-reveal .reveal.active {
 
   .about-journey__node--hollow {
     background: #FFFDF8 !important;
-    border: 1.5px solid #A3141A !important;
+    border: 1.5px solid #6E5038 !important;
   }
 
   .about-journey__node--solid {
-    background: #A3141A !important;
+    background: #6E5038 !important;
   }
 
   .about-journey__meta {
@@ -1875,7 +1875,7 @@ body.js-reveal .reveal.active {
      ---------------------------------------------------------- */
   .about-final-cta {
     padding: 4.5rem 1.25rem 5rem !important;
-    background: var(--crimson-deep, #7E0F14) !important;
+    background: var(--crimson-deep, #553D2B) !important;
     position: relative !important;
     overflow: hidden !important;
     text-align: center !important;
@@ -1970,7 +1970,7 @@ body.js-reveal .reveal.active {
 
   .about-final-cta__btn {
     background: #FFFDF8 !important;
-    color: #7E0F14 !important;
+    color: #553D2B !important;
     padding: 0.75rem 2.2rem !important;
     border-radius: 2px !important;
     font-size: 0.72rem !important;
@@ -1993,7 +1993,7 @@ body.js-reveal .reveal.active {
   --about-mahogany-muted: rgba(28, 25, 23, 0.84);
   --about-mahogany-light: rgba(28, 25, 23, 0.7);
   --paper: #FFFDF8; --paper-2: #F6EFE3;
-  --crimson: #A3141A; --crimson-deep: #7E0F14; --marigold: #F5B400; --ink: #1C1917;
+  --crimson: #6E5038; --crimson-deep: #553D2B; --marigold: #F5B400; --ink: #1C1917;
 }
 .about-hero__heading,
 .about-story__heading,
@@ -2005,7 +2005,7 @@ body.js-reveal .reveal.active {
   line-height: 1.05;
   letter-spacing: -0.02em;
 }
-.about-hero__heading { font-size: clamp(2.6rem, 6vw, 5rem); }
+.about-hero__heading { font-size: clamp(2.6rem, 6vw, 5rem); white-space: nowrap; }
 .about-story__heading,
 .about-journey__heading,
 .about-portfolio__heading { font-size: clamp(2.2rem, 4.6vw, 3.9rem); color: var(--ink); }

@@ -1,7 +1,7 @@
 /* ==========================================================
    SHREEYOG BUILDERS — SHREE BRAMHAND INTERACTIVE BROCHURE
    Architectural Presentation & Stationary Sidebar System
-   Color Palette: Deep Cosmic Midnight Navy (#7E0F14, #5E0A0E),
+   Color Palette: Deep Cosmic Midnight Navy (#553D2B, #3D2C1F),
                   Regal Celestial Gold (#F5B400, #F5B400, #F5B400),
                   Starlight Silver (#F3E3D3),
                   Warm Alabaster (#FFFDF8),
@@ -13,21 +13,21 @@
    ---------------------------------------------------------- */
 :root {
   /* Signature Cosmic Navy Palette */
-  --bm-space-darkest:     #5E0A0E;
-  --bm-space-sidebar:     #7E0F14;
-  --bm-space-deep:        #8E1319;
-  --bm-space-card:        #8E1319;
-  --bm-space-elevated:    #8E1319;
+  --bm-space-darkest:     #3D2C1F;
+  --bm-space-sidebar:     #553D2B;
+  --bm-space-deep:        #5F4531;
+  --bm-space-card:        #5F4531;
+  --bm-space-elevated:    #5F4531;
   --bm-space-surface:     #F6EFE3;
   --bm-space-border:      rgba(28, 25, 23, 0.18);
   --bm-space-border-light: rgba(28, 25, 23, 0.10);
 
   /* Signature Celestial Gold Accent */
-  --bm-gold:              #A3141A;
-  --bm-gold-hover:        #7E0F14;
-  --bm-gold-dark:         #7E0F14;
-  --bm-gold-glow:         rgba(163, 20, 26, 0.22);
-  --bm-gold-light:         rgba(163, 20, 26, 0.07);
+  --bm-gold:              #6E5038;
+  --bm-gold-hover:        #553D2B;
+  --bm-gold-dark:         #553D2B;
+  --bm-gold-glow:         rgba(110, 80, 56, 0.22);
+  --bm-gold-light:         rgba(110, 80, 56, 0.07);
   --bm-gold-gradient:     linear-gradient(135deg, #F5B400 0%, #E0A100 100%);
 
   /* High-Contrast Neutrals */
@@ -429,7 +429,7 @@ button {
 .overview-hero {
   position: relative;
   padding: 4.5rem 6% 4.5rem;
-  background: radial-gradient(circle at 80% 20%, rgba(20, 12, 10, 0.8) 0%, #7E0F14 75%);
+  background: radial-gradient(circle at 80% 20%, rgba(20, 12, 10, 0.8) 0%, #553D2B 75%);
   color: #FFFFFF;
   overflow: hidden;
 }
@@ -701,7 +701,7 @@ button {
   margin-bottom: 1.2rem;
   font-size: 0.98rem;
   line-height: 1.8;
-  color: #7E0F14;
+  color: #553D2B;
 }
 
 .arch-highlights-list {
@@ -1010,7 +1010,7 @@ button {
   padding-left: 1.25rem;
   font-size: 0.88rem;
   line-height: 1.65;
-  color: #7E0F14;
+  color: #553D2B;
   margin-bottom: 0.75rem;
 }
 

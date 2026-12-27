@@ -13,12 +13,12 @@
    DESIGN TOKENS (PDF SOURCE-OF-TRUTH PALETTE)
    ---------------------------------------------------------- */
 :root {
-  --pd-blue-darkest: #5E0B0F;
-  --pd-blue-sidebar: #7E0F14;
-  --pd-blue-deep: #7E0F14;
-  --pd-blue-primary: #A3141A;
-  --pd-blue-card: #8C1218;
-  --pd-blue-elevated: #9A171D;
+  --pd-blue-darkest: #3D2C1F;
+  --pd-blue-sidebar: #553D2B;
+  --pd-blue-deep: #553D2B;
+  --pd-blue-primary: #6E5038;
+  --pd-blue-card: #5F4531;
+  --pd-blue-elevated: #68492F;
   --pd-blue-surface: #F6EFE3;
   --pd-blue-border: rgba(245,180,0,0.35);
   --pd-blue-border-light: rgba(255,255,255,0.14);
@@ -28,7 +28,7 @@
   --pd-gold-glow: rgba(245,180,0,0.3);
   --pd-gold-light: rgba(245,180,0,0.14);
   --pd-gold-gradient: linear-gradient(135deg, #F5B400 0%, #F5B400 100%);
-  --pd-amber: #E30E0E;
+  --pd-amber: #A67C52;
   --pd-charcoal: #1C1917;
   --pd-slate: #2B2623;
   --pd-muted: #5E554E;
@@ -122,7 +122,7 @@ button {
   border-bottom: 1px solid var(--pd-blue-border-light);
   text-align: center;
   position: relative;
-  background: linear-gradient(180deg, rgba(163,20,26, 0.6) 0%, rgba(20,12,10, 0.95) 100%);
+  background: linear-gradient(180deg, rgba(110,80,56, 0.6) 0%, rgba(20,12,10, 0.95) 100%);
 }
 
 .sidebar-logo-card {
@@ -390,7 +390,7 @@ button {
 .brochure-section {
   padding: 5.5rem 3.5rem;
   position: relative;
-  border-bottom: 1px solid rgba(163,20,26, 0.08);
+  border-bottom: 1px solid rgba(110,80,56, 0.08);
 }
 
 .brochure-section--alt {
@@ -468,8 +468,8 @@ button {
   align-items: center;
   gap: 0.55rem;
   padding: 0.35rem 0.95rem;
-  background: rgba(163,20,26, 0.08);
-  border: 1px solid rgba(163,20,26, 0.2);
+  background: rgba(110,80,56, 0.08);
+  border: 1px solid rgba(110,80,56, 0.2);
   border-radius: 30px;
   font-size: 0.74rem;
   letter-spacing: 0.14em;
@@ -530,7 +530,7 @@ button {
   margin-bottom: 2.2rem;
   padding: 1.25rem;
   background: #FFFFFF;
-  border: 1px solid rgba(163,20,26, 0.12);
+  border: 1px solid rgba(110,80,56, 0.12);
   border-radius: 10px;
   box-shadow: 0 6px 20px rgba(20,12,10, 0.05);
 }
@@ -599,7 +599,7 @@ button {
 .btn-outline:hover {
   background: var(--pd-blue-primary);
   color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(163,20,26, 0.25);
+  box-shadow: 0 4px 14px rgba(110,80,56, 0.25);
 }
 
 .hero-visual-card {
@@ -607,7 +607,7 @@ button {
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 16px 40px rgba(20,12,10, 0.16);
-  border: 1px solid rgba(163,20,26, 0.15);
+  border: 1px solid rgba(110,80,56, 0.15);
   background: #FFFFFF;
   cursor: pointer;
   transition: transform 0.35s ease, box-shadow 0.35s ease;
@@ -655,7 +655,7 @@ button {
 
 .legacy-card-main {
   background: #FFFFFF;
-  border: 1px solid rgba(163,20,26, 0.12);
+  border: 1px solid rgba(110,80,56, 0.12);
   border-radius: 12px;
   padding: 2.5rem;
   box-shadow: 0 8px 30px rgba(20,12,10, 0.06);
@@ -711,7 +711,7 @@ button {
   display: flex;
   gap: 1.25rem;
   align-items: center;
-  background: linear-gradient(135deg, rgba(20,12,10, 0.95) 0%, rgba(163,20,26, 0.95) 100%);
+  background: linear-gradient(135deg, rgba(20,12,10, 0.95) 0%, rgba(110,80,56, 0.95) 100%);
   border: 1px solid var(--pd-blue-border);
   border-radius: 10px;
   padding: 1.4rem 1.6rem;
@@ -855,7 +855,7 @@ button {
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 16px 40px rgba(20,12,10, 0.14);
-  border: 1px solid rgba(163,20,26, 0.15);
+  border: 1px solid rgba(110,80,56, 0.15);
   cursor: pointer;
 }
 
@@ -874,7 +874,7 @@ button {
 .terrace-amenity-card {
   padding: 1.4rem;
   background: #FFFFFF;
-  border: 1px solid rgba(163,20,26, 0.12);
+  border: 1px solid rgba(110,80,56, 0.12);
   border-radius: 10px;
   box-shadow: 0 4px 16px rgba(20,12,10, 0.05);
   display: flex;
@@ -886,7 +886,7 @@ button {
 .terrace-amenity-card:hover {
   transform: translateY(-3px);
   border-color: var(--pd-blue-primary);
-  box-shadow: 0 8px 24px rgba(163,20,26, 0.12);
+  box-shadow: 0 8px 24px rgba(110,80,56, 0.12);
 }
 
 .terrace-amenity-card .icon-box {
@@ -894,7 +894,7 @@ button {
   height: 44px;
   min-width: 44px;
   border-radius: 8px;
-  background: rgba(163,20,26, 0.08);
+  background: rgba(110,80,56, 0.08);
   color: var(--pd-blue-primary);
   display: flex;
   align-items: center;
@@ -919,7 +919,7 @@ button {
 .bldg-amenity-box {
   padding: 1.5rem;
   background: var(--pd-blue-surface);
-  border: 1px solid rgba(163,20,26, 0.1);
+  border: 1px solid rgba(110,80,56, 0.1);
   border-radius: 10px;
   text-align: center;
   transition: all 0.25s ease;
@@ -956,7 +956,7 @@ button {
   display: flex;
   gap: 0.75rem;
   margin-bottom: 2rem;
-  border-bottom: 2px solid rgba(163,20,26, 0.1);
+  border-bottom: 2px solid rgba(110,80,56, 0.1);
   padding-bottom: 0.75rem;
   overflow-x: auto;
 }
@@ -964,7 +964,7 @@ button {
 .plan-tab-btn {
   padding: 0.75rem 1.5rem;
   background: #FFFFFF;
-  border: 1px solid rgba(163,20,26, 0.2);
+  border: 1px solid rgba(110,80,56, 0.2);
   border-radius: 6px;
   font-size: 0.82rem;
   font-weight: 600;
@@ -977,7 +977,7 @@ button {
 }
 
 .plan-tab-btn:hover {
-  background: rgba(163,20,26, 0.06);
+  background: rgba(110,80,56, 0.06);
   border-color: var(--pd-blue-primary);
 }
 
@@ -985,7 +985,7 @@ button {
   background: var(--pd-blue-primary);
   border-color: var(--pd-blue-primary);
   color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(163,20,26, 0.25);
+  box-shadow: 0 4px 14px rgba(110,80,56, 0.25);
 }
 
 .plan-panel {
@@ -1007,7 +1007,7 @@ button {
   grid-template-columns: 1.15fr 0.85fr;
   gap: 2.5rem;
   background: #FFFFFF;
-  border: 1px solid rgba(163,20,26, 0.12);
+  border: 1px solid rgba(110,80,56, 0.12);
   border-radius: 12px;
   padding: 2.2rem;
   box-shadow: 0 8px 30px rgba(20,12,10, 0.06);
@@ -1017,7 +1017,7 @@ button {
 .plan-image-frame {
   position: relative;
   background: #F6EFE3;
-  border: 1px solid rgba(163,20,26, 0.1);
+  border: 1px solid rgba(110,80,56, 0.1);
   border-radius: 8px;
   padding: 1.25rem;
   cursor: pointer;
@@ -1048,7 +1048,7 @@ button {
 .plan-info-box .plan-badge {
   display: inline-block;
   padding: 0.3rem 0.8rem;
-  background: rgba(163,20,26, 0.1);
+  background: rgba(110,80,56, 0.1);
   color: var(--pd-blue-primary);
   border-radius: 4px;
   font-size: 0.74rem;
@@ -1073,17 +1073,17 @@ button {
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  border-bottom: 1px solid rgba(163,20,26, 0.15);
+  border-bottom: 1px solid rgba(110,80,56, 0.15);
 }
 
 .plan-measurements-table td {
   padding: 0.65rem 0.85rem;
-  border-bottom: 1px solid rgba(163,20,26, 0.08);
+  border-bottom: 1px solid rgba(110,80,56, 0.08);
   color: var(--pd-slate);
 }
 
 .plan-measurements-table tr:hover td {
-  background: rgba(163,20,26, 0.03);
+  background: rgba(110,80,56, 0.03);
 }
 
 /* ----------------------------------------------------------
@@ -1097,7 +1097,7 @@ button {
 
 .specs-card {
   background: #FFFFFF;
-  border: 1px solid rgba(163,20,26, 0.12);
+  border: 1px solid rgba(110,80,56, 0.12);
   border-radius: 10px;
   padding: 1.8rem;
   box-shadow: 0 4px 18px rgba(20,12,10, 0.05);
@@ -1107,7 +1107,7 @@ button {
 .specs-card:hover {
   transform: translateY(-3px);
   border-color: var(--pd-blue-primary);
-  box-shadow: 0 8px 24px rgba(163,20,26, 0.12);
+  box-shadow: 0 8px 24px rgba(110,80,56, 0.12);
 }
 
 .specs-card__header {
@@ -1116,7 +1116,7 @@ button {
   gap: 0.85rem;
   margin-bottom: 1.25rem;
   padding-bottom: 0.85rem;
-  border-bottom: 1px solid rgba(163,20,26, 0.1);
+  border-bottom: 1px solid rgba(110,80,56, 0.1);
 }
 
 .specs-card__icon {
@@ -1124,7 +1124,7 @@ button {
   height: 38px;
   min-width: 38px;
   border-radius: 6px;
-  background: rgba(163,20,26, 0.08);
+  background: rgba(110,80,56, 0.08);
   color: var(--pd-blue-primary);
   display: flex;
   align-items: center;
@@ -1179,7 +1179,7 @@ button {
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 16px 40px rgba(20,12,10, 0.12);
-  border: 1px solid rgba(163,20,26, 0.18);
+  border: 1px solid rgba(110,80,56, 0.18);
   background: #FFFFFF;
   cursor: pointer;
 }
@@ -1198,7 +1198,7 @@ button {
 
 .location-group-card {
   background: #FFFFFF;
-  border: 1px solid rgba(163,20,26, 0.12);
+  border: 1px solid rgba(110,80,56, 0.12);
   border-radius: 8px;
   padding: 1.25rem;
   box-shadow: 0 4px 14px rgba(20,12,10, 0.04);
@@ -1230,7 +1230,7 @@ button {
   font-size: 0.82rem;
   color: var(--pd-slate);
   padding: 0.2rem 0;
-  border-bottom: 1px dashed rgba(163,20,26, 0.08);
+  border-bottom: 1px dashed rgba(110,80,56, 0.08);
 }
 
 .location-items-list li:last-child {
@@ -1424,7 +1424,7 @@ button {
   width: 100%;
   position: relative;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
-  border: 1px solid rgba(163,20,26, 0.2);
+  border: 1px solid rgba(110,80,56, 0.2);
 }
 
 .enquiry-close-btn {
@@ -1472,7 +1472,7 @@ button {
 .form-input, .form-select, .form-textarea {
   width: 100%;
   padding: 0.75rem 0.95rem;
-  border: 1.5px solid rgba(163,20,26, 0.2);
+  border: 1.5px solid rgba(110,80,56, 0.2);
   border-radius: 6px;
   font-family: var(--sans);
   font-size: 0.9rem;
@@ -1484,7 +1484,7 @@ button {
 .form-input:focus, .form-select:focus, .form-textarea:focus {
   outline: none;
   border-color: var(--pd-blue-primary);
-  box-shadow: 0 0 0 3px rgba(163,20,26, 0.12);
+  box-shadow: 0 0 0 3px rgba(110,80,56, 0.12);
 }
 
 .form-submit-btn {

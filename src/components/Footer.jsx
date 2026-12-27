@@ -31,17 +31,6 @@ export default function Footer({ id }) {
   const [showAll, setShowAll] = useState(false);
   return (
     <footer className="footer" id={id}>
-      <div className="footer__cta">
-        <div className="footer__cta-inner">
-          <p className="footer__cta-eyebrow">Trusted since 1992</p>
-          <h2 className="footer__cta-title">Thoughtfully designed. <em>Beautifully built.</em></h2>
-          <div className="footer__cta-actions">
-            <Link to="/#contact" data-open-enquiry="enquiry" className="footer__btn footer__btn--solid">Enquire Now</Link>
-            <a href="tel:+919422514151" className="footer__btn footer__btn--line">+91 9422514151</a>
-          </div>
-        </div>
-      </div>
-
       <div className="footer__inner">
         <div className="footer__brand">
           <Link to="/#home" className="footer__logo-link" aria-label="Shreeyog Builders — Home">
